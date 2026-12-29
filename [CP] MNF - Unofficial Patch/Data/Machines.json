@@ -1,0 +1,58 @@
+{
+  "Changes": [
+    {
+      "LogName": "Reject Unpreserved Roe in Fish Hatchery",
+      "Action": "EditData",
+      "Target": "Data/Machines",
+      "TargetField": [ "(BC)MNF.MoreNewFish_fish_hatchery", "OutputRules", "SchoolFish", "Triggers", "ItemPlacedInMachine" ],
+      "Entries": {
+        "Condition": "ITEM_PRICE Input 31 99"
+      }
+    },
+    {
+      "LogName": "Fix Goblin Shark Pup StackModifier Max",
+      "Action": "EditData",
+      "Target": "Data/Machines",
+      "TargetField": [ "(BC)MNF.MoreNewFish_fish_hatchery", "OutputRules", "GoblinShark", "OutputItem", "GoblinShark", "StackModifiers", "5" ],
+      "Entries": {
+        "Condition": "ITEM_STACK input 5"
+      }
+    },
+    {
+      "LogName": "Fix Manta Ray Pup StackModifier Max",
+      "Action": "EditData",
+      "Target": "Data/Machines",
+      "TargetField": [ "(BC)MNF.MoreNewFish_fish_hatchery", "OutputRules", "MantaRay", "OutputItem", "MantaRay", "StackModifiers", "5" ],
+      "Entries": {
+        "Condition": "ITEM_STACK input 5"
+      }
+    },
+    {
+      "LogName": "Fix Bonnethead Pup StackModifier Max",
+      "Action": "EditData",
+      "Target": "Data/Machines",
+      "TargetField": [ "(BC)MNF.MoreNewFish_fish_hatchery", "OutputRules", "BonnetHead", "OutputItem", "BonnetHead", "StackModifiers", "5" ],
+      "Entries": {
+        "Condition": "ITEM_STACK input 5"
+      }
+    },
+    {
+      "LogName": "Fix Spiny Dogfish Pup StackModifier Max",
+      "Action": "EditData",
+      "Target": "Data/Machines",
+      "TargetField": [ "(BC)MNF.MoreNewFish_fish_hatchery", "OutputRules", "SpinyDogfish", "OutputItem", "SpinyDogfish", "StackModifiers", "5" ],
+      "Entries": {
+        "Condition": "ITEM_STACK input 5"
+      }
+    },
+    {
+      "LogName": "Fix Dwarf Stingray Pup StackModifier Max",
+      "Action": "EditData",
+      "Target": "Data/Machines",
+      "TargetField": [ "(BC)MNF.MoreNewFish_fish_hatchery", "OutputRules", "DwarfStingray", "OutputItem", "DwarfStingray", "StackModifiers", "5" ],
+      "Entries": {
+        "Condition": "ITEM_STACK input 5"
+      }
+    }
+  ]
+}

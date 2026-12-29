@@ -1,0 +1,55 @@
+{
+  "Changes": [
+    {
+      "LogName": "Fix Fish and Item Description Typos",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "Fields": {
+        "MNF.MoreNewFish_sanke_koi": { "Description": "{{i18n:sanke_koi.description}}" },
+        "MNF.MoreNewFish_small_swordfish": { "Description": "{{i18n:small_swordfish.description}}" },
+        "MNF.MoreNewFish_barracuda": { "Description": "{{i18n:barracuda.description}}" },
+        "MNF.MoreNewFish_void_algae": { "Description": "{{i18n:void_algae.description}}" },
+        "MNF.MoreNewFish_comet": { "Description": "{{i18n:comet.description}}" },
+        "MNF.MoreNewFish_ghost_koi": { "Description": "{{i18n:ghost_koi.description}}" },
+        "MNF.MoreNewFish_hi_utsuri_koi": { "Description": "{{i18n:hi_utsuri_koi.description}}" },
+        "MNF.MoreNewFish_shiro_utsuri_koi": { "Description": "{{i18n:shiro_utsuri_koi.description}}" },
+        "MNF.MoreNewFish_ki_utsuri_koi": { "Description": "{{i18n:ki_utsuri_koi.description}}" },
+        "MNF.MoreNewFish_royal_starfish": { "Description": "{{i18n:royal_starfish.description}}" },
+        "MNF.MoreNewFish_mudskipper": { "Description": "{{i18n:mudskipper.description}}" },
+        "MNF.MoreNewFish_fishing_elixir": { "Description": "{{i18n:fishing_elixir.description}}" },
+        "MNF.MoreNewFish_lungfish": { "Description": "{{i18n:lungfish.description}}" },
+        "MNF.MoreNewFish_tigerfish": { "Description": "{{i18n:tigerfish.description}}" },
+        "MNF.MoreNewFish_pink_skunk_clownfish": { "Description": "{{i18n:pink_skunk_clownfish.description}}" },
+        "MNF.MoreNewFish_wolffish": { "Description": "{{i18n:wolffish.description}}" },
+        "MNF.MoreNewFish_dwarf_stingray_pup": { "Description": "{{i18n:dwarf_stingray_pup.description}}" },
+        "MNF.MoreNewFish_squirrelfish": { "Description": "{{i18n:squirrelfish.description}}" }
+      }
+    },
+    {
+      "LogName": "Fix Fish Hatchery Description Pup Limit",
+      "Action": "EditData",
+      "Target": "Data/BigCraftables",
+      "TargetField": [ "MNF.MoreNewFish_fish_hatchery" ],
+      "Entries": {
+        "Description": "{{i18n:MNF.MoreNewFish_fish_hatchery_description}}"
+      }
+    },
+    {
+      "LogName": "Fix Warrior Elixir Buff DisplayName Typo",
+      "Action": "EditData",
+      "Target": "Data/Buffs",
+      "TargetField": [ "MNF.WarriorElixir" ],
+      "Entries": {
+        "DisplayName": "{{i18n:warrior_elixir}}"
+      }
+    },
+    {
+      "LogName": "Fix Robalo Special Order Text Typo",
+      "Action": "EditData",
+      "Target": "Strings/SpecialOrderStrings",
+      "Entries": {
+        "MNF.RobaloOrder_Text": "{{i18n:MNF.RobaloOrder_Text}}"
+      }
+    }
+  ]
+}

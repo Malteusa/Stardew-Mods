@@ -1,0 +1,16 @@
+{
+  "Format": "2.0.0",
+  "ConfigSchema": {
+    "EasyFishing": {
+      "AllowValues": "true, false",
+      "Default": "false"
+    }
+  },
+  "Changes": [
+    {
+      "LogName": "Include Patch Modules",
+      "Action": "Include",
+      "FromFile": "Data/Locations.json, Data/Objects.json, Data/Fish.json, Data/Clothes.json, Data/Machines.json, Data/EventsAndDialogue.json, Data/Typos.json, Data/AquariumFish.json"
+    }
+  ]
+}

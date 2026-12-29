@@ -1,0 +1,32 @@
+{
+  "Changes": [
+    {
+      "LogName": "Fix Shinidamachu CatchLimit",
+      "Action": "EditData",
+      "Target": "Data/Locations",
+      "TargetField": [ "Default", "Fish", "MNF.MoreNewFish_shinidamachu" ],
+      "Entries": {
+        "CatchLimit": 1
+      }
+    },
+    {
+      "LogName": "Fix Vampire Fish CatchLimit",
+      "Action": "EditData",
+      "Target": "Data/Locations",
+      "TargetField": [ "BugLand", "Fish", "MNF.MoreNewFish_vampire_fish" ],
+      "Entries": {
+        "CatchLimit": 1
+      }
+    },
+    {
+      "LogName": "Fix Vampire Squid CatchLimit and MinDistanceFromShore",
+      "Action": "EditData",
+      "Target": "Data/Locations",
+      "TargetField": [ "Submarine", "Fish", "MNF.MoreNewFish_vampire_squid" ],
+      "Entries": {
+        "CatchLimit": 1,
+        "MinDistanceFromShore": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "Changes": [
+    {
+      "LogName": "Fix Dwarf Stringray not being able to put inside Aquariums",
+      "Action": "EditData",
+      "Target": "Data/AquariumFish",
+      "Entries": {
+        "MNF.MoreNewFish_dwarf_stingray.": null,
+        "MNF.MoreNewFish_dwarf_stingray": "174/fish/174/174 174 174 175 175 176/177/178/LooseSprites\\MNFAquariumData"
+      }
+    }
+  ]
+}

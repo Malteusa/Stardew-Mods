@@ -1,0 +1,49 @@
+{
+  "Changes": [
+    {
+      "LogName": "Fix Willy Duplicate spring_Tue8 Key and Dialogue Typos",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Willy",
+      "Entries": {
+        "Mon8": "{{i18n:MNF.Willy_01}}",
+        "spring_Tue": "{{i18n:MNF.Willy_28}}",
+        "summer_Sun": "{{i18n:MNF.Willy_13}}",
+        "winter_Sun": "{{i18n:MNF.Willy_25}}"
+      }
+    },
+    {
+      "LogName": "Fix Willy Rainy Dialogue Typo",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/rainy",
+      "Entries": {
+        "Willy": "{{i18n:MNF.Willy_26}}"
+      }
+    },
+    {
+      "LogName": "Fix Railroad Event removeObject Coordinates and Typos",
+      "Action": "EditData",
+      "Target": "data/events/railroad",
+      "Entries": {
+        "529955/i MNF.MoreNewFish_void_algae/y 3": "continue/54 36/farmer 54 36 2 Demetrius 53 38 0/speak Demetrius \"{{i18n:MNF.529955_01}}\"/pause 50/speak Demetrius \"{{i18n:MNF.529955_02}}\"/addObject 53 36 MNF.MoreNewFish_void_algae/removeItem MNF.MoreNewFish_void_algae/pause 25/removeObject 53 36/speak Demetrius \"{{i18n:MNF.529955_03}}\"/end"
+      }
+    },
+    {
+      "LogName": "Fix Wizard Event Typo",
+      "Action": "EditData",
+      "Target": "data/events/wizardhouse",
+      "Entries": {
+        "529957/e 529956/i MNF.MoreNewFish_void_algae": "WizardSong/2 14/farmer 3 14 3 Wizard 1 14 1/removeQuest MNF.231/pause 500/speak Wizard \"{{i18n:MNF.529957_01}}\"/pause 50/addObject 2 14 MNF.MoreNewFish_void_algae/removeItem MNF.MoreNewFish_void_algae/pause 500/speak Wizard \"{{i18n:MNF.529957_02}}\"/removeTemporarySprites/pause 500/addObject 2 14 96/speak Wizard \"{{i18n:MNF.529957_03}}\"/removeTemporarySprites/playSound reward/message \"{{i18n:MNF.529957_04}}\"/addCraftingRecipe Warrior Elixir/pause 500/speak Wizard \"{{i18n:MNF.529957_05}}\"/emote farmer 32/end"
+      }
+    },
+    {
+      "LogName": "Fix Quest Typo",
+      "Action": "EditData",
+      "Target": "Data/Quests",
+      "Fields": {
+        "MNF.232": {
+          "9": "{{i18n:MNF.232_03}}"
+        }
+      }
+    }
+  ]
+}

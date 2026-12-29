@@ -1,0 +1,33 @@
+{
+  "Changes": [
+    {
+      "LogName": "Fix FishData Name and Field Typos",
+      "Action": "EditData",
+      "Target": "Data/Fish",
+      "Fields": {
+        "MNF.MoreNewFish_small_manta_ray": {
+          "0": "Small Manta Ray"
+        },
+        "MNF.MoreNewFish_spiny_dogfish": {
+          "0": "Spiny Dogfish"
+        },
+        "MNF.MoreNewFish_glassfish": {
+          "8": "685 .35"
+        }
+      }
+    },
+    {
+      "LogName": "Fix Tancho Koi EasyFishing Case Mismatch",
+      "Action": "EditData",
+      "Target": "Data/Fish",
+      "When": {
+        "EasyFishing": "true"
+      },
+      "Fields": {
+        "MNF.MoreNewFish_tancho_koi": {
+          "1": "15"
+        }
+      }
+    }
+  ]
+}

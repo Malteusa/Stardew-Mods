@@ -1,0 +1,17 @@
+{
+  "Name": "[CP] More New Fish - Unofficial Patch",
+  "Author": "malts",
+  "Version": "1.0.0",
+  "Description": "Fixes a lot of bugs in More New Fish",
+  "UniqueID": "malts.MoreFishPatch",
+  "MinimumApiVersion": "4.0.0",
+  "ContentPackFor": {
+    "UniqueID": "Pathoschild.ContentPatcher"
+  },
+  "Dependencies": [
+    {
+      "UniqueID": "MoreFish",
+      "IsRequired": true
+    }
+  ]
+}

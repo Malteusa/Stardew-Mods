@@ -1,0 +1,358 @@
+{
+  "Changes": [
+    {
+      "LogName": "Fix Dwarf Stingray Pup Type and Collection Exclusions",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "MNF.MoreNewFish_dwarf_stingray_pup" ],
+      "Entries": {
+        "Type": "Fish",
+        "ExcludeFromFishingCollection": true,
+        "ExcludeFromShippingCollection": true
+      }
+    },
+    {
+      "LogName": "Fix Sticker Internal Name and Shipping Exclusion",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "MNF.MoreNewFish_i_voted_sticker" ],
+      "Entries": {
+        "Name": "MNF.MoreNewFish_i_voted_sticker",
+        "ExcludeFromShippingCollection": true
+      }
+    },
+    {
+      "LogName": "Remove Duff from Shipping Collection",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "MNF.MoreNewFish_duff" ],
+      "Entries": {
+        "ExcludeFromShippingCollection": true
+      }
+    },
+    {
+      "LogName": "Fix Void Carp ContextTags",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "MNF.MoreNewFish_void_carp" ],
+      "Entries": {
+        "ContextTags": [ "color_dark_purple", "fish_has_roe" ]
+      }
+    },
+    {
+      "LogName": "Fix Small Swordfish Ocean Tag",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "MNF.MoreNewFish_small_swordfish" ],
+      "Entries": {
+        "ContextTags": [ "color_blue", "fish_swordfish", "fish_ocean" ]
+      }
+    },
+    {
+      "LogName": "Fix Spiny Dogfish Ocean Tag",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "MNF.MoreNewFish_spiny_dogfish" ],
+      "Entries": {
+        "ContextTags": [ "color_green", "fish_dogfish", "fish_ocean" ]
+      }
+    },
+    {
+      "LogName": "Fix Small Goblin Shark Ocean Tag",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "MNF.MoreNewFish_small_goblin_shark" ],
+      "Entries": {
+        "ContextTags": [ "color_gray", "fish_goblinshark", "fish_ocean" ]
+      }
+    },
+    {
+      "LogName": "Fix Small Manta Ray Ocean Tag",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "MNF.MoreNewFish_small_manta_ray" ],
+      "Entries": {
+        "ContextTags": [ "color_black", "fish_manta_ray", "fish_ocean" ]
+      }
+    },
+    {
+      "LogName": "Fix Bonnethead Ocean Tag",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "MNF.MoreNewFish_bonnethead" ],
+      "Entries": {
+        "ContextTags": [ "color_brown", "fish_bonnethead", "fish_ocean" ]
+      }
+    },
+    {
+      "LogName": "Fix Mimic Octopus Ocean Tag",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "MNF.MoreNewFish_mimic_octopus" ],
+      "Entries": {
+        "ContextTags": [ "color_sand", "fish_octopi", "fish_ocean", "fish_has_roe" ]
+      }
+    },
+    {
+      "LogName": "Fix Blue-Ringed Octopus Ocean Tag",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "MNF.MoreNewFish_blue_ringed_octopus" ],
+      "Entries": {
+        "ContextTags": [ "color_yellow", "fish_octopi", "fish_ocean", "fish_has_roe" ]
+      }
+    },
+    {
+      "LogName": "Fix Stubby Squid Ocean Tag",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "MNF.MoreNewFish_stubby_squid" ],
+      "Entries": {
+        "ContextTags": [ "color_purple", "fish_squid", "fish_ocean" ]
+      }
+    },
+    {
+      "LogName": "Fix Dumbo Octopus Ocean Tag",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "MNF.MoreNewFish_dumbo_octopus" ],
+      "Entries": {
+        "ContextTags": [ "color_orange", "fish_dumbooctopus", "fish_ocean", "fish_has_roe" ]
+      }
+    },
+    {
+      "LogName": "Fix Brief Squid Ocean Tag",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "MNF.MoreNewFish_brief_squid" ],
+      "Entries": {
+        "ContextTags": [ "color_violet", "fish_squid", "fish_ocean", "fish_crabpot" ]
+      }
+    },
+    {
+      "LogName": "Fix Sea Snake Ocean Tag",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "MNF.MoreNewFish_sea_snake" ],
+      "Entries": {
+        "ContextTags": [ "color_white", "item_snake", "fish_ocean" ]
+      }
+    },
+    {
+      "LogName": "Fix Clown Triggerfish Ocean Tag",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "MNF.MoreNewFish_clown_triggerfish" ],
+      "Entries": {
+        "ContextTags": [ "color_prismatic", "fish_triggerfish", "fish_ocean", "fish_has_roe" ]
+      }
+    },
+    {
+      "LogName": "Fix Dwarf Stingray Ocean Tag",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "MNF.MoreNewFish_dwarf_stingray" ],
+      "Entries": {
+        "ContextTags": [ "color_dark_brown", "fish_dwarfstingray", "fish_ocean" ]
+      }
+    },
+    {
+      "LogName": "Fix Great Firefly Squid Ocean Tag",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "MNF.MoreNewFish_great_firefly_squid" ],
+      "Entries": {
+        "ContextTags": [ "color_jade", "fish_great_firefly_squid", "fish_ocean" ]
+      }
+    },
+    {
+      "LogName": "Fix Vampire Squid Ocean Tag",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "MNF.MoreNewFish_vampire_squid" ],
+      "Entries": {
+        "ContextTags": [ "color_pale_violet_red", "fish_vampire_squid", "fish_ocean" ]
+      }
+    },
+    {
+      "LogName": "Fix Saddleback Clownfish Ocean Tag",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "MNF.MoreNewFish_saddleback_clownfish" ],
+      "Entries": {
+        "ContextTags": [ "color_black", "fish_tropicalfish", "item_southeastclownfish", "fish_ocean", "fish_has_roe" ]
+      }
+    },
+    {
+      "LogName": "Fix Skunk Clownfish Ocean Tag",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "MNF.MoreNewFish_skunk_clownfish" ],
+      "Entries": {
+        "ContextTags": [ "color_orange", "fish_tropicalfish", "item_southeastclownfish", "fish_ocean", "fish_has_roe" ]
+      }
+    },
+    {
+      "LogName": "Fix Sebae Clownfish Ocean Tag",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "MNF.MoreNewFish_sebae_clownfish" ],
+      "Entries": {
+        "ContextTags": [ "color_black", "fish_tropicalfish", "item_southeastclownfish", "fish_ocean", "fish_has_roe" ]
+      }
+    },
+    {
+      "LogName": "Fix Wide-band Clownfish Ocean Tag",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "MNF.MoreNewFish_wide-band_clownfish" ],
+      "Entries": {
+        "ContextTags": [ "color_white", "fish_tropicalfish", "item_southclownfish", "fish_ocean", "fish_has_roe" ]
+      }
+    },
+    {
+      "LogName": "Fix Pink Skunk Clownfish Ocean Tag",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "MNF.MoreNewFish_pink_skunk_clownfish" ],
+      "Entries": {
+        "ContextTags": [ "color_pink", "fish_tropicalfish", "item_southclownfish", "fish_ocean", "fish_has_roe" ]
+      }
+    },
+    {
+      "LogName": "Fix Maroon Clownfish Ocean Tag",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "MNF.MoreNewFish_maroon_clownfish" ],
+      "Entries": {
+        "ContextTags": [ "color_dark_red", "fish_tropicalfish", "item_cavewestclownfish", "fish_ocean", "fish_has_roe" ]
+      }
+    },
+    {
+      "LogName": "Fix Whitesnout Clownfish Ocean Tag",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "MNF.MoreNewFish_whitesnout_clownfish" ],
+      "Entries": {
+        "ContextTags": [ "color_dark_gray", "fish_tropicalfish", "item_cavewestclownfish", "fish_ocean", "fish_has_roe" ]
+      }
+    },
+    {
+      "LogName": "Fix Fire Clownfish Ocean Tag",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "MNF.MoreNewFish_fire_clownfish" ],
+      "Entries": {
+        "ContextTags": [ "color_red", "fish_tropicalfish", "item_cavewestclownfish", "fish_ocean", "fish_has_roe" ]
+      }
+    },
+    {
+      "LogName": "Fix Two-Band Clownfish Ocean Tag",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "MNF.MoreNewFish_two-band_clownfish" ],
+      "Entries": {
+        "ContextTags": [ "color_orange", "fish_tropicalfish", "item_cavewestclownfish", "fish_ocean", "fish_has_roe" ]
+      }
+    },
+    {
+      "LogName": "Fix Orange Clownfish Ocean Tag",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "MNF.MoreNewFish_orange_clownfish" ],
+      "Entries": {
+        "ContextTags": [ "color_orange", "item_southclownfish", "fish_tropicalfish", "fish_ocean", "fish_has_roe" ]
+      }
+    },
+    {
+      "LogName": "Fix Yellowtail Clownfish Ocean Tag",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "MNF.MoreNewFish_yellowtail_clownfish" ],
+      "Entries": {
+        "ContextTags": [ "color_yellow", "fish_tropicalfish", "fish_ocean", "fish_has_roe", "item_southeastclownfish" ]
+      }
+    },
+    {
+      "LogName": "Add Tropicalfish Tag to Moorish Idol",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "MNF.MoreNewFish_moorish_idol" ],
+      "Entries": {
+        "ContextTags": [ "color_white", "fish_ocean", "fish_tropicalfish", "fish_has_roe" ]
+      }
+    },
+    {
+      "LogName": "Add Tropicalfish Tag to Royal Angelfish",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "MNF.MoreNewFish_royal_angelfish" ],
+      "Entries": {
+        "ContextTags": [ "color_prismatic", "fish_ocean", "fish_tropicalfish", "fish_has_roe" ]
+      }
+    },
+    {
+      "LogName": "Add Tropicalfish Tag to Banded Angelfish",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "MNF.MoreNewFish_banded_angelfish" ],
+      "Entries": {
+        "ContextTags": [ "color_white", "fish_ocean", "fish_tropicalfish", "fish_has_roe" ]
+      }
+    },
+    {
+      "LogName": "Add Tropicalfish Tag to Flame Angelfish",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "MNF.MoreNewFish_flame_angelfish" ],
+      "Entries": {
+        "ContextTags": [ "color_orange", "fish_ocean", "fish_tropicalfish", "fish_has_roe" ]
+      }
+    },
+    {
+      "LogName": "Add Tropicalfish Tag to Ornate Angelfish",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "MNF.MoreNewFish_ornate_angelfish" ],
+      "Entries": {
+        "ContextTags": [ "color_blue", "fish_ocean", "fish_tropicalfish", "fish_has_roe" ]
+      }
+    },
+    {
+      "LogName": "Add Tropicalfish Tag to Blue Tang",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "MNF.MoreNewFish_blue_tang" ],
+      "Entries": {
+        "ContextTags": [ "color_blue", "fish_ocean", "fish_tropicalfish", "fish_has_roe" ]
+      }
+    },
+    {
+      "LogName": "Add Tropicalfish Tag to Threespot Angelfish",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "MNF.MoreNewFish_threespot_angelfish" ],
+      "Entries": {
+        "ContextTags": [ "color_yellow", "fish_ocean", "fish_tropicalfish", "fish_has_roe" ]
+      }
+    },
+    {
+      "LogName": "Add Lake Tag to Freshwater Pufferfish",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "MNF.MoreNewFish_freshwater_pufferfish" ],
+      "Entries": {
+        "ContextTags": [ "color_green", "fish_river", "fish_lake", "fish_carnivorous", "fish_has_roe" ]
+      }
+    },
+    {
+      "LogName": "Add Has Roe Tag to Clown Knifefish",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "MNF.MoreNewFish_clown_knifefish" ],
+      "Entries": {
+        "ContextTags": [ "color_gray", "fish_lake", "fish_pricebellow200", "fish_has_roe" ]
+      }
+    }
+  ]
+}

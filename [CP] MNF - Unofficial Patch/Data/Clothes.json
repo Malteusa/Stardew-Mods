@@ -1,0 +1,14 @@
+{
+  "Changes": [
+    {
+      "LogName": "Fix Female Clown Shirt Texture",
+      "Action": "EditData",
+      "Target": "Data/Shirts",
+      "TargetField": [ "MNF.ShirtF" ],
+      "Entries": {
+        "Texture": "Mods/MNF.MoreNewFish/Shirts_Female",
+        "SpriteIndex": 0
+      }
+    }
+  ]
+}
