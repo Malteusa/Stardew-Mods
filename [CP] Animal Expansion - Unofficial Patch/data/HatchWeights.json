@@ -1,0 +1,69 @@
+{
+  "Changes": [
+    {
+      "LogName": "Add missing RequiredBuilding to Amethyst Bird",
+      "Action": "EditData",
+      "Target": "Data/FarmAnimals",
+      "Fields": {
+        "Amethyst Bird": {
+          "RequiredBuilding": "Deluxe Barn"
+        }
+      }
+    },
+    {
+      "LogName": "Fix sequential RANDOM probabilities for equal hatch odds",
+      "Action": "EditData",
+      "Target": "selph.ExtraAnimalConfig/EggExtensionData",
+      "Entries": {
+        "(O)Syanide.GemEgg": {
+          "AnimalSpawnList": [
+            { "Id": "Amethyst",   "AnimalId": "Amethyst Bird",   "Condition": "RANDOM 0.1429" },
+            { "Id": "Aquamarine", "AnimalId": "Aquamarine Bird", "Condition": "RANDOM 0.1667" },
+            { "Id": "Diamond",    "AnimalId": "Diamond Bird",    "Condition": "RANDOM 0.2" },
+            { "Id": "Emerald",    "AnimalId": "Emerald Bird",    "Condition": "RANDOM 0.25" },
+            { "Id": "Jade",       "AnimalId": "Jade Bird",       "Condition": "RANDOM 0.3333" },
+            { "Id": "Ruby",       "AnimalId": "Ruby Bird",       "Condition": "RANDOM 0.5" },
+            { "Id": "Topaz",      "AnimalId": "Topaz Bird" }
+          ]
+        },
+        "(O)684": {
+          "AnimalSpawnList": [
+            { "Id": "BlackBug",  "AnimalId": "Syanide.BlackBug",  "Condition": "RANDOM 0.2" },
+            { "Id": "BlueBug",   "AnimalId": "Syanide.BlueBug",   "Condition": "RANDOM 0.25" },
+            { "Id": "RedBug",    "AnimalId": "Syanide.RedBug",    "Condition": "RANDOM 0.3333" },
+            { "Id": "GreenBug",  "AnimalId": "Syanide.GreenBug",  "Condition": "RANDOM 0.5" },
+            { "Id": "PurpleBug", "AnimalId": "Syanide.PurpleBug" }
+          ]
+        },
+        "(O)Syanide.SpringCocoon": {
+          "AnimalSpawnList": [
+            { "Id": "Springwing1", "AnimalId": "Syanide.Springwing1", "Condition": "RANDOM 0.1667" },
+            { "Id": "Springwing2", "AnimalId": "Syanide.Springwing2", "Condition": "RANDOM 0.2" },
+            { "Id": "Springwing3", "AnimalId": "Syanide.Springwing3", "Condition": "RANDOM 0.25" },
+            { "Id": "Springwing4", "AnimalId": "Syanide.Springwing4", "Condition": "RANDOM 0.3333" },
+            { "Id": "Springwing5", "AnimalId": "Syanide.Springwing5", "Condition": "RANDOM 0.5" },
+            { "Id": "Springwing6", "AnimalId": "Syanide.Springwing6" }
+          ]
+        },
+        "(O)Syanide.SummerCocoon": {
+          "AnimalSpawnList": [
+            { "Id": "Summerwing1", "AnimalId": "Syanide.Summerwing1", "Condition": "RANDOM 0.1667" },
+            { "Id": "Summerwing2", "AnimalId": "Syanide.Summerwing2", "Condition": "RANDOM 0.2" },
+            { "Id": "Summerwing3", "AnimalId": "Syanide.Summerwing3", "Condition": "RANDOM 0.25" },
+            { "Id": "Summerwing4", "AnimalId": "Syanide.Summerwing4", "Condition": "RANDOM 0.3333" },
+            { "Id": "Summerwing5", "AnimalId": "Syanide.Summerwing5", "Condition": "RANDOM 0.5" },
+            { "Id": "Summerwing6", "AnimalId": "Syanide.Summerwing6" }
+          ]
+        },
+        "(O)Syanide.GingerCocoon": {
+          "AnimalSpawnList": [
+            { "Id": "Gingerwing1", "AnimalId": "Syanide.Gingerwing1", "Condition": "RANDOM 0.25" },
+            { "Id": "Gingerwing2", "AnimalId": "Syanide.Gingerwing2", "Condition": "RANDOM 0.3333" },
+            { "Id": "Gingerwing3", "AnimalId": "Syanide.Gingerwing3", "Condition": "RANDOM 0.5" },
+            { "Id": "Gingerwing4", "AnimalId": "Syanide.Gingerwing4" }
+          ]
+        }
+      }
+    }
+  ]
+}

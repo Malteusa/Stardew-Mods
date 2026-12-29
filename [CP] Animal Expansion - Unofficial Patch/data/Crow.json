@@ -1,0 +1,15 @@
+{
+  "Changes": [
+    {
+      "LogName": "Fix Crow DaysToProduce and DeluxeProduceMinimumFriendship to match Owl",
+      "Action": "EditData",
+      "Target": "Data/FarmAnimals",
+      "Fields": {
+        "Syanide.Crow": {
+          "DaysToProduce": 5,
+          "DeluxeProduceMinimumFriendship": 500
+        }
+      }
+    }
+  ]
+}

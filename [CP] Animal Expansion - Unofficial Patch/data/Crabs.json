@@ -1,0 +1,14 @@
+{
+  "Changes": [
+    {
+      "LogName": "Use dedicated TruffleCrab/Baby texture for Truffle Crab",
+      "Action": "EditData",
+      "Target": "Data/FarmAnimals",
+      "Fields": {
+        "Syanide.TruffleCrab": {
+          "BabyTexture": "TruffleCrab/Baby"
+        }
+      }
+    }
+  ]
+}

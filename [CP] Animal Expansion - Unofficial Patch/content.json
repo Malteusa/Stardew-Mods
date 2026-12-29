@@ -1,0 +1,9 @@
+{
+  "Format": "2.9.0",
+  "Changes": [
+    {
+      "Action": "Include",
+      "FromFile": "data/Winterwing.json, data/MayoMachine.json, data/Snowmen.json, data/GiftTastes.json, data/Crabs.json, data/Ram.json, data/Crow.json, data/HatchWeights.json, data/ObjectTags.json"
+    }
+  ]
+}

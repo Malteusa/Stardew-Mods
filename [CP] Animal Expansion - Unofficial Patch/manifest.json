@@ -1,0 +1,16 @@
+{
+  "Name": "[CP] Animal Expansion - Unofficial Patch",
+  "Author": "malts",
+  "Version": "1.0.0",
+  "Description": "Fixes bugs and data issues in Animal Expansion.",
+  "UniqueID": "malts.AnimalExpansionPatch",
+  "ContentPackFor": {
+    "UniqueID": "Pathoschild.ContentPatcher"
+  },
+  "Dependencies": [
+    {
+      "UniqueID": "Syanide.AnimalExpansion",
+      "IsRequired": true
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "Changes": [
+    {
+      "LogName": "Fix Winterwing DisplayName translation key",
+      "Action": "EditData",
+      "Target": "Data/FarmAnimals",
+      "Fields": {
+        "Syanide.Winterwing4": {
+          "DisplayName": "{{i18n: WinterwingN}}"
+        }
+      }
+    }
+  ]
+}

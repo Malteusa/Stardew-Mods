@@ -1,0 +1,15 @@
+{
+  "Changes": [
+    {
+      "LogName": "Fix Snowman ExtraAnimalConfig AnimalExtensionData entry",
+      "Action": "EditData",
+      "Target": "selph.ExtraAnimalConfig/AnimalExtensionData",
+      "Entries": {
+        "Syanide.Snowman": {
+          "IgnoreWinter": true,
+          "GoOutsideCondition": "!SEASON Spring, !SEASON Summer, !SEASON Fall"
+        }
+      }
+    }
+  ]
+}

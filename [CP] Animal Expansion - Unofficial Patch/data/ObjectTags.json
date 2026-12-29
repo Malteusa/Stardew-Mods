@@ -1,0 +1,17 @@
+{
+  "Changes": [
+    {
+      "LogName": "Add missing cloth_item context tag to Spider Silk Cloth and Ram Cloth",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "Fields": {
+        "Syanide.SilkCloth": {
+          "ContextTags": [ "color_orange", "cloth_item" ]
+        },
+        "Syanide.RamCloth": {
+          "ContextTags": [ "color_brown", "cloth_item", "selph.TextileExpansion_dyed_cloth_item" ]
+        }
+      }
+    }
+  ]
+}

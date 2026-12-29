@@ -1,0 +1,14 @@
+{
+  "Changes": [
+    {
+      "LogName": "Disable pregnancy on male Ram",
+      "Action": "EditData",
+      "Target": "Data/FarmAnimals",
+      "Fields": {
+        "Syanide.Ram": {
+          "CanGetPregnant": false
+        }
+      }
+    }
+  ]
+}

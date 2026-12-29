@@ -1,0 +1,41 @@
+{
+  "Changes": [
+    {
+      "LogName": "Fix Universal Gift Tastes targets",
+      "Action": "EditData",
+      "Target": "Data/NPCGiftTastes",
+      "TextOperations": [
+        {
+          "Operation": "Append",
+          "Target": [ "Entries", "Universal_Love" ],
+          "Value": "Syanide.HareChocolate Syanide.OwlFeather Syanide.GreenParrotFeather Syanide.RainbowParrotFeather Syanide.GoldenParrotFeather",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "Append",
+          "Target": [ "Entries", "Universal_Like" ],
+          "Value": "Syanide.HareMayo Syanide.ParrotMayo Syanide.SnailShell Syanide.CalicoSnailShell Syanide.GemMayo Syanide.SandDragonMayo Syanide.CrowFeather Syanide.RamCloth Syanide.SilkCloth Syanide.TurtleMayo",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "Append",
+          "Target": [ "Entries", "Universal_Neutral" ],
+          "Value": "Syanide.OwlMayo Syanide.DesertMayo Syanide.WhiteTruffle Syanide.CrowEgg Syanide.OwlEgg Syanide.BigDesertEgg Syanide.DesertEgg Syanide.HareEgg Syanide.GemEgg Syanide.Snowball Syanide.RamWool Syanide.TurtleScute Syanide.TurtleEgg",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "Append",
+          "Target": [ "Entries", "Universal_Dislike" ],
+          "Value": "Syanide.CrowMayo Syanide.SnakeEgg Syanide.SpringCocoon Syanide.SummerCocoon Syanide.GingerCocoon Syanide.WinterCocoon Syanide.Nectar Syanide.Silk Syanide.SpiderMayo Syanide.BasiliskScale Syanide.BasiliskMayo",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "Append",
+          "Target": [ "Entries", "Universal_Hate" ],
+          "Value": "Syanide.FrogMayo Syanide.Chitin Syanide.Venom Syanide.SnakeCheese Syanide.SnakeMayo Syanide.SpiderVenom Syanide.SpiderEgg Syanide.BasiliskVenom Syanide.GreenFrogEgg Syanide.RedFrogEgg Syanide.YellowFrogEgg Syanide.OliveFrogEgg Syanide.BlueFrogEgg Syanide.VoidFrogEgg Syanide.TealFrogEgg",
+          "Delimiter": " "
+        }
+      ]
+    }
+  ]
+}

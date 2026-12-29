@@ -1,0 +1,28 @@
+{
+  "Changes": [
+    {
+      "LogName": "Fix vanilla Frog Egg trinket RequiredItemId in Mayonnaise Machine",
+      "Action": "EditData",
+      "Target": "Data/Machines",
+      "TargetField": [ "(BC)24", "OutputRules" ],
+      "Entries": {
+        "Syanide.FrogMayo": {
+          "Id": "Syanide.FrogMayo",
+          "Triggers": [
+            {
+              "Id": "Syanide.FrogMayo",
+              "Trigger": "ItemPlacedInMachine",
+              "RequiredItemId": "(TR)FrogEgg"
+            }
+          ],
+          "OutputItem": [
+            {
+              "ItemId": "(O)Syanide.FrogMayo"
+            }
+          ],
+          "MinutesUntilReady": 720
+        }
+      }
+    }
+  ]
+}
