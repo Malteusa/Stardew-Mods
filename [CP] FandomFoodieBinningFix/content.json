@@ -1,0 +1,23 @@
+{
+    "Format": "2.0.0",
+    "Changes": [
+        {
+            "Action": "EditData",
+            "Target": "Data/GarbageCans",
+            "Priority": "Late",
+            "TargetField": [
+                "BeforeAll"
+            ],
+            "Entries": {
+                "Cornucopia_DubiousFood (Recipe)": {
+                    "Id": "Cornucopia_DubiousFood (Recipe)",
+                    "ItemId": "(O)Cornucopia_DubiousFood",
+                    "IsRecipe": true,
+                    "IgnoreBaseChance": true,
+                    "IsMegaSuccess": false,
+                    "Condition": "!PLAYER_HAS_COOKING_RECIPE Current Cornucopia_DubiousFood, RANDOM 0.07"
+                }
+            }
+        }
+    ]
+}

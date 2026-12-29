@@ -1,0 +1,20 @@
+{
+    "Name": "[CP] Fandom Foodie & Binning Skill Fix",
+    "Author": "malts",
+    "Version": "1.0.0",
+    "Description": "Patches Fandom Foodie's Dubious Food trash can condition so it works with Binning Skill.",
+    "UniqueID": "malts.FandomFoodieBinningFix",
+    "ContentPackFor": {
+        "UniqueID": "Pathoschild.ContentPatcher"
+    },
+    "Dependencies": [
+        {
+            "UniqueID": "Cornucopia.FandomFoodie",
+            "IsRequired": true
+        },
+        {
+            "UniqueID": "drbirbdev.BinningSkill",
+            "IsRequired": false
+        }
+    ]
+}
