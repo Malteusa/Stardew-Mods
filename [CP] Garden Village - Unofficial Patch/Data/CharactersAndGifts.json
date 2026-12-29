@@ -1,0 +1,26 @@
+{
+  "Changes": [
+    {
+      "LogName": "Add BatWingSandwich to Hephaestus and Hekate gift tastes",
+      "Action": "EditData",
+      "Target": "Data/NPCGiftTastes",
+      "Entries": {
+        "Hephaestus": "{{i18n:gifts.Hephaestus.love}}/308 336 337 787 N3cro92.CP.GardenVillage_BatWingSandwich/{{i18n:gifts.Hephaestus.like}}/203 334 335 338/{{i18n:gifts.Hephaestus.dislike}}/196 446 797/{{i18n:gifts.Hephaestus.hate}}/248 344/{{i18n:gifts.Hephaestus.neutral}}/-12/",
+        "Hekate": "{{i18n:gifts.Hekate.love}}/203 308 348 547/{{i18n:gifts.Hekate.like}}/305 376 767 769 N3cro92.CP.GardenVillage_BatWingSandwich/{{i18n:gifts.Hekate.dislike}}/346 459/{{i18n:gifts.Hekate.hate}}/248 344/{{i18n:gifts.Hekate.neutral}}//"
+      }
+    },
+    {
+      "LogName": "Make bouquets universal likes",
+      "Action": "EditData",
+      "Target": "Data/NPCGiftTastes",
+      "TextOperations": [
+        {
+          "Operation": "Append",
+          "Target": [ "Entries", "Universal_Like" ],
+          "Value": "N3cro92.CP.GardenVillage_DozenDarkPinkRoses N3cro92.CP.GardenVillage_DozenLightPinkRoses N3cro92.CP.GardenVillage_DozenWhiteRoses N3cro92.CP.GardenVillage_DozenYellowRoses N3cro92.CP.GardenVillage_DozenRedRoses",
+          "Delimiter": " "
+        }
+      ]
+    }
+  ]
+}

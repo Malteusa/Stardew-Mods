@@ -1,0 +1,53 @@
+{
+  "Changes": [
+    {
+      "LogName": "Qualify SlimePress OutputItem",
+      "Action": "EditData",
+      "Target": "Data/Machines",
+      "TargetField": [ "(BC)N3cro92.CP.GardenVillage_SlimePress", "OutputRules" ],
+      "Fields": {
+        "SlimeCheese": {
+          "OutputItem": [
+            { "ItemId": "(O)N3cro92.CP.GardenVillage_SlimeCheese" }
+          ]
+        }
+      }
+    },
+    {
+      "LogName": "Qualify SlimeMayonnaiseMachine OutputItem",
+      "Action": "EditData",
+      "Target": "Data/Machines",
+      "TargetField": [ "(BC)N3cro92.CP.GardenVillage_SlimeMayonnaiseMachine", "OutputRules" ],
+      "Fields": {
+        "SlimeMayonnaise": {
+          "OutputItem": [
+            { "ItemId": "(O)N3cro92.CP.GardenVillage_SlimeMayonnaise" }
+          ]
+        }
+      }
+    },
+    {
+      "LogName": "Qualify EggCask OutputItem",
+      "Action": "EditData",
+      "Target": "Data/Machines",
+      "TargetField": [ "(BC)N3cro92.CP.GardenVillage_EggCask", "OutputRules" ],
+      "Fields": {
+        "CenturyEgg": {
+          "OutputItem": [
+            { "ItemId": "(O)N3cro92.CP.GardenVillage_CenturyEgg" }
+          ]
+        }
+      }
+    },
+    {
+      "LogName": "Fix Egg Ripening Chamber capitalization",
+      "Action": "EditData",
+      "Target": "Data/BigCraftables",
+      "Fields": {
+        "N3cro92.CP.GardenVillage_EggCask": {
+          "DisplayName": "{{i18n:DisplayName44}}"
+        }
+      }
+    }
+  ]
+}

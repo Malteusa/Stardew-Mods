@@ -1,0 +1,7 @@
+{
+  "ModCompatRenames": "true",
+  "ShopkeeperSchedules": "true",
+  "StaticShopNPCs": "false",
+  "FixTransformFrog": "true",
+  "ShopkeeperFriendshipRewards": "true"
+}

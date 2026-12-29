@@ -1,0 +1,264 @@
+{
+  "Changes": [
+    {
+      "LogName": "Remove misspelled TransFormFrog key from Data/Characters",
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "Entries": {
+        "TransFormFrog": null
+      }
+    },
+    {
+      "LogName": "Add TransformFrog with corrected casing in Data/Characters",
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "When": {
+        "FixTransformFrog": false
+      },
+      "Entries": {
+        "TransformFrog": {
+          "BirthSeason": "Spring",
+          "BirthDay": 14,
+          "HomeRegion": "Other",
+          "Gender": "Male",
+          "Age": "Adult",
+          "Manner": "Neutral",
+          "Optimism": "Neutral",
+          "SocialAnxiety": "Neutral",
+          "CanBeRomanced": false,
+          "CanSocialize": false,
+          "Home": [
+            {
+              "Id": "Hekate_Backroom",
+              "Condition": null,
+              "Location": "Custom_HekateBackroom",
+              "Tile": {
+                "X": 5,
+                "Y": 8
+              },
+              "Direction": "left"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "LogName": "Hide TransformFrog as an event-only actor",
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "When": {
+        "FixTransformFrog": true
+      },
+      "Entries": {
+        "TransformFrog": {
+          "BirthSeason": null,
+          "BirthDay": 0,
+          "HomeRegion": "Other",
+          "Gender": "Male",
+          "Age": "Adult",
+          "Manner": "Neutral",
+          "Optimism": "Neutral",
+          "SocialAnxiety": "Neutral",
+          "CanBeRomanced": false,
+          "CanSocialize": false,
+          "Calendar": "HiddenAlways",
+          "Home": [
+            {
+              "Id": "Hekate_Backroom",
+              "Condition": null,
+              "Location": "Custom_HekateBackroom",
+              "Tile": {
+                "X": 10,
+                "Y": 25
+              },
+              "Direction": "down"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "LogName": "Exclude TransformFrog from festivals and social systems",
+      "Action": "EditData",
+      "Target": "Data/CustomNPCExclusions",
+      "When": {
+        "FixTransformFrog": true
+      },
+      "Entries": {
+        "TransformFrog": "All"
+      }
+    },
+    {
+      "LogName": "Load blank schedule for TransformFrog",
+      "Action": "Load",
+      "Target": "Characters/Schedules/TransformFrog",
+      "FromFile": "assets/blank.json",
+      "When": {
+        "FixTransformFrog": true
+      }
+    },
+    {
+      "LogName": "Keep TransformFrog off map outside of events",
+      "Action": "EditData",
+      "Target": "Characters/Schedules/TransformFrog",
+      "When": {
+        "FixTransformFrog": true
+      },
+      "Entries": {
+        "spring": "600 Custom_HekateBackroom 10 25 2"
+      }
+    },
+    {
+      "LogName": "Make shopkeeper NPCs static without gifts or birthdays",
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "When": {
+        "StaticShopNPCs": true
+      },
+      "Fields": {
+        "Rose": {
+          "BirthSeason": null,
+          "BirthDay": 0,
+          "CanBeRomanced": false,
+          "CanSocialize": false,
+          "Calendar": "HiddenAlways"
+        },
+        "Kay": {
+          "BirthSeason": null,
+          "BirthDay": 0,
+          "CanBeRomanced": false,
+          "CanSocialize": false,
+          "Calendar": "HiddenAlways"
+        },
+        "Hacan": {
+          "BirthSeason": null,
+          "BirthDay": 0,
+          "CanBeRomanced": false,
+          "CanSocialize": false,
+          "Calendar": "HiddenAlways"
+        },
+        "Tuxford": {
+          "BirthSeason": null,
+          "BirthDay": 0,
+          "CanBeRomanced": false,
+          "CanSocialize": false,
+          "Calendar": "HiddenAlways"
+        }
+      }
+    },
+    {
+      "LogName": "Exclude static shopkeeper NPCs from festivals and social systems",
+      "Action": "EditData",
+      "Target": "Data/CustomNPCExclusions",
+      "When": {
+        "StaticShopNPCs": true
+      },
+      "Entries": {
+        "Rose": "All",
+        "Kay": "All",
+        "Hacan": "All",
+        "Tuxford": "All"
+      }
+    },
+    {
+      "LogName": "Fix Hacan unreachable Wed3 and Fri3 dialogue keys",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Hacan",
+      "When": {
+        "StaticShopNPCs": false
+      },
+      "Entries": {
+		"Thu": "{{i18n:Hacan.Thu1}}",
+        "Sun": "{{i18n:Hacan.Sun1}}",
+        "Wed6": "{{i18n:Hacan.Wed3}}",
+        "Fri6": "{{i18n:Hacan.Fri3}}"
+      }
+    },
+    {
+      "LogName": "Load blank schedules for shopkeeper NPCs",
+      "Action": "Load",
+      "Target": "Characters/Schedules/Rose, Characters/Schedules/Kay, Characters/Schedules/Hacan, Characters/Schedules/Tuxford",
+      "FromFile": "assets/blank.json",
+      "When": {
+        "ShopkeeperSchedules": true,
+        "StaticShopNPCs": false
+      }
+    },
+    {
+      "LogName": "Add daily schedule for Rose",
+      "Action": "EditData",
+      "Target": "Characters/Schedules/Rose",
+      "When": {
+        "ShopkeeperSchedules": true,
+        "StaticShopNPCs": false
+      },
+      "Entries": {
+        "Mon": "610 Custom_Florist 2 4 0/730 Custom_Florist 9 7 0/850 Custom_Florist 6 5 2/1710 Custom_FloristGreenHouse 10 18 0/1930 Custom_Florist 6 5 2",
+        "Tue": "610 Custom_Florist 2 4 0/730 Custom_Florist 9 7 0/850 Custom_Florist 6 5 2/1710 Custom_FloristGreenHouse 10 18 0/1930 Custom_Florist 6 5 2",
+        "Wed": "610 Custom_Florist 2 4 0/730 Custom_Florist 9 7 0/850 Custom_Florist 6 5 2/1710 Custom_FloristGreenHouse 10 18 0/1930 Custom_Florist 6 5 2",
+        "Thu": "610 Custom_Florist 2 4 0/730 Custom_Florist 9 7 0/850 Custom_Florist 6 5 2/1710 Custom_FloristGreenHouse 10 18 0/1930 Custom_Florist 6 5 2",
+        "Fri": "610 Custom_Florist 2 4 0/730 Custom_Florist 9 7 0/850 Custom_Florist 6 5 2/1710 Custom_FloristGreenHouse 10 18 0/1930 Custom_Florist 6 5 2",
+        "Sat": "610 Custom_Florist 2 4 0/730 Custom_Florist 9 7 0/850 Custom_Florist 6 5 2/1710 Custom_FloristGreenHouse 10 18 0/1930 Custom_Florist 6 5 2",
+        "Sun": "610 Custom_Florist 2 4 0/850 Custom_Florist 6 5 2/1710 Custom_MainShops 10 18 2/1750 Custom_Florist 6 5 2",
+        "rain": "610 Custom_Florist 2 4 0/850 Custom_Florist 6 5 2/1710 Custom_FloristGreenHouse 10 18 0/1930 Custom_Florist 6 5 2"
+      }
+    },
+    {
+      "LogName": "Add daily schedule for Kay",
+      "Action": "EditData",
+      "Target": "Characters/Schedules/Kay",
+      "When": {
+        "ShopkeeperSchedules": true,
+        "StaticShopNPCs": false
+      },
+      "Entries": {
+        "Mon": "610 Custom_Bakery 3 8 0/850 Custom_Bakery 6 8 2/1710 Custom_MainShops 19 21 2/1750 Custom_Bakery 6 8 2",
+        "Tue": "610 Custom_Bakery 3 8 0/850 Custom_Bakery 6 8 2/1710 Custom_MainShops 19 21 2/1750 Custom_Bakery 6 8 2",
+        "Wed": "610 Custom_Bakery 3 8 0/850 Custom_Bakery 6 8 2/1710 Custom_MainShops 19 21 2/1750 Custom_Bakery 6 8 2",
+        "Thu": "610 Custom_Bakery 3 8 0/850 Custom_Bakery 6 8 2/1710 Custom_MainShops 19 21 2/1750 Custom_Bakery 6 8 2",
+        "Fri": "610 Custom_Bakery 3 8 0/850 Custom_Bakery 6 8 2/1710 Custom_MainShops 19 21 2/1750 Custom_Bakery 6 8 2",
+        "Sat": "610 Custom_Bakery 3 8 0/850 Custom_Bakery 6 8 2/1710 Custom_MainShops 19 21 2/1750 Custom_Bakery 6 8 2",
+        "Sun": "610 Custom_Bakery 3 8 0/850 Custom_Bakery 6 8 2/1710 Custom_Bakery 3 8 0/2000 Custom_Bakery 6 8 2",
+        "rain": "610 Custom_Bakery 3 8 0/850 Custom_Bakery 6 8 2/1710 Custom_Bakery 3 8 0/2000 Custom_Bakery 6 8 2"
+      }
+    },
+    {
+      "LogName": "Add daily schedule for Hacan",
+      "Action": "EditData",
+      "Target": "Characters/Schedules/Hacan",
+      "When": {
+        "ShopkeeperSchedules": true,
+        "StaticShopNPCs": false
+      },
+      "Entries": {
+        "Mon": "610 Custom_Diner 11 10 1/850 Custom_Diner 5 7 2/1710 Custom_MainShops 10 18 2/1750 Custom_Diner 5 7 2",
+        "Tue": "610 Custom_Diner 11 10 1/850 Custom_Diner 5 7 2/1710 Custom_MainShops 10 18 2/1750 Custom_Diner 5 7 2",
+        "Wed": "610 Custom_Diner 11 10 1/850 Custom_Diner 5 7 2/1710 Custom_MainShops 10 18 2/1750 Custom_Diner 5 7 2",
+        "Thu": "610 Custom_Diner 11 10 1/850 Custom_Diner 5 7 2/1710 Custom_MainShops 10 18 2/1750 Custom_Diner 5 7 2",
+        "Fri": "610 Custom_Diner 11 10 1/850 Custom_Diner 5 7 2/1710 Custom_MainShops 10 18 2/1750 Custom_Diner 5 7 2",
+        "Sat": "610 Custom_Diner 11 10 1/850 Custom_Diner 5 7 2/1710 Custom_MainShops 10 18 2/1750 Custom_Diner 5 7 2",
+        "Sun": "610 Custom_Diner 11 10 1/850 Custom_Diner 5 7 2/1710 Custom_Diner 11 10 1/2000 Custom_Diner 5 7 2",
+        "rain": "610 Custom_Diner 11 10 1/850 Custom_Diner 5 7 2/1710 Custom_Diner 11 10 1/2000 Custom_Diner 5 7 2"
+      }
+    },
+    {
+      "LogName": "Add daily schedule for Tuxford",
+      "Action": "EditData",
+      "Target": "Characters/Schedules/Tuxford",
+      "When": {
+        "ShopkeeperSchedules": true,
+        "StaticShopNPCs": false
+      },
+      "Entries": {
+        "Mon": "610 Custom_Clothier 10 12 0/850 Custom_Clothier 6 8 2/1710 Custom_MainShops 25 16 2/1750 Custom_Clothier 6 8 2",
+        "Tue": "610 Custom_Clothier 10 12 0/850 Custom_Clothier 6 8 2/1710 Custom_MainShops 25 16 2/1750 Custom_Clothier 6 8 2",
+        "Wed": "610 Custom_Clothier 10 12 0/850 Custom_Clothier 6 8 2/1710 Custom_MainShops 25 16 2/1750 Custom_Clothier 6 8 2",
+        "Thu": "610 Custom_Clothier 10 12 0/850 Custom_Clothier 6 8 2/1710 Custom_MainShops 25 16 2/1750 Custom_Clothier 6 8 2",
+        "Fri": "610 Custom_Clothier 10 12 0/850 Custom_Clothier 6 8 2/1710 Custom_MainShops 25 16 2/1750 Custom_Clothier 6 8 2",
+        "Sat": "610 Custom_Clothier 10 12 0/850 Custom_Clothier 6 8 2/1710 Custom_MainShops 25 16 2/1750 Custom_Clothier 6 8 2",
+        "Sun": "610 Custom_Clothier 10 12 0/850 Custom_Clothier 6 8 2/1710 Custom_Clothier 1 5 0/2000 Custom_Clothier 6 8 2",
+        "rain": "610 Custom_Clothier 10 12 0/850 Custom_Clothier 6 8 2/1710 Custom_Clothier 1 5 0/2000 Custom_Clothier 6 8 2"
+      }
+    }
+  ]
+}

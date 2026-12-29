@@ -1,0 +1,31 @@
+{
+  "Changes": [
+    {
+      "LogName": "Fix Crop Growth Phases and HarvestItemIds",
+      "Action": "EditData",
+      "Target": "Data/Crops",
+      "Fields": {
+        "N3cro92.CP.GardenVillage_BabysBreathSeed": {
+          "HarvestItemId": "(O)N3cro92.CP.GardenVillage_BabysBreath"
+        },
+        "N3cro92.CP.GardenVillage_CommonCamelliaSeed": {
+          "HarvestItemId": "(O)N3cro92.CP.GardenVillage_CommonCamellia"
+        },
+        "N3cro92.CP.GardenVillage_GiantAlliumSeed": {
+          "HarvestItemId": "(O)N3cro92.CP.GardenVillage_GiantAllium"
+        },
+        "N3cro92.CP.GardenVillage_MiddlemistRedSeed": {
+          "HarvestItemId": "(O)N3cro92.CP.GardenVillage_MiddlemistRed",
+          "DaysInPhase": [ 4, 6, 6, 4, 4 ]
+        },
+        "N3cro92.CP.GardenVillage_MopheadHydrangeaSeed": {
+          "HarvestItemId": "(O)N3cro92.CP.GardenVillage_MopheadHydrangea"
+        },
+        "N3cro92.CP.GardenVillage_MorningGlorySeed": {
+          "HarvestItemId": "(O)N3cro92.CP.GardenVillage_MorningGlory",
+          "DaysInPhase": [ 1, 1, 1, 1, 1, 2 ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "Changes": [
+    {
+      "LogName": "Add Names to Custom Shirts and fix Black Wedding Shirt description",
+      "Action": "EditData",
+      "Target": "Data/Shirts",
+      "Fields": {
+        "N3cro92.CP.GardenVillage_BlackTuxedo": { "Name": "Black Tuxedo" },
+        "N3cro92.CP.GardenVillage_BlackWeddingShirt": {
+          "Name": "Black Wedding Shirt",
+          "Description": "{{i18n:Description9}}"
+        },
+        "N3cro92.CP.GardenVillage_FlowerDanceBlouse": { "Name": "Flower Dance Blouse" },
+        "N3cro92.CP.GardenVillage_FlowerDanceShirt": { "Name": "Flower Dance Shirt" },
+        "N3cro92.CP.GardenVillage_FlowerDanceTuxedo": { "Name": "Flower Dance Tuxedo" },
+        "N3cro92.CP.GardenVillage_WhiteTuxedo": { "Name": "White Tuxedo" }
+      }
+    },
+    {
+      "LogName": "Add Names to Custom Pants",
+      "Action": "EditData",
+      "Target": "Data/Pants",
+      "Fields": {
+        "N3cro92.CP.GardenVillage_BlackDressPants": { "Name": "Black Dress Pants" },
+        "N3cro92.CP.GardenVillage_FlowerDancePants": { "Name": "Flower Dance Pants" },
+        "N3cro92.CP.GardenVillage_FlowerDanceSkirt": { "Name": "Flower Dance Skirt" },
+        "N3cro92.CP.GardenVillage_WhiteDressPants": { "Name": "White Dress Pants" },
+        "N3cro92.CP.GardenVillage_LongBridalDress": { "Name": "Long Bridal Dress" },
+        "N3cro92.CP.GardenVillage_ShortBridalDress": { "Name": "Short Bridal Dress" },
+        "N3cro92.CP.GardenVillage_SimpelBridalDress": { "Name": "Simple Bridal Dress" }
+      }
+    },
+    {
+      "LogName": "Fix Violet Rubber Boots typos",
+      "Action": "EditData",
+      "Target": "Data/Boots",
+      "Entries": {
+        "N3cro92.CP.GardenVillage_ViolettRubberBoots": "Violet Rubber Boots/{{i18n:Description13}}/500/0/1/2/{{i18n:DisplayName13}}/N3cro92.CP.GardenVillage\\ViolettRubberBootsColor/0/N3cro92.CP.GardenVillage\\ViolettRubberBoots"
+      }
+    }
+  ]
+}

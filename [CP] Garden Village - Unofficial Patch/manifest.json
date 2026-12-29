@@ -1,0 +1,17 @@
+{
+  "Name": "Garden Village Reloaded - Unofficial Patch",
+  "Author": "malts",
+  "Version": "1.0.0",
+  "Description": "Patches and Fixes for Garden Village Reloaded.",
+  "UniqueID": "malts.CP.GardenVillagePatch",
+  "MinimumApiVersion": "4.0.0",
+  "ContentPackFor": {
+    "UniqueID": "Pathoschild.ContentPatcher"
+  },
+  "Dependencies": [
+    {
+      "UniqueID": "N3cro92.CP.GardenVillage",
+      "IsRequired": true
+    }
+  ]
+}

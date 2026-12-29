@@ -1,0 +1,21 @@
+{
+  "Name": "Witch Garden - Garden Village Artisanry Patch",
+  "Author": "Custom Patch",
+  "Version": "1.0.0",
+  "Description": "Moves Willow Witch Garden seeds from Pierre's SeedShop to Hekate's Artisanry shop in Garden Village.",
+  "UniqueID": "Custom.WitchGardenArtisanryPatch",
+  "MinimumApiVersion": "4.0.0",
+  "ContentPackFor": {
+    "UniqueID": "Pathoschild.ContentPatcher"
+  },
+  "Dependencies": [
+    {
+      "UniqueID": "willowdove01.WitchGarden",
+      "IsRequired": true
+    },
+    {
+      "UniqueID": "N3cro92.CP.GardenVillage",
+      "IsRequired": true
+    }
+  ]
+}

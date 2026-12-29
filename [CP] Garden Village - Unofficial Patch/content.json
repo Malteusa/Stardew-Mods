@@ -1,0 +1,37 @@
+{
+  "Format": "2.8.0",
+  "ConfigSchema": {
+    "ModCompatRenames": {
+      "AllowValues": "true, false",
+      "Default": "true",
+      "Description": "Renames Morning Glory to Dawnflower and Century Egg to Preserved Egg to avoid naming conflicts with other mods."
+    },
+    "ShopkeeperSchedules": {
+      "AllowValues": "true, false",
+      "Default": "true",
+      "Description": "Gives Rose, Kay, Hacan, and Tuxford daily schedules instead of standing at their counters 24/7. Ignored when StaticShopNPCs is enabled."
+    },
+    "StaticShopNPCs": {
+      "AllowValues": "true, false",
+      "Default": "false",
+      "Description": "Turns Rose, Kay, Hacan, and Tuxford into static shopkeepers with no gifts, birthdays, calendar entries, or schedules."
+    },
+    "FixTransformFrog": {
+      "AllowValues": "true, false",
+      "Default": "true",
+      "Description": "Removes TransformFrog's birthday/calendar entry, adds NPC exclusions, and keeps the event-only actor hidden off-map outside of cutscenes."
+    },
+	"ShopkeeperFriendshipRewards": {
+      "AllowValues": "true, false",
+      "Default": "true",
+      "Description": "Updates Rose, Kay, Hacan, and Tuxford's gift tastes and adds heart-tier dialogue and mail gifts. Only active when StaticShopNPCs is false."
+    }
+  },
+  "Changes": [
+    {
+      "LogName": "Include Patch Modules",
+      "Action": "Include",
+      "FromFile": "Data/Objects.json, Data/Crops.json, Data/Clothes.json, Data/Machines.json, Data/Shops.json, Data/CharactersAndGifts.json, Data/NPCs.json, Data/ShopkeeperRewards.json, Data/EventsAndDialogue.json, Data/Maps.json"
+    }
+  ]
+}

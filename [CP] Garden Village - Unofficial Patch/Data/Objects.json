@@ -1,0 +1,134 @@
+{
+  "Changes": [
+    {
+      "LogName": "Replace Morning Glory Seed Sprite",
+      "Action": "EditImage",
+      "Target": "Mods/N3cro92.CP.GardenVillage/MorningGlorySeed",
+      "FromFile": "assets/MorningGlorySeed.png",
+      "PatchMode": "Replace"
+    },
+    {
+      "LogName": "Fix Categories, Shipping, Names, and ContextTags",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "Fields": {
+        "N3cro92.CP.GardenVillage_DozenDarkPinkRoses": {
+          "Name": "Dozen Dark Pink Roses",
+          "Category": 0,
+          "ExcludeFromShippingCollection": true,
+          "ContextTags": [ "color_dark_pink", "bouquet_item" ]
+        },
+        "N3cro92.CP.GardenVillage_DozenLightPinkRoses": {
+          "Name": "Dozen Light Pink Roses",
+          "Category": 0,
+          "ExcludeFromShippingCollection": true,
+          "ContextTags": [ "color_pink", "bouquet_item" ]
+        },
+        "N3cro92.CP.GardenVillage_DozenWhiteRoses": {
+          "Name": "Dozen White Roses",
+          "Category": 0,
+          "ExcludeFromShippingCollection": true,
+          "ContextTags": [ "color_white", "bouquet_item" ]
+        },
+        "N3cro92.CP.GardenVillage_DozenYellowRoses": {
+          "Name": "Dozen Yellow Roses",
+          "Category": 0,
+          "ExcludeFromShippingCollection": true,
+          "ContextTags": [ "color_yellow", "bouquet_item" ]
+        },
+        "N3cro92.CP.GardenVillage_DozenRedRoses": {
+          "Name": "Dozen Red Roses",
+          "Category": 0,
+          "ExcludeFromShippingCollection": true,
+          "ContextTags": [ "color_red", "bouquet_item" ]
+        },
+        "N3cro92.CP.GardenVillage_SlimeCheese": {
+          "Name": "Slime Cheese",
+          "ContextTags": [ "color_green", "cheese_item", "slime_item" ]
+        },
+        "N3cro92.CP.GardenVillage_SlimeMayonnaise": {
+          "Name": "Slime Mayonnaise",
+          "ContextTags": [ "color_green", "mayonnaise_item", "slime_item" ]
+        },
+        "N3cro92.CP.GardenVillage_CenturyEgg": {
+          "Name": "Century Egg",
+          "ContextTags": [ "color_dark_orange", "century_egg_item" ]
+        },
+        "N3cro92.CP.GardenVillage_BatWingSandwich": {
+          "ContextTags": [ "color_brown", "food_savory" ]
+        },
+        "N3cro92.CP.GardenVillage_BabysBreathSeed": {
+          "Name": "Baby's Breath Seeds",
+          "ContextTags": [ "seed_item", "flower_seed_item", "color_white" ]
+        },
+        "N3cro92.CP.GardenVillage_CommonCamelliaSeed": {
+          "Name": "Common Camellia Seeds",
+          "ContextTags": [ "seed_item", "flower_seed_item", "color_pink" ]
+        },
+        "N3cro92.CP.GardenVillage_GiantAlliumSeed": {
+          "Name": "Giant Allium Seeds",
+          "ContextTags": [ "seed_item", "flower_seed_item", "color_purple" ]
+        },
+        "N3cro92.CP.GardenVillage_MiddlemistRedSeed": {
+          "Name": "Middlemist Red Seeds",
+          "ContextTags": [ "seed_item", "flower_seed_item", "color_red" ]
+        },
+        "N3cro92.CP.GardenVillage_MopheadHydrangeaSeed": {
+          "Name": "Mophead Hydrangea Seeds",
+          "ContextTags": [ "seed_item", "flower_seed_item", "color_blue" ]
+        },
+        "N3cro92.CP.GardenVillage_MorningGlorySeed": {
+          "Name": "Morning Glory Seeds",
+          "ContextTags": [ "seed_item", "flower_seed_item", "color_blue" ]
+        },
+        "N3cro92.CP.GardenVillage_BabysBreath": {
+          "Name": "Baby's Breath",
+          "ContextTags": [ "flower_item", "color_white" ]
+        },
+        "N3cro92.CP.GardenVillage_CommonCamellia": {
+          "Name": "Common Camellia",
+          "ContextTags": [ "flower_item", "color_white" ]
+        },
+        "N3cro92.CP.GardenVillage_GiantAllium": {
+          "Name": "Giant Allium",
+          "Description": "{{i18n:Description39}}",
+          "ContextTags": [ "flower_item", "color_white" ]
+        },
+        "N3cro92.CP.GardenVillage_MiddlemistRed": {
+          "Name": "Middlemist Red",
+          "ContextTags": [ "flower_item", "color_red" ]
+        },
+        "N3cro92.CP.GardenVillage_MopheadHydrangea": {
+          "Name": "Mophead Hydrangea",
+          "ContextTags": [ "flower_item", "color_white" ]
+        },
+        "N3cro92.CP.GardenVillage_MorningGlory": {
+          "Name": "Morning Glory",
+          "ContextTags": [ "flower_item", "color_blue" ]
+        }
+      }
+    },
+    {
+      "LogName": "Apply mod-compat item renames",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "When": {
+        "ModCompatRenames": true
+      },
+      "Fields": {
+        "N3cro92.CP.GardenVillage_CenturyEgg": {
+          "Name": "Preserved Egg",
+          "DisplayName": "{{i18n:DisplayName30}}"
+        },
+        "N3cro92.CP.GardenVillage_MorningGlorySeed": {
+          "Name": "Dawnflower Seeds",
+          "DisplayName": "{{i18n:DisplayName36}}"
+        },
+        "N3cro92.CP.GardenVillage_MorningGlory": {
+          "Name": "Dawnflower",
+          "DisplayName": "{{i18n:DisplayName42}}"
+        }
+      }
+    }
+  ]
+}

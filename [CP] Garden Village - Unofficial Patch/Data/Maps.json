@@ -1,0 +1,32 @@
+{
+  "Changes": [
+    {
+      "LogName": "Apply mod-compat map string rename",
+      "Action": "EditData",
+      "Target": "Strings/StringsFromMaps",
+      "When": {
+        "ModCompatRenames": true
+      },
+      "Entries": {
+        "Flowers8": "{{i18n:Flowers8}}"
+      }
+    },
+    {
+      "LogName": "Fix Central Station ticket machine network from Train to Bus",
+      "Action": "EditMap",
+      "Target": "Maps/Custom_MainShops",
+      "When": {
+        "HasMod": "Pathoschild.CentralStation.Content"
+      },
+      "MapTiles": [
+        {
+          "Position": { "X": 14, "Y": 17 },
+          "Layer": "Buildings",
+          "SetProperties": {
+            "Action": "CentralStation Bus"
+          }
+        }
+      ]
+    }
+  ]
+}

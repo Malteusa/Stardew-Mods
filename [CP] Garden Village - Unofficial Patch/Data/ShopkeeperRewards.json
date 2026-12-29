@@ -1,0 +1,173 @@
+{
+  "Changes": [
+    {
+      "LogName": "Give Rose, Kay, Hacan, and Tuxford gift tastes",
+      "Action": "EditData",
+      "Target": "Data/NPCGiftTastes",
+      "When": {
+        "ShopkeeperFriendshipRewards": true,
+        "StaticShopNPCs": false
+      },
+      "Entries": {
+        "Rose": "{{i18n:gifts.Rose.love}}/595 593 N3cro92.CP.GardenVillage_MiddlemistRed N3cro92.CP.GardenVillage_MopheadHydrangea N3cro92.CP.GardenVillage_DozenRedRoses/{{i18n:gifts.Rose.like}}/591 597 421 340 N3cro92.CP.GardenVillage_BabysBreath N3cro92.CP.GardenVillage_CommonCamellia N3cro92.CP.GardenVillage_GiantAllium N3cro92.CP.GardenVillage_MorningGlory/{{i18n:gifts.Rose.dislike}}/330 283/{{i18n:gifts.Rose.hate}}/766 308 N3cro92.CP.GardenVillage_SlimeCheese N3cro92.CP.GardenVillage_SlimeMayonnaise/{{i18n:gifts.Rose.neutral}}//",
+        "Kay": "{{i18n:gifts.Kay.love}}/220 221 731 651 636/{{i18n:gifts.Kay.like}}/223 245 246 613 634 638 340/{{i18n:gifts.Kay.dislike}}/248 167/{{i18n:gifts.Kay.hate}}/766 308 N3cro92.CP.GardenVillage_SlimeCheese N3cro92.CP.GardenVillage_SlimeMayonnaise N3cro92.CP.GardenVillage_BatWingSandwich/{{i18n:gifts.Kay.neutral}}//",
+        "Hacan": "{{i18n:gifts.Hacan.love}}/253 201 206 237 241/{{i18n:gifts.Hacan.like}}/395 195 213 224 235 727 903/{{i18n:gifts.Hacan.dislike}}/167 346/{{i18n:gifts.Hacan.hate}}/766 308 N3cro92.CP.GardenVillage_SlimeCheese N3cro92.CP.GardenVillage_SlimeMayonnaise N3cro92.CP.GardenVillage_BatWingSandwich/{{i18n:gifts.Hacan.neutral}}//",
+        "Tuxford": "{{i18n:gifts.Tuxford.love}}/428 440 72 60 N3cro92.CP.GardenVillage_MiddlemistRed/{{i18n:gifts.Tuxford.like}}/444 62 64 66 68 70 593/{{i18n:gifts.Tuxford.dislike}}/330 390 167/{{i18n:gifts.Tuxford.hate}}/766 308 N3cro92.CP.GardenVillage_SlimeCheese N3cro92.CP.GardenVillage_SlimeMayonnaise/{{i18n:gifts.Tuxford.neutral}}//"
+      }
+    },
+    {
+      "LogName": "Add heart dialogue for Rose",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Rose",
+      "When": {
+        "ShopkeeperFriendshipRewards": true,
+        "StaticShopNPCs": false
+      },
+      "Entries": {
+        "Mon2": "{{i18n:Rose.Mon2}}",
+        "Thu4": "{{i18n:Rose.Thu4}}",
+        "Sat6": "{{i18n:Rose.Sat6}}",
+        "Sun8": "{{i18n:Rose.Sun8}}"
+      }
+    },
+    {
+      "LogName": "Add heart dialogue for Kay",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Kay",
+      "When": {
+        "ShopkeeperFriendshipRewards": true,
+        "StaticShopNPCs": false
+      },
+      "Entries": {
+        "Tue2": "{{i18n:Kay.Tue2}}",
+        "Thu4": "{{i18n:Kay.Thu4}}",
+        "Sat6": "{{i18n:Kay.Sat6}}",
+        "Sun8": "{{i18n:Kay.Sun8}}"
+      }
+    },
+    {
+      "LogName": "Add heart dialogue for Hacan",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Hacan",
+      "When": {
+        "ShopkeeperFriendshipRewards": true,
+        "StaticShopNPCs": false
+      },
+      "Entries": {
+        "Tue2": "{{i18n:Hacan.Tue2_Heart}}",
+        "Wed4": "{{i18n:Hacan.Wed4_Heart}}",
+        "Fri6": "{{i18n:Hacan.Fri6}}",
+        "Sun8": "{{i18n:Hacan.Sun8}}"
+      }
+    },
+    {
+      "LogName": "Add heart dialogue for Tuxford",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Tuxford",
+      "When": {
+        "ShopkeeperFriendshipRewards": true,
+        "StaticShopNPCs": false
+      },
+      "Entries": {
+        "Mon2": "{{i18n:Tux.Mon2}}",
+        "Thu4": "{{i18n:Tux.Thu4}}",
+        "Sat6": "{{i18n:Tux.Sat6}}",
+        "Sun8": "{{i18n:Tux.Sun8}}"
+      }
+    },
+    {
+      "LogName": "Add shopkeeper friendship reward mail",
+      "Action": "EditData",
+      "Target": "Data/mail",
+      "When": {
+        "ShopkeeperFriendshipRewards": true,
+        "StaticShopNPCs": false
+      },
+      "Entries": {
+        "malts_GV_Rose_Seeds": "{{i18n:Mail.Rose.Seeds.Body}}[#]{{i18n:Mail.Rose.Seeds.Title}}",
+        "malts_GV_Rose_Middlemist": "{{i18n:Mail.Rose.Middlemist.Body}}[#]{{i18n:Mail.Rose.Middlemist.Title}}",
+        "malts_GV_Kay_MapleBar": "{{i18n:Mail.Kay.MapleBar.Body}}[#]{{i18n:Mail.Kay.MapleBar.Title}}",
+        "malts_GV_Kay_PinkCake": "{{i18n:Mail.Kay.PinkCake.Body}}[#]{{i18n:Mail.Kay.PinkCake.Title}}",
+        "malts_GV_Hacan_Coffee": "{{i18n:Mail.Hacan.Coffee.Body}}[#]{{i18n:Mail.Hacan.Coffee.Title}}",
+        "malts_GV_Hacan_Espresso": "{{i18n:Mail.Hacan.Espresso.Body}}[#]{{i18n:Mail.Hacan.Espresso.Title}}",
+        "malts_GV_Tuxford_Wool": "{{i18n:Mail.Tuxford.Wool.Body}}[#]{{i18n:Mail.Tuxford.Wool.Title}}",
+        "malts_GV_Tuxford_Cloth": "{{i18n:Mail.Tuxford.Cloth.Body}}[#]{{i18n:Mail.Tuxford.Cloth.Title}}"
+      }
+    },
+    {
+      "LogName": "Add shopkeeper friendship mail trigger actions",
+      "Action": "EditData",
+      "Target": "Data/TriggerActions",
+      "When": {
+        "ShopkeeperFriendshipRewards": true,
+        "StaticShopNPCs": false
+      },
+      "Entries": {
+        "malts.CP.GardenVillagePatch_Rose_Seeds": {
+          "Id": "malts.CP.GardenVillagePatch_Rose_Seeds",
+          "Trigger": "DayStarted",
+          "Condition": "PLAYER_HEARTS Current Rose 3",
+          "Actions": [
+            "AddMail Current malts_GV_Rose_Seeds tomorrow"
+          ]
+        },
+        "malts.CP.GardenVillagePatch_Rose_Middlemist": {
+          "Id": "malts.CP.GardenVillagePatch_Rose_Middlemist",
+          "Trigger": "DayStarted",
+          "Condition": "PLAYER_HEARTS Current Rose 6",
+          "Actions": [
+            "AddMail Current malts_GV_Rose_Middlemist tomorrow"
+          ]
+        },
+        "malts.CP.GardenVillagePatch_Kay_MapleBar": {
+          "Id": "malts.CP.GardenVillagePatch_Kay_MapleBar",
+          "Trigger": "DayStarted",
+          "Condition": "PLAYER_HEARTS Current Kay 3",
+          "Actions": [
+            "AddMail Current malts_GV_Kay_MapleBar tomorrow"
+          ]
+        },
+        "malts.CP.GardenVillagePatch_Kay_PinkCake": {
+          "Id": "malts.CP.GardenVillagePatch_Kay_PinkCake",
+          "Trigger": "DayStarted",
+          "Condition": "PLAYER_HEARTS Current Kay 6",
+          "Actions": [
+            "AddMail Current malts_GV_Kay_PinkCake tomorrow"
+          ]
+        },
+        "malts.CP.GardenVillagePatch_Hacan_Coffee": {
+          "Id": "malts.CP.GardenVillagePatch_Hacan_Coffee",
+          "Trigger": "DayStarted",
+          "Condition": "PLAYER_HEARTS Current Hacan 3",
+          "Actions": [
+            "AddMail Current malts_GV_Hacan_Coffee tomorrow"
+          ]
+        },
+        "malts.CP.GardenVillagePatch_Hacan_Espresso": {
+          "Id": "malts.CP.GardenVillagePatch_Hacan_Espresso",
+          "Trigger": "DayStarted",
+          "Condition": "PLAYER_HEARTS Current Hacan 6",
+          "Actions": [
+            "AddMail Current malts_GV_Hacan_Espresso tomorrow"
+          ]
+        },
+        "malts.CP.GardenVillagePatch_Tuxford_Wool": {
+          "Id": "malts.CP.GardenVillagePatch_Tuxford_Wool",
+          "Trigger": "DayStarted",
+          "Condition": "PLAYER_HEARTS Current Tuxford 3",
+          "Actions": [
+            "AddMail Current malts_GV_Tuxford_Wool tomorrow"
+          ]
+        },
+        "malts.CP.GardenVillagePatch_Tuxford_Cloth": {
+          "Id": "malts.CP.GardenVillagePatch_Tuxford_Cloth",
+          "Trigger": "DayStarted",
+          "Condition": "PLAYER_HEARTS Current Tuxford 6",
+          "Actions": [
+            "AddMail Current malts_GV_Tuxford_Cloth tomorrow"
+          ]
+        }
+      }
+    }
+  ]
+}

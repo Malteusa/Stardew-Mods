@@ -1,0 +1,405 @@
+{
+  "Changes": [
+    {
+      "LogName": "Allow selling bouquets at GVFlorist",
+      "Action": "EditData",
+      "Target": "Data/Shops",
+      "Fields": {
+        "GVFlorist": {
+          "SalableItemTags": [
+            "category_flowers",
+            "category_vegetable",
+            "category_greens",
+            "category_seeds",
+            "bouquet_item"
+          ]
+        }
+      }
+    },
+    {
+      "LogName": "Fix BatWingSandwich recipe purchase action",
+      "Action": "EditData",
+      "Target": "Data/Shops",
+      "TargetField": [ "GVRecipes", "Items" ],
+      "Fields": {
+        "N3cro92.CP.GardenVillage_BatWingSandwichRecipe": {
+          "ActionsOnPurchase": [
+            "MarkCookingRecipeKnown All BatWingSandwich"
+          ]
+        }
+      }
+    },
+    {
+      "LogName": "Fix GVMachines recipe purchase actions and stock reset GSQ",
+      "Action": "EditData",
+      "Target": "Data/Shops",
+      "Fields": {
+        "GVMachines": {
+          "Items": [
+            {
+              "Id": "N3cro92.CP.GardenVillage_CopperOre",
+              "ItemId": "(O)378",
+              "Price": 150,
+              "AvailableStock": 10,
+              "AvailableStockReset": "DAY_OF_WEEK Monday Thursday"
+            },
+            {
+              "Id": "N3cro92.CP.GardenVillage_GoldOre",
+              "ItemId": "(O)384",
+              "Price": 400,
+              "AvailableStock": 10,
+              "AvailableStockReset": "DAY_OF_WEEK Monday Thursday"
+            },
+            {
+              "Id": "N3cro92.CP.GardenVillage_IronOre",
+              "ItemId": "(O)380",
+              "Price": 250,
+              "AvailableStock": 10,
+              "AvailableStockReset": "DAY_OF_WEEK Monday Thursday"
+            },
+            {
+              "Id": "N3cro92.CP.GardenVillage_IridiumOre",
+              "ItemId": "(O)386",
+              "Price": 1200,
+              "AvailableStock": 10,
+              "AvailableStockReset": "DAY_OF_WEEK Monday Thursday"
+            },
+            {
+              "Id": "N3cro92.CP.GardenVillage_CopperBar",
+              "ItemId": "(O)334",
+              "Price": 750,
+              "AvailableStock": 3,
+              "AvailableStockReset": "DAY_OF_WEEK Monday Thursday"
+            },
+            {
+              "Id": "N3cro92.CP.GardenVillage_IronBar",
+              "ItemId": "(O)335",
+              "Price": 1250,
+              "AvailableStock": 3,
+              "AvailableStockReset": "DAY_OF_WEEK Monday Thursday"
+            },
+            {
+              "Id": "N3cro92.CP.GardenVillage_GoldBar",
+              "ItemId": "(O)336",
+              "Price": 2000,
+              "AvailableStock": 3,
+              "AvailableStockReset": "DAY_OF_WEEK Monday Thursday"
+            },
+            {
+              "Id": "N3cro92.CP.GardenVillage_IridiumBar",
+              "ItemId": "(O)337",
+              "Price": 5000,
+              "AvailableStock": 3,
+              "AvailableStockReset": "DAY_OF_WEEK Monday Thursday"
+            },
+            {
+              "Id": "N3cro92.CP.GardenVillage_EggCaskRecipe",
+              "ItemId": "(BC)N3cro92.CP.GardenVillage_EggCask",
+              "IsRecipe": true,
+              "Price": 300,
+              "AvailableStock": 1,
+              "ActionsOnPurchase": [
+                "MarkCraftingRecipeKnown All EggCask"
+              ]
+            },
+            {
+              "Id": "N3cro92.CP.GardenVillage_SlimePressRecipe",
+              "ItemId": "(BC)N3cro92.CP.GardenVillage_SlimePress",
+              "IsRecipe": true,
+              "Price": 300,
+              "AvailableStock": 1,
+              "ActionsOnPurchase": [
+                "MarkCraftingRecipeKnown All SlimePress"
+              ]
+            },
+            {
+              "Id": "N3cro92.CP.GardenVillage_SlimeMayonnaiseMachineRecipe",
+              "ItemId": "(BC)N3cro92.CP.GardenVillage_SlimeMayonnaiseMachine",
+              "IsRecipe": true,
+              "Price": 300,
+              "AvailableStock": 1,
+              "ActionsOnPurchase": [
+                "MarkCraftingRecipeKnown All SlimeMayonnaiseMachine"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "LogName": "Fix FlowerDancePants ItemId and remove Hat Mouse hats in GVClothier",
+      "Action": "EditData",
+      "Target": "Data/Shops",
+      "Fields": {
+        "GVClothier": {
+          "Items": [
+            {
+              "Id": "N3cro92.CP.GardenVillage_BlackDressPants",
+              "ItemId": "(P)N3cro92.CP.GardenVillage_BlackDressPants",
+              "Price": 20000,
+              "AvailableStock": 1
+            },
+            {
+              "Id": "N3cro92.CP.GardenVillage_BlackDressShoes",
+              "ItemId": "(B)N3cro92.CP.GardenVillage_BlackDressShoes",
+              "Price": 10000,
+              "AvailableStock": 1
+            },
+            {
+              "Id": "N3cro92.CP.GardenVillage_BlackTuxedo",
+              "ItemId": "(S)N3cro92.CP.GardenVillage_BlackTuxedo",
+              "Price": 20000,
+              "AvailableStock": 1
+            },
+            {
+              "Id": "N3cro92.CP.GardenVillage_BlackWeddingShirt",
+              "ItemId": "(S)N3cro92.CP.GardenVillage_BlackWeddingShirt",
+              "Price": 20000,
+              "AvailableStock": 1
+            },
+            {
+              "Id": "N3cro92.CP.GardenVillage_BlueRubberBoots",
+              "ItemId": "(B)N3cro92.CP.GardenVillage_BlueRubberBoots",
+              "Price": 500,
+              "AvailableStock": 1
+            },
+            {
+              "Id": "N3cro92.CP.GardenVillage_GreenRubberBoots",
+              "ItemId": "(B)N3cro92.CP.GardenVillage_GreenRubberBoots",
+              "Price": 500,
+              "AvailableStock": 1
+            },
+            {
+              "Id": "N3cro92.CP.GardenVillage_RedRubberBoots",
+              "ItemId": "(B)N3cro92.CP.GardenVillage_RedRubberBoots",
+              "Price": 500,
+              "AvailableStock": 1
+            },
+            {
+              "Id": "N3cro92.CP.GardenVillage_ViolettRubberBoots",
+              "ItemId": "(B)N3cro92.CP.GardenVillage_ViolettRubberBoots",
+              "Price": 500,
+              "AvailableStock": 1
+            },
+            {
+              "Id": "N3cro92.CP.GardenVillage_YellowRubberBoots",
+              "ItemId": "(B)N3cro92.CP.GardenVillage_YellowRubberBoots",
+              "Price": 500,
+              "AvailableStock": 1
+            },
+            {
+              "Id": "N3cro92.CP.GardenVillage_BlueSneakers",
+              "ItemId": "(B)N3cro92.CP.GardenVillage_BlueSneakers",
+              "Price": 2000,
+              "AvailableStock": 1
+            },
+            {
+              "Id": "N3cro92.CP.GardenVillage_FlowerCrown",
+              "ItemId": "(H)N3cro92.CP.GardenVillage_FlowerCrown",
+              "Price": 10000,
+              "AvailableStock": 1,
+              "Condition": "SEASON Spring, DAY_OF_WEEK Monday"
+            },
+            {
+              "Id": "N3cro92.CP.GardenVillage_FlowerDanceBlouse",
+              "ItemId": "(S)N3cro92.CP.GardenVillage_FlowerDanceBlouse",
+              "Price": 20000,
+              "AvailableStock": 1,
+              "Condition": "SEASON Spring, DAY_OF_WEEK Monday"
+            },
+            {
+              "Id": "N3cro92.CP.GardenVillage_FlowerDancePants",
+              "ItemId": "(P)N3cro92.CP.GardenVillage_FlowerDancePants",
+              "Price": 20000,
+              "AvailableStock": 1,
+              "Condition": "SEASON Spring, DAY_OF_WEEK Monday"
+            },
+            {
+              "Id": "N3cro92.CP.GardenVillage_FlowerDanceShirt",
+              "ItemId": "(S)N3cro92.CP.GardenVillage_FlowerDanceShirt",
+              "Price": 20000,
+              "AvailableStock": 1,
+              "Condition": "SEASON Spring, DAY_OF_WEEK Monday"
+            },
+            {
+              "Id": "N3cro92.CP.GardenVillage_FlowerDanceSkirt",
+              "ItemId": "(P)N3cro92.CP.GardenVillage_FlowerDanceSkirt",
+              "Price": 20000,
+              "AvailableStock": 1,
+              "Condition": "SEASON Spring, DAY_OF_WEEK Monday"
+            },
+            {
+              "Id": "N3cro92.CP.GardenVillage_FlowerDanceTuxedo",
+              "ItemId": "(S)N3cro92.CP.GardenVillage_FlowerDanceTuxedo",
+              "Price": 20000,
+              "AvailableStock": 1,
+              "Condition": "SEASON Spring, YEAR 2, DAY_OF_WEEK Monday"
+            },
+            {
+              "Id": "N3cro92.CP.GardenVillage_LongBridalDress",
+              "ItemId": "(P)N3cro92.CP.GardenVillage_LongBridalDress",
+              "Price": 20000,
+              "AvailableStock": 1
+            },
+            {
+              "Id": "N3cro92.CP.GardenVillage_ShortBridalDress",
+              "ItemId": "(P)N3cro92.CP.GardenVillage_ShortBridalDress",
+              "Price": 20000,
+              "AvailableStock": 1
+            },
+            {
+              "Id": "N3cro92.CP.GardenVillage_SimpelBridalDress",
+              "ItemId": "(P)N3cro92.CP.GardenVillage_SimpelBridalDress",
+              "Price": 20000,
+              "AvailableStock": 1
+            },
+            {
+              "Id": "N3cro92.CP.GardenVillage_WhiteDressPants",
+              "ItemId": "(P)N3cro92.CP.GardenVillage_WhiteDressPants",
+              "Price": 20000,
+              "AvailableStock": 1
+            },
+            {
+              "Id": "N3cro92.CP.GardenVillage_WhiteDressShoes",
+              "ItemId": "(B)N3cro92.CP.GardenVillage_WhiteDressShoes",
+              "Price": 10000,
+              "AvailableStock": 1
+            },
+            {
+              "Id": "N3cro92.CP.GardenVillage_WhiteTuxedo",
+              "ItemId": "(S)N3cro92.CP.GardenVillage_WhiteTuxedo",
+              "Price": 20000,
+              "AvailableStock": 1
+            },
+            { "Id": "(S)1265", "ItemId": "(S)1265", "Price": 1000, "AvailableStock": 1 },
+            { "Id": "(H)47", "ItemId": "(H)47", "Price": 2500, "AvailableStock": 1 },
+            { "Id": "(S)1184", "ItemId": "(S)1184", "Price": 1000, "AvailableStock": 1 },
+            { "Id": "(B)504", "ItemId": "(B)504", "Price": 500, "AvailableStock": 1 },
+            { "Id": "(B)505", "ItemId": "(B)505", "Price": 500, "AvailableStock": 1 },
+            { "Id": "(B)508", "ItemId": "(B)508", "Price": 1250, "AvailableStock": 1 },
+            { "Id": "(B)806", "ItemId": "(B)806", "Price": 2000, "AvailableStock": 1 },
+            { "Id": "(S)1183", "ItemId": "(S)1183", "Price": 500, "AvailableStock": 1 },
+            { "Id": "(S)1186", "ItemId": "(S)1186", "Price": 500, "AvailableStock": 1 },
+            { "Id": "(S)1185", "ItemId": "(S)1185", "Price": 500, "AvailableStock": 1 },
+            { "Id": "(S)1192", "ItemId": "(S)1192", "Price": 500, "AvailableStock": 1 },
+            { "Id": "(S)1193", "ItemId": "(S)1193", "Price": 500, "AvailableStock": 1 },
+            { "Id": "(S)1195", "ItemId": "(S)1195", "Price": 500, "AvailableStock": 1 },
+            { "Id": "(S)1197", "ItemId": "(S)1197", "Price": 500, "AvailableStock": 1 },
+            { "Id": "(S)1201", "ItemId": "(S)1201", "Price": 500, "AvailableStock": 1 },
+            { "Id": "(S)1202", "ItemId": "(S)1202", "Price": 500, "AvailableStock": 1 },
+            { "Id": "(S)1200", "ItemId": "(S)1200", "Price": 500, "AvailableStock": 1 }
+          ]
+        }
+      }
+    },
+    {
+      "LogName": "Preserve Baubles items in GVClothier",
+      "Action": "EditData",
+      "Target": "Data/Shops",
+      "When": {
+        "HasMod": "appleseed.BCP"
+      },
+      "TargetField": [ "GVClothier", "Items" ],
+      "Entries": {
+        "appleseed.BCP.RedCloth": {
+          "Id": "appleseed.BCP.RedCloth",
+          "ItemId": "(O)appleseed.BCP.RedCloth",
+          "Price": 980,
+          "AvailableStock": 3,
+          "AvailableStockReset": "ANY \"DAY_OF_WEEK Monday\""
+        },
+        "appleseed.BCP.YellowCloth": {
+          "Id": "appleseed.BCP.YellowCloth",
+          "ItemId": "(O)appleseed.BCP.YellowCloth",
+          "Price": 980,
+          "AvailableStock": 3,
+          "AvailableStockReset": "ANY \"DAY_OF_WEEK Monday\""
+        },
+        "appleseed.BCP.BlueCloth": {
+          "Id": "appleseed.BCP.BlueCloth",
+          "ItemId": "(O)appleseed.BCP.BlueCloth",
+          "Price": 980,
+          "AvailableStock": 3,
+          "AvailableStockReset": "ANY \"DAY_OF_WEEK Monday\""
+        },
+        "appleseed.BCP.OrangeCloth": {
+          "Id": "appleseed.BCP.OrangeCloth",
+          "ItemId": "(O)appleseed.BCP.OrangeCloth",
+          "Price": 1040,
+          "AvailableStock": 3,
+          "AvailableStockReset": "ANY \"DAY_OF_WEEK Monday\""
+        },
+        "appleseed.BCP.GreenCloth": {
+          "Id": "appleseed.BCP.GreenCloth",
+          "ItemId": "(O)appleseed.BCP.GreenCloth",
+          "Price": 1040,
+          "AvailableStock": 3,
+          "AvailableStockReset": "ANY \"DAY_OF_WEEK Monday\""
+        },
+        "appleseed.BCP.VioletCloth": {
+          "Id": "appleseed.BCP.VioletCloth",
+          "ItemId": "(O)appleseed.BCP.VioletCloth",
+          "Price": 1040,
+          "AvailableStock": 3,
+          "AvailableStockReset": "ANY \"DAY_OF_WEEK Monday\""
+        },
+        "appleseed.BCP.BrownCloth": {
+          "Id": "appleseed.BCP.BrownCloth",
+          "ItemId": "(O)appleseed.BCP.BrownCloth",
+          "Price": 1090,
+          "AvailableStock": 3,
+          "AvailableStockReset": "ANY \"DAY_OF_WEEK Monday\""
+        },
+        "appleseed.BCP.BlackCloth": {
+          "Id": "appleseed.BCP.BlackCloth",
+          "ItemId": "(O)appleseed.BCP.BlackCloth",
+          "Price": 980,
+          "AvailableStock": 3,
+          "AvailableStockReset": "ANY \"DAY_OF_WEEK Monday\""
+        },
+        "appleseed.BCP.WhiteCloth": {
+          "Id": "appleseed.BCP.WhiteCloth",
+          "ItemId": "(O)appleseed.BCP.WhiteCloth",
+          "Price": 980,
+          "AvailableStock": 3,
+          "AvailableStockReset": "ANY \"DAY_OF_WEEK Monday\""
+        },
+        "appleseed.BCP.GreyCloth": {
+          "Id": "appleseed.BCP.GreyCloth",
+          "ItemId": "(O)appleseed.BCP.GreyCloth",
+          "Price": 1040,
+          "AvailableStock": 3,
+          "AvailableStockReset": "ANY \"DAY_OF_WEEK Monday\""
+        },
+        "appleseed.BCP.PinkCloth": {
+          "Id": "appleseed.BCP.PinkCloth",
+          "ItemId": "(O)appleseed.BCP.PinkCloth",
+          "Price": 1040,
+          "AvailableStock": 3,
+          "AvailableStockReset": "ANY \"DAY_OF_WEEK Monday\""
+        },
+        "appleseed.BCP.SpoolOfThread": {
+          "Id": "appleseed.BCP.SpoolOfThread",
+          "ItemId": "(O)appleseed.BCP.SpoolOfThread",
+          "Price": 280,
+          "AvailableStock": 10,
+          "AvailableStockReset": "ANY \"DAY_OF_WEEK Monday\""
+        }
+      }
+    },
+    {
+      "LogName": "Fix Emily the Mixologist Tier1Mocktails Pool1 condition",
+      "Action": "EditData",
+      "Target": "Data/Shops",
+      "When": {
+        "HasMod": "Airyn.EmilytheMixologist.CP"
+      },
+      "TargetField": [ "GVDinerDrinks", "Items" ],
+      "Fields": {
+        "Airyn.EmilyMixologist_MocktailShop.Tier1Mocktails.Pool1": {
+          "Condition": "ANY \"PLAYER_HAS_MAIL Current EmilyMixologistStep1Letter Received\""
+        }
+      }
+    }
+  ]
+}

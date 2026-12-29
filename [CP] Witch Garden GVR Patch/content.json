@@ -1,0 +1,309 @@
+{
+  "Format": "2.0.0",
+  "Changes": [
+    {
+      "LogName": "Remove Witch Garden seeds from Pierre's SeedShop",
+      "Action": "EditData",
+      "Target": "Data/Shops",
+      "TargetField": [ "SeedShop", "Items" ],
+      "Entries": {
+        "willowdove01.WitchGarden_Houndstongue_Seeds": null,
+        "willowdove01.WitchGarden_Towerstalk_Seeds": null,
+        "willowdove01.WitchGarden_RapunzelLettuce_Seeds": null,
+        "willowdove01.WitchGarden_Elfshoe_Seeds": null,
+        "willowdove01.WitchGarden_Cowradish_Seeds": null,
+        "willowdove01.WitchGarden_PixieCorn_Seeds": null,
+        "willowdove01.WitchGarden_StormGourd_Seeds": null,
+        "willowdove01.WitchGarden_FireflyTomato_Seeds": null,
+        "willowdove01.WitchGarden_GiantBean_Seeds": null,
+        "willowdove01.WitchGarden_Frogtoe_Seeds": null,
+        "willowdove01.WitchGarden_Bluecumber_Seeds": null,
+        "willowdove01.WitchGarden_Adderroot_Seeds": null,
+        "willowdove01.WitchGarden_BatwoolMoss_Seeds": null,
+        "willowdove01.WitchGarden_BlindwormsSting_Seeds": null,
+        "willowdove01.WitchGarden_Jellybeans_Seeds": null,
+        "willowdove01.WitchGarden_Faeberry_Seeds": null,
+        "willowdove01.WitchGarden_WinterPea_Seeds": null,
+        "willowdove01.WitchGarden_FrostTurnip_Seeds": null,
+        "willowdove01.WitchGarden_FairyFloss_Seeds": null,
+        "willowdove01.WitchGarden_Rainberry_Seeds": null,
+        "willowdove01.WitchGarden_Heartfruit_Seeds": null,
+        "willowdove01.WitchGarden_SwampBasil_Seeds": null,
+        "willowdove01.WitchGarden_Bumblemelon_Seeds": null,
+        "willowdove01.WitchGarden_Bearsweet_Seeds": null,
+        "willowdove01.WitchGarden_VoidPepper_Seeds": null,
+        "willowdove01.WitchGarden_Goathoof_Seeds": null,
+        "willowdove01.WitchGarden_WyrmwoodFruit_Seeds": null,
+        "willowdove01.WitchGarden_BlackOat_Seeds": null,
+        "willowdove01.WitchGarden_QueensLeaf_Seeds": null,
+        "willowdove01.WitchGarden_Trouttail_Seeds": null,
+        "willowdove01.WitchGarden_Gnomecap_Seeds": null,
+        "willowdove01.WitchGarden_Magecap_Seeds": null,
+        "willowdove01.WitchGarden_BallerinaMushroom_Seeds": null,
+        "willowdove01.WitchGarden_TangerineMoss_Seeds": null,
+        "willowdove01.WitchGarden_RubyOnion_Seeds": null,
+        "willowdove01.WitchGarden_SunSprout_Seeds": null
+      }
+    },
+    {
+      "LogName": "Add Witch Garden seeds to Garden Village Artisanry",
+      "Action": "EditData",
+      "Target": "Data/Shops",
+      "TargetField": [ "GVArtisanry", "Items" ],
+      "Entries": {
+        "willowdove01.WitchGarden_Houndstongue_Seeds": {
+          "Id": "willowdove01.WitchGarden_Houndstongue_Seeds",
+          "ItemId": "(O)willowdove01.WitchGarden_Houndstongue_Seeds",
+          "Condition": "SEASON Spring",
+          "Price": 20,
+          "IgnoreShopPriceModifiers": true
+        },
+        "willowdove01.WitchGarden_Towerstalk_Seeds": {
+          "Id": "willowdove01.WitchGarden_Towerstalk_Seeds",
+          "ItemId": "(O)willowdove01.WitchGarden_Towerstalk_Seeds",
+          "Condition": "SEASON Fall",
+          "Price": 60,
+          "IgnoreShopPriceModifiers": true
+        },
+        "willowdove01.WitchGarden_RapunzelLettuce_Seeds": {
+          "Id": "willowdove01.WitchGarden_RapunzelLettuce_Seeds",
+          "ItemId": "(O)willowdove01.WitchGarden_RapunzelLettuce_Seeds",
+          "Condition": "SEASON Summer",
+          "Price": 40,
+          "IgnoreShopPriceModifiers": true
+        },
+        "willowdove01.WitchGarden_Elfshoe_Seeds": {
+          "Id": "willowdove01.WitchGarden_Elfshoe_Seeds",
+          "ItemId": "(O)willowdove01.WitchGarden_Elfshoe_Seeds",
+          "Condition": "SEASON Summer",
+          "Price": 60,
+          "IgnoreShopPriceModifiers": true
+        },
+        "willowdove01.WitchGarden_Cowradish_Seeds": {
+          "Id": "willowdove01.WitchGarden_Cowradish_Seeds",
+          "ItemId": "(O)willowdove01.WitchGarden_Cowradish_Seeds",
+          "Condition": "SEASON Spring",
+          "Price": 30,
+          "IgnoreShopPriceModifiers": true
+        },
+        "willowdove01.WitchGarden_PixieCorn_Seeds": {
+          "Id": "willowdove01.WitchGarden_PixieCorn_Seeds",
+          "ItemId": "(O)willowdove01.WitchGarden_PixieCorn_Seeds",
+          "Condition": "SEASON Summer Fall",
+          "Price": 120,
+          "IgnoreShopPriceModifiers": true
+        },
+        "willowdove01.WitchGarden_StormGourd_Seeds": {
+          "Id": "willowdove01.WitchGarden_StormGourd_Seeds",
+          "ItemId": "(O)willowdove01.WitchGarden_StormGourd_Seeds",
+          "Condition": "SEASON Summer",
+          "Price": 90,
+          "IgnoreShopPriceModifiers": true
+        },
+        "willowdove01.WitchGarden_FireflyTomato_Seeds": {
+          "Id": "willowdove01.WitchGarden_FireflyTomato_Seeds",
+          "ItemId": "(O)willowdove01.WitchGarden_FireflyTomato_Seeds",
+          "Condition": "SEASON Summer",
+          "Price": 50,
+          "IgnoreShopPriceModifiers": true
+        },
+        "willowdove01.WitchGarden_GiantBean_Seeds": {
+          "Id": "willowdove01.WitchGarden_GiantBean_Seeds",
+          "ItemId": "(O)willowdove01.WitchGarden_GiantBean_Seeds",
+          "Condition": "SEASON Fall",
+          "Price": 50,
+          "IgnoreShopPriceModifiers": true
+        },
+        "willowdove01.WitchGarden_Frogtoe_Seeds": {
+          "Id": "willowdove01.WitchGarden_Frogtoe_Seeds",
+          "ItemId": "(O)willowdove01.WitchGarden_Frogtoe_Seeds",
+          "Condition": "SEASON Summer",
+          "Price": 45,
+          "IgnoreShopPriceModifiers": true
+        },
+        "willowdove01.WitchGarden_Bluecumber_Seeds": {
+          "Id": "willowdove01.WitchGarden_Bluecumber_Seeds",
+          "ItemId": "(O)willowdove01.WitchGarden_Bluecumber_Seeds",
+          "Condition": "SEASON Summer",
+          "Price": 75,
+          "IgnoreShopPriceModifiers": true
+        },
+        "willowdove01.WitchGarden_Adderroot_Seeds": {
+          "Id": "willowdove01.WitchGarden_Adderroot_Seeds",
+          "ItemId": "(O)willowdove01.WitchGarden_Adderroot_Seeds",
+          "Condition": "SEASON Fall",
+          "Price": 45,
+          "IgnoreShopPriceModifiers": true
+        },
+        "willowdove01.WitchGarden_BatwoolMoss_Seeds": {
+          "Id": "willowdove01.WitchGarden_BatwoolMoss_Seeds",
+          "ItemId": "(O)willowdove01.WitchGarden_BatwoolMoss_Seeds",
+          "Condition": "SEASON Fall",
+          "Price": 60,
+          "IgnoreShopPriceModifiers": true
+        },
+        "willowdove01.WitchGarden_BlindwormsSting_Seeds": {
+          "Id": "willowdove01.WitchGarden_BlindwormsSting_Seeds",
+          "ItemId": "(O)willowdove01.WitchGarden_BlindwormsSting_Seeds",
+          "Condition": "SEASON Fall",
+          "Price": 50,
+          "IgnoreShopPriceModifiers": true
+        },
+        "willowdove01.WitchGarden_Jellybeans_Seeds": {
+          "Id": "willowdove01.WitchGarden_Jellybeans_Seeds",
+          "ItemId": "(O)willowdove01.WitchGarden_Jellybeans_Seeds",
+          "Condition": "SEASON Spring",
+          "Price": 65,
+          "IgnoreShopPriceModifiers": true
+        },
+        "willowdove01.WitchGarden_Faeberry_Seeds": {
+          "Id": "willowdove01.WitchGarden_Faeberry_Seeds",
+          "ItemId": "(O)willowdove01.WitchGarden_Faeberry_Seeds",
+          "Condition": "SEASON Spring Summer Fall, Year 2",
+          "Price": 1000,
+          "IgnoreShopPriceModifiers": true
+        },
+        "willowdove01.WitchGarden_WinterPea_Seeds": {
+          "Id": "willowdove01.WitchGarden_WinterPea_Seeds",
+          "ItemId": "(O)willowdove01.WitchGarden_WinterPea_Seeds",
+          "Condition": "SEASON Winter",
+          "Price": 60,
+          "IgnoreShopPriceModifiers": true
+        },
+        "willowdove01.WitchGarden_FrostTurnip_Seeds": {
+          "Id": "willowdove01.WitchGarden_FrostTurnip_Seeds",
+          "ItemId": "(O)willowdove01.WitchGarden_FrostTurnip_Seeds",
+          "Condition": "SEASON Winter",
+          "Price": 25,
+          "IgnoreShopPriceModifiers": true
+        },
+        "willowdove01.WitchGarden_FairyFloss_Seeds": {
+          "Id": "willowdove01.WitchGarden_FairyFloss_Seeds",
+          "ItemId": "(O)willowdove01.WitchGarden_FairyFloss_Seeds",
+          "Condition": "SEASON Spring",
+          "Price": 60,
+          "IgnoreShopPriceModifiers": true
+        },
+        "willowdove01.WitchGarden_Rainberry_Seeds": {
+          "Id": "willowdove01.WitchGarden_Rainberry_Seeds",
+          "ItemId": "(O)willowdove01.WitchGarden_Rainberry_Seeds",
+          "Condition": "SEASON Spring Summer",
+          "Price": 120,
+          "IgnoreShopPriceModifiers": true
+        },
+        "willowdove01.WitchGarden_Heartfruit_Seeds": {
+          "Id": "willowdove01.WitchGarden_Heartfruit_Seeds",
+          "ItemId": "(O)willowdove01.WitchGarden_Heartfruit_Seeds",
+          "Condition": "SEASON Spring, Year 2",
+          "Price": 750,
+          "IgnoreShopPriceModifiers": true
+        },
+        "willowdove01.WitchGarden_SwampBasil_Seeds": {
+          "Id": "willowdove01.WitchGarden_SwampBasil_Seeds",
+          "ItemId": "(O)willowdove01.WitchGarden_SwampBasil_Seeds",
+          "Condition": "SEASON Fall",
+          "Price": 30,
+          "IgnoreShopPriceModifiers": true
+        },
+        "willowdove01.WitchGarden_Bumblemelon_Seeds": {
+          "Id": "willowdove01.WitchGarden_Bumblemelon_Seeds",
+          "ItemId": "(O)willowdove01.WitchGarden_Bumblemelon_Seeds",
+          "Condition": "SEASON Summer",
+          "Price": 80,
+          "IgnoreShopPriceModifiers": true
+        },
+        "willowdove01.WitchGarden_Bearsweet_Seeds": {
+          "Id": "willowdove01.WitchGarden_Bearsweet_Seeds",
+          "ItemId": "(O)willowdove01.WitchGarden_Bearsweet_Seeds",
+          "Condition": "SEASON Fall",
+          "Price": 220,
+          "IgnoreShopPriceModifiers": true
+        },
+        "willowdove01.WitchGarden_VoidPepper_Seeds": {
+          "Id": "willowdove01.WitchGarden_VoidPepper_Seeds",
+          "ItemId": "(O)willowdove01.WitchGarden_VoidPepper_Seeds",
+          "Condition": "SEASON Summer",
+          "Price": 40,
+          "IgnoreShopPriceModifiers": true
+        },
+        "willowdove01.WitchGarden_Goathoof_Seeds": {
+          "Id": "willowdove01.WitchGarden_Goathoof_Seeds",
+          "ItemId": "(O)willowdove01.WitchGarden_Goathoof_Seeds",
+          "Condition": "SEASON Spring",
+          "Price": 15,
+          "IgnoreShopPriceModifiers": true
+        },
+        "willowdove01.WitchGarden_WyrmwoodFruit_Seeds": {
+          "Id": "willowdove01.WitchGarden_WyrmwoodFruit_Seeds",
+          "ItemId": "(O)willowdove01.WitchGarden_WyrmwoodFruit_Seeds",
+          "Condition": "SEASON Fall, Year 2",
+          "Price": 900,
+          "IgnoreShopPriceModifiers": true
+        },
+        "willowdove01.WitchGarden_BlackOat_Seeds": {
+          "Id": "willowdove01.WitchGarden_BlackOat_Seeds",
+          "ItemId": "(O)willowdove01.WitchGarden_BlackOat_Seeds",
+          "Condition": "SEASON Summer Fall",
+          "Price": 10,
+          "IgnoreShopPriceModifiers": true
+        },
+        "willowdove01.WitchGarden_QueensLeaf_Seeds": {
+          "Id": "willowdove01.WitchGarden_QueensLeaf_Seeds",
+          "ItemId": "(O)willowdove01.WitchGarden_QueensLeaf_Seeds",
+          "Condition": "SEASON Spring",
+          "Price": 40,
+          "IgnoreShopPriceModifiers": true
+        },
+        "willowdove01.WitchGarden_Trouttail_Seeds": {
+          "Id": "willowdove01.WitchGarden_Trouttail_Seeds",
+          "ItemId": "(O)willowdove01.WitchGarden_Trouttail_Seeds",
+          "Condition": "SEASON Fall",
+          "Price": 40,
+          "IgnoreShopPriceModifiers": true
+        },
+        "willowdove01.WitchGarden_Gnomecap_Seeds": {
+          "Id": "willowdove01.WitchGarden_Gnomecap_Seeds",
+          "ItemId": "(O)willowdove01.WitchGarden_Gnomecap_Seeds",
+          "Condition": "SEASON Spring",
+          "Price": 30,
+          "IgnoreShopPriceModifiers": true
+        },
+        "willowdove01.WitchGarden_Magecap_Seeds": {
+          "Id": "willowdove01.WitchGarden_Magecap_Seeds",
+          "ItemId": "(O)willowdove01.WitchGarden_Magecap_Seeds",
+          "Condition": "SEASON Fall",
+          "Price": 40,
+          "IgnoreShopPriceModifiers": true
+        },
+        "willowdove01.WitchGarden_BallerinaMushroom_Seeds": {
+          "Id": "willowdove01.WitchGarden_BallerinaMushroom_Seeds",
+          "ItemId": "(O)willowdove01.WitchGarden_BallerinaMushroom_Seeds",
+          "Condition": "SEASON Summer",
+          "Price": 35,
+          "IgnoreShopPriceModifiers": true
+        },
+        "willowdove01.WitchGarden_TangerineMoss_Seeds": {
+          "Id": "willowdove01.WitchGarden_TangerineMoss_Seeds",
+          "ItemId": "(O)willowdove01.WitchGarden_TangerineMoss_Seeds",
+          "Condition": "SEASON Summer",
+          "Price": 60,
+          "IgnoreShopPriceModifiers": true
+        },
+        "willowdove01.WitchGarden_RubyOnion_Seeds": {
+          "Id": "willowdove01.WitchGarden_RubyOnion_Seeds",
+          "ItemId": "(O)willowdove01.WitchGarden_RubyOnion_Seeds",
+          "Condition": "SEASON Spring",
+          "Price": 55,
+          "IgnoreShopPriceModifiers": true
+        },
+        "willowdove01.WitchGarden_SunSprout_Seeds": {
+          "Id": "willowdove01.WitchGarden_SunSprout_Seeds",
+          "ItemId": "(O)willowdove01.WitchGarden_SunSprout_Seeds",
+          "Condition": "SEASON Spring",
+          "Price": 15,
+          "IgnoreShopPriceModifiers": true
+        }
+      }
+    }
+  ]
+}

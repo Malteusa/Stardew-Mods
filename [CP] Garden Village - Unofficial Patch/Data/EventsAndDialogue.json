@@ -1,0 +1,100 @@
+{
+  "Changes": [
+    {
+      "LogName": "Fix Hephaestus mail titles",
+      "Action": "EditData",
+      "Target": "Data/mail",
+      "Entries": {
+        "Hephaestus_RefinedQuartz": "{{i18n:Mail.RefinedQuartz.Body}}[letterbg 0][#]{{i18n:Mail.RefinedQuartz.Title}}",
+        "Hephaestus_Slimequest": "{{i18n:Mail.Slimequest.Body}}[letterbg 0][#]{{i18n:Mail.Slimequest.Title}}",
+        "Hephaestus_Iridiumbar": "{{i18n:Mail.Iridiumbar.Body}}[letterbg 0][#]{{i18n:Mail.Iridiumbar.Title}}"
+      }
+    },
+    {
+      "LogName": "Fix Hekate lunchbreak schedule string",
+      "Action": "EditData",
+      "Target": "Strings/schedules/Hekate",
+      "Entries": {
+        "lunchbreak": "{{i18n:Hekate_lunchbreak}}"
+      }
+    },
+    {
+      "LogName": "Fix Hephaestus maintenance.001 grammar",
+      "Action": "EditData",
+      "Target": "Strings/schedules/Hephaestus",
+      "Entries": {
+        "maintenance.001": "{{i18n:maintenance.001}}"
+      }
+    },
+    {
+      "LogName": "Fix Hacan Tue2 double period",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Hacan",
+      "Entries": {
+        "Tue2": "{{i18n:Hacan.Tue2}}"
+      }
+    },
+    {
+      "LogName": "Fix Hephaestus Tue2 malformed #$e3# tag",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Hephaestus",
+      "Entries": {
+        "Tue2": "{{i18n:Hephaestus_Tue2}}"
+      }
+    },
+    {
+      "LogName": "Add missing Sat and Sat4 dialogue for Kay",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Kay",
+      "Entries": {
+        "Sat": "{{i18n:Kay.Sat1}}",
+        "Sat4": "{{i18n:Kay.Sat3}}"
+      }
+    },
+    {
+      "LogName": "Add missing Sat and Sat4 dialogue for Rose",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Rose",
+      "Entries": {
+        "Sat": "{{i18n:Rose.Sat1}}",
+        "Sat4": "{{i18n:Rose.Sat3}}"
+      }
+    },
+    {
+      "LogName": "Add missing Sat and Sat4 dialogue for Tuxford",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Tuxford",
+      "Entries": {
+        "Sat": "{{i18n:Tux.Sat1}}",
+        "Sat4": "{{i18n:Tux.Sat3}}"
+      }
+    },
+    {
+      "LogName": "Fix Custom_Artisanry event bugs",
+      "Action": "EditData",
+      "Target": "Data/Events/Custom_Artisanry",
+      "Entries": {
+        "13730009/e 13730016/f Hekate 1500 Hephaestus 1000/e 13730005/t 600 2400": "playful/7 6/farmer 7 11 0 Hekate 10 5 2/skippable/move farmer 0 -5 1/faceDirection Hekate 3/textAboveHead Hekate \"{{i18n:Event.Hek.Six.Hearts}}\"/move Hekate -2 0 3/emote farmer 32/pause 1000/speak Hekate \"{{i18n:Event.Hek.Six.Hearts1}}\"/emote farmer 20/pause 1000/speak Hekate \"{{i18n:Event.Hek.Six.Hearts2}}\"/emote farmer 56/speak Hekate \"{{i18n:Event.Hek.Six.Hearts3}}\"/stopMusic/faceDirection Hekate 2/emote Hekate 12/faceDirection Hekate 3/speak Hekate \"{{i18n:Event.Hek.Six.Hearts4}}\"/emote Hekate 36/speak Hekate \"{{i18n:Event.Hek.Six.Hearts5}}\"/speed Hekate 4/move Hekate 2 0 1/speed Hekate 4/move Hekate 0 -1 0/warp Hekate 10 25/emote farmer 40/move farmer 0 5 2/pause 500/message \"{{i18n:Secret.Message}}\"/end",
+        "13730013/e 418172/f Hekate 1500/k 13730001/t 600 2400": "XOR/7 6/farmer 6 12 0 Hekate 10 5 2 TransformFrog 10 25 2/skippable/pause 1000/move farmer 0 -1 0/move farmer 2 0 1/positionOffset farmer 8 0/move farmer 0 -2 0/emote Hekate 16/textAboveHead Hekate \"{{i18n:Event.Hek.Six.Hearts.Con}}\"/pause 500/emote farmer 8/speed Hekate 4/move Hekate -2 0 2/speak Hekate \"{{i18n:Event.Hek.Six.Hearts.Con1}}\"/speak Hekate \"$q 137307 null#{{i18n:Event.Hek.Six.Hearts.Con.Question}}#$r 137307 0 frog2#{{i18n:Event.Hek.Six.Hearts.Con.Answer}}#$r 137308 0 frog3#{{i18n:Event.Hek.Six.Hearts.Con.Answer1}}\"/emote Hekate 12/speak Hekate \"{{i18n:Event.Hek.Six.Hearts.Con2}}\"/stopMusic/showFrame Hekate 16/glow 190 255 190/playSound debuffSpell/showFrame farmer 94/startJittering/pause 1000/glow 190 255 190 true/faceDirection farmer 2/animate farmer false false 250 4 5 5 5/pause 500/showFrame TransformFrog 16/warp TransformFrog 8 9/pause 250/warp farmer 9 25/faceDirection farmer 0/stopGlowing/animate TransformFrog false false 125 16 17 18 19 20 20 21 21 22 22 22 22/pause 1500/faceDirection TransformFrog 2/playSound croak/pause 1000/showFrame Hekate 0/animate TransformFrog false false 500 28 29 30 31/pause 1000/playSound croak/pause 1000/speed TransformFrog 4/move TransformFrog 1 0 1/speed TransformFrog 4/move TransformFrog -2 0 3/positionOffset TransformFrog -7 0/playSound croak/speed TransformFrog 4/move TransformFrog 0 -1 0/speed TransformFrog 4/move TransformFrog 2 0 1/speed TransformFrog 4/move TransformFrog 0 1 2/speed TransformFrog 4/move TransformFrog -1 0 3/speed TransformFrog 4/move TransformFrog 0 -1 0/positionOffset TransformFrog 0 -21/playSound croak/pause 500/animate TransformFrog false false 500 32 33 34 35/pause 2500/showFrame Hekate 16/glow 190 255 190/playSound debuffSpell/pause 500/animate TransformFrog false false 125 24 25 25 26 19 18 17 16 23 27 27 27 27 36 36 36 36 36 36 36 36 36 36 36 36 36/pause 1500/warp farmer 8 8/pause 1500/warp TransformFrog 10 25/showFrame Hekate 0/startJittering/speed farmer 4/move farmer 0 2 0/pause 500/speak Hekate \"{{i18n:Event.Hek.Six.Hearts.Con3}}\"/stopJittering/emote farmer 28/move Hekate 2 0 2/pause 500/speak Hekate \"{{i18n:Event.Hek.Six.Hearts.Con4}}\"/end",
+        "13730001/e 418172/k 13730013/t 600 2400": "XOR/7 6/farmer 6 12 0 Hekate 10 5 2 TransformFrog 10 25 2/skippable/pause 1000/move farmer 0 -1 0/move farmer 2 0 1/positionOffset farmer 8 0/move farmer 0 -2 0/emote Hekate 16/textAboveHead Hekate \"{{i18n:Event.Hek.Six.Hearts.Con}}\"/pause 500/emote farmer 8/speed Hekate 4/move Hekate -2 0 2/speak Hekate \"{{i18n:Event.Hek.Six.Hearts.Con1}}\"/speak Hekate \"$q 137309 null#{{i18n:Event.Hek.Six.Hearts.Con.Question}}#$r 137309 0 frog0#{{i18n:Event.Hek.Six.Hearts.Con.Answer}}#$r 137310 0 frog1#{{i18n:Event.Hek.Six.Hearts.Con.Answer1}}\"/emote Hekate 12/speak Hekate \"{{i18n:Event.Hek.Six.Hearts.Con2}}\"/stopMusic/showFrame Hekate 16/glow 190 255 190/playSound debuffSpell/showFrame farmer 94/startJittering/pause 1000/glow 190 255 190 true/faceDirection farmer 2/animate farmer false false 250 4 5 5 5/pause 500/showFrame TransformFrog 16/warp TransformFrog 8 9/pause 250/warp farmer 9 25/faceDirection farmer 0/stopGlowing/animate TransformFrog false false 125 16 17 18 19 20 20 21 21 22 22 22 22/pause 1500/faceDirection TransformFrog 2/playSound croak/pause 1000/showFrame Hekate 0/animate TransformFrog false false 500 28 29 30 31/pause 1000/playSound croak/pause 1000/speed TransformFrog 4/move TransformFrog 1 0 1/speed TransformFrog 4/move TransformFrog -2 0 3/positionOffset TransformFrog -7 0/playSound croak/speed TransformFrog 4/move TransformFrog 0 -1 0/speed TransformFrog 4/move TransformFrog 2 0 1/speed TransformFrog 4/move TransformFrog 0 1 2/speed TransformFrog 4/move TransformFrog -1 0 3/speed TransformFrog 4/move TransformFrog 0 -1 0/positionOffset TransformFrog 0 -21/playSound croak/pause 500/animate TransformFrog false false 500 32 33 34 35/pause 2500/showFrame Hekate 16/glow 190 255 190/playSound debuffSpell/pause 500/animate TransformFrog false false 125 24 25 25 26 19 18 17 16 23 27 27 27 27 36 36 36 36 36 36 36 36 36 36 36 36 36/pause 1500/warp farmer 8 8/pause 1500/warp TransformFrog 10 25/showFrame Hekate 0/startJittering/speed farmer 4/move farmer 0 2 0/pause 500/speak Hekate \"{{i18n:Event.Hek.Six.Hearts.Con3}}\"/stopJittering/emote farmer 28/move Hekate 2 0 2/pause 500/speak Hekate \"{{i18n:Event.Hek.Six.Hearts.Con4}}\"/end"
+      }
+    },
+    {
+      "LogName": "Fix Custom_MachineShed event bugs",
+      "Action": "EditData",
+      "Target": "Data/Events/Custom_MachineShed",
+      "Entries": {
+        "13730006/e 13730017/f Hephaestus 500/t 600 2400": "sappypiano/7 7/farmer 6 12 0 Hephaestus 9 5 2/skippable/move farmer 0 -5 1/textAboveHead Hephaestus \"{{i18n:Event.Heph.Two.Hearts}}\"/move Hephaestus 0 2 2/move Hephaestus -1 0 3/speak Hephaestus \"{{i18n:Event.Heph.Two.Hearts1}}\"/pause 500/speak Hephaestus \"{{i18n:Event.Heph.Two.Hearts2}}\"/emote farmer 56/speak Hephaestus \"{{i18n:Event.Heph.Two.Hearts3}}\"/emote Hephaestus 40/speak Hephaestus \"{{i18n:Event.Heph.Two.Hearts4}}\"/emote farmer 32/pause 500/end",
+        "13730008/e 13730017/f Hephaestus 1000/t 600 2400": "sappypiano/7 7/farmer 6 12 0 Hephaestus 8 30 0/skippable/move farmer 0 -5 0/move farmer 3 0 0/pause 500/emote farmer 8/faceDirection farmer 1/pause 500/faceDirection farmer 2/pause 500/faceDirection farmer 3/emote farmer 40/pause 1000/move farmer -4 0 3/pause 500/emote farmer 56/faceDirection farmer 0/playSound doorOpen/warp Hephaestus 6 12/emote farmer 56/move Hephaestus 0 -4 0/pause 1000/textAboveHead Hephaestus \"{{i18n:Event.Heph.Four.Hearts}}\"/pause 500/jump farmer 8/faceDirection farmer 2/pause 200/emote farmer 28/pause 200/speak Hephaestus \"{{i18n:Event.Heph.Four.Hearts1}}\"/pause 500/emote farmer 32/speak Hephaestus \"{{i18n:Event.Heph.Four.Hearts2}}\"/quickQuestion {{i18n:Event.Heph.Four.Hearts.Question}}#{{i18n:Event.Heph.Four.Hearts.Answer}}#{{i18n:Event.Heph.Four.Hearts.Answer1}}(break)pause 100\\speak Hephaestus \"{{i18n:Event.Heph.Four.Hearts3}}\"(break)pause 100\\speak Hephaestus \"{{i18n:Event.Heph.Four.Hearts4}}\"/pause 1000/speak Hephaestus \"{{i18n:Event.Heph.Four.Hearts5}}\"/pause 1000/speak Hephaestus \"{{i18n:Event.Heph.Four.Hearts6}}\"/pause 1000/quickQuestion #{{i18n:Event.Heph.Four.Hearts.Question1}}#{{i18n:Event.Heph.Four.Hearts.Question2}}(break)pause 100\\speak Hephaestus \"{{i18n:Event.Heph.Four.Hearts7}}\"(break)pause 100\\speak Hephaestus \"{{i18n:Event.Heph.Four.Hearts8}}\"/pause 1000/advancedMove Hephaestus false 1 0 0 -1 2 0 0 -2/emote farmer 40/end"
+      }
+    },
+    {
+      "LogName": "Fix Custom_MainShops event quickQuestion quotes",
+      "Action": "EditData",
+      "Target": "Data/Events/Custom_MainShops",
+      "Entries": {
+        "13730010/e 13730017/f Hephaestus 1500/w rainy/t 600 2400": "continue/44 20/Hephaestus 41 17 2 farmer 49 20 3/skippable/move farmer -7 0 3/faceDirection farmer 0/emote farmer 8/move farmer 0 -1 0/move farmer -1 0 0/pause 500/speak Hephaestus \"{{i18n:Event.Heph.Six.Hearts}}\"/quickQuestion #{{i18n:Event.Heph.Six.Hearts.Question}}#{{i18n:Event.Heph.Six.Hearts.Question1}}(break)pause 100\\speak Hephaestus \"{{i18n:Event.Heph.Six.Hearts1}}\"(break)pause 100\\speak Hephaestus \"{{i18n:Event.Heph.Six.Hearts2}}\"/pause 500/speak Hephaestus \"{{i18n:Event.Heph.Six.Hearts3}}\"/pause 1000/emote Hephaestus 40/emote farmer 8/speak Hephaestus \"{{i18n:Event.Heph.Six.Hearts4}}\"/pause 500/emote farmer 28/pause 500/speak Hephaestus \"{{i18n:Event.Heph.Six.Hearts5}}\"/emote farmer 60/pause 500/speak Hephaestus \"{{i18n:Event.Heph.Six.Hearts6}}\"/pause 500/emote farmer 32/pause 500/end"
+      }
+    }
+  ]
+}
