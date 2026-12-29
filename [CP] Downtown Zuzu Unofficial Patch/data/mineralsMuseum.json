@@ -1,0 +1,35 @@
+{
+	"Changes": [
+		{
+			"LogName": "Allow DTZ cave minerals to be donated to the Museum",
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_Earth'sEssence" ],
+			"Entries": { "Type": "Minerals" }
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_LotusCrystal" ],
+			"Entries": { "Type": "Minerals" }
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_Moonstone" ],
+			"Entries": { "Type": "Minerals" }
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_Stargazer'sOre" ],
+			"Entries": { "Type": "Minerals" }
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_SunsetFragment" ],
+			"Entries": { "Type": "Minerals" }
+		}
+	]
+}

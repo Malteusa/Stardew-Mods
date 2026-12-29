@@ -1,0 +1,158 @@
+{
+	"Changes": [
+		{
+			"LogName": "Add Downtown Zuzu NPC friendship mail",
+			"Action": "EditData",
+			"Target": "Data/Mail",
+			"Entries": {
+				"DTZ.Bugfix_Mail_Callum_3": "{{i18n:mail.callum.3}}",
+				"DTZ.Bugfix_Mail_Callum_7": "{{i18n:mail.callum.7}}",
+				"DTZ.Bugfix_Mail_Gwen_3": "{{i18n:mail.gwen.3}}",
+				"DTZ.Bugfix_Mail_Gwen_7": "{{i18n:mail.gwen.7}}",
+				"DTZ.Bugfix_Mail_Kristoff_3": "{{i18n:mail.kristoff.3}}",
+				"DTZ.Bugfix_Mail_Kristoff_7": "{{i18n:mail.kristoff.7}}",
+				"DTZ.Bugfix_Mail_David_3": "{{i18n:mail.david.3}}",
+				"DTZ.Bugfix_Mail_David_7": "{{i18n:mail.david.7}}",
+				"DTZ.Bugfix_Mail_Sadie_3": "{{i18n:mail.sadie.3}}",
+				"DTZ.Bugfix_Mail_Sadie_7": "{{i18n:mail.sadie.7}}",
+				"DTZ.Bugfix_Mail_Selena_3": "{{i18n:mail.selena.3}}",
+				"DTZ.Bugfix_Mail_Selena_7": "{{i18n:mail.selena.7}}",
+				"DTZ.Bugfix_Mail_Buddy_3": "{{i18n:mail.buddy.3}}",
+				"DTZ.Bugfix_Mail_Buddy_7": "{{i18n:mail.buddy.7}}",
+				"DTZ.Bugfix_Mail_Max_3": "{{i18n:mail.max.3}}",
+				"DTZ.Bugfix_Mail_Max_7": "{{i18n:mail.max.7}}",
+				"DTZ.Bugfix_Mail_Hazel_3": "{{i18n:mail.hazel.3}}",
+				"DTZ.Bugfix_Mail_Hazel_7": "{{i18n:mail.hazel.7}}",
+				"DTZ.Bugfix_Mail_Giovanni_3": "{{i18n:mail.giovanni.3}}",
+				"DTZ.Bugfix_Mail_Giovanni_7": "{{i18n:mail.giovanni.7}}"
+			}
+		},
+		{
+			"LogName": "Trigger Downtown Zuzu NPC friendship mail at 3 and 7 hearts",
+			"Action": "EditData",
+			"Target": "Data/TriggerActions",
+			"Entries": {
+				"DTZ.Bugfix_Trigger_Mail_Callum_3": {
+					"Id": "DTZ.Bugfix_Trigger_Mail_Callum_3",
+					"Trigger": "DayStarted",
+					"Condition": "PLAYER_HEARTS Current DTZ.DowntownZuzuCP_Callum 3, !PLAYER_HAS_MAIL Current DTZ.Bugfix_Mail_Callum_3 Any",
+					"Action": "AddMail Current DTZ.Bugfix_Mail_Callum_3 Inbox"
+				},
+				"DTZ.Bugfix_Trigger_Mail_Callum_7": {
+					"Id": "DTZ.Bugfix_Trigger_Mail_Callum_7",
+					"Trigger": "DayStarted",
+					"Condition": "PLAYER_HEARTS Current DTZ.DowntownZuzuCP_Callum 7, !PLAYER_HAS_MAIL Current DTZ.Bugfix_Mail_Callum_7 Any",
+					"Action": "AddMail Current DTZ.Bugfix_Mail_Callum_7 Inbox"
+				},
+				"DTZ.Bugfix_Trigger_Mail_Gwen_3": {
+					"Id": "DTZ.Bugfix_Trigger_Mail_Gwen_3",
+					"Trigger": "DayStarted",
+					"Condition": "PLAYER_HEARTS Current DTZ.DowntownZuzuCP_Gwen 3, !PLAYER_HAS_MAIL Current DTZ.Bugfix_Mail_Gwen_3 Any",
+					"Action": "AddMail Current DTZ.Bugfix_Mail_Gwen_3 Inbox"
+				},
+				"DTZ.Bugfix_Trigger_Mail_Gwen_7": {
+					"Id": "DTZ.Bugfix_Trigger_Mail_Gwen_7",
+					"Trigger": "DayStarted",
+					"Condition": "PLAYER_HEARTS Current DTZ.DowntownZuzuCP_Gwen 7, !PLAYER_HAS_MAIL Current DTZ.Bugfix_Mail_Gwen_7 Any",
+					"Action": "AddMail Current DTZ.Bugfix_Mail_Gwen_7 Inbox"
+				},
+				"DTZ.Bugfix_Trigger_Mail_Kristoff_3": {
+					"Id": "DTZ.Bugfix_Trigger_Mail_Kristoff_3",
+					"Trigger": "DayStarted",
+					"Condition": "PLAYER_HEARTS Current DTZ.DowntownZuzuCP_Kristoff 3, !PLAYER_HAS_MAIL Current DTZ.Bugfix_Mail_Kristoff_3 Any",
+					"Action": "AddMail Current DTZ.Bugfix_Mail_Kristoff_3 Inbox"
+				},
+				"DTZ.Bugfix_Trigger_Mail_Kristoff_7": {
+					"Id": "DTZ.Bugfix_Trigger_Mail_Kristoff_7",
+					"Trigger": "DayStarted",
+					"Condition": "PLAYER_HEARTS Current DTZ.DowntownZuzuCP_Kristoff 7, !PLAYER_HAS_MAIL Current DTZ.Bugfix_Mail_Kristoff_7 Any",
+					"Action": "AddMail Current DTZ.Bugfix_Mail_Kristoff_7 Inbox"
+				},
+				"DTZ.Bugfix_Trigger_Mail_David_3": {
+					"Id": "DTZ.Bugfix_Trigger_Mail_David_3",
+					"Trigger": "DayStarted",
+					"Condition": "PLAYER_HEARTS Current DTZ.DowntownZuzuCP_David 3, !PLAYER_HAS_MAIL Current DTZ.Bugfix_Mail_David_3 Any",
+					"Action": "AddMail Current DTZ.Bugfix_Mail_David_3 Inbox"
+				},
+				"DTZ.Bugfix_Trigger_Mail_David_7": {
+					"Id": "DTZ.Bugfix_Trigger_Mail_David_7",
+					"Trigger": "DayStarted",
+					"Condition": "PLAYER_HEARTS Current DTZ.DowntownZuzuCP_David 7, !PLAYER_HAS_MAIL Current DTZ.Bugfix_Mail_David_7 Any",
+					"Action": "AddMail Current DTZ.Bugfix_Mail_David_7 Inbox"
+				},
+				"DTZ.Bugfix_Trigger_Mail_Sadie_3": {
+					"Id": "DTZ.Bugfix_Trigger_Mail_Sadie_3",
+					"Trigger": "DayStarted",
+					"Condition": "PLAYER_HEARTS Current DTZ.DowntownZuzuCP_Sadie 3, !PLAYER_HAS_MAIL Current DTZ.Bugfix_Mail_Sadie_3 Any",
+					"Action": "AddMail Current DTZ.Bugfix_Mail_Sadie_3 Inbox"
+				},
+				"DTZ.Bugfix_Trigger_Mail_Sadie_7": {
+					"Id": "DTZ.Bugfix_Trigger_Mail_Sadie_7",
+					"Trigger": "DayStarted",
+					"Condition": "PLAYER_HEARTS Current DTZ.DowntownZuzuCP_Sadie 7, !PLAYER_HAS_MAIL Current DTZ.Bugfix_Mail_Sadie_7 Any",
+					"Action": "AddMail Current DTZ.Bugfix_Mail_Sadie_7 Inbox"
+				},
+				"DTZ.Bugfix_Trigger_Mail_Selena_3": {
+					"Id": "DTZ.Bugfix_Trigger_Mail_Selena_3",
+					"Trigger": "DayStarted",
+					"Condition": "PLAYER_HEARTS Current DTZ.DowntownZuzuCP_Selena 3, !PLAYER_HAS_MAIL Current DTZ.Bugfix_Mail_Selena_3 Any",
+					"Action": "AddMail Current DTZ.Bugfix_Mail_Selena_3 Inbox"
+				},
+				"DTZ.Bugfix_Trigger_Mail_Selena_7": {
+					"Id": "DTZ.Bugfix_Trigger_Mail_Selena_7",
+					"Trigger": "DayStarted",
+					"Condition": "PLAYER_HEARTS Current DTZ.DowntownZuzuCP_Selena 7, !PLAYER_HAS_MAIL Current DTZ.Bugfix_Mail_Selena_7 Any",
+					"Action": "AddMail Current DTZ.Bugfix_Mail_Selena_7 Inbox"
+				},
+				"DTZ.Bugfix_Trigger_Mail_Buddy_3": {
+					"Id": "DTZ.Bugfix_Trigger_Mail_Buddy_3",
+					"Trigger": "DayStarted",
+					"Condition": "PLAYER_HEARTS Current DTZ.DowntownZuzuCP_Buddy 3, !PLAYER_HAS_MAIL Current DTZ.Bugfix_Mail_Buddy_3 Any",
+					"Action": "AddMail Current DTZ.Bugfix_Mail_Buddy_3 Inbox"
+				},
+				"DTZ.Bugfix_Trigger_Mail_Buddy_7": {
+					"Id": "DTZ.Bugfix_Trigger_Mail_Buddy_7",
+					"Trigger": "DayStarted",
+					"Condition": "PLAYER_HEARTS Current DTZ.DowntownZuzuCP_Buddy 7, !PLAYER_HAS_MAIL Current DTZ.Bugfix_Mail_Buddy_7 Any",
+					"Action": "AddMail Current DTZ.Bugfix_Mail_Buddy_7 Inbox"
+				},
+				"DTZ.Bugfix_Trigger_Mail_Max_3": {
+					"Id": "DTZ.Bugfix_Trigger_Mail_Max_3",
+					"Trigger": "DayStarted",
+					"Condition": "PLAYER_HEARTS Current DTZ.DowntownZuzuCP_Max 3, !PLAYER_HAS_MAIL Current DTZ.Bugfix_Mail_Max_3 Any",
+					"Action": "AddMail Current DTZ.Bugfix_Mail_Max_3 Inbox"
+				},
+				"DTZ.Bugfix_Trigger_Mail_Max_7": {
+					"Id": "DTZ.Bugfix_Trigger_Mail_Max_7",
+					"Trigger": "DayStarted",
+					"Condition": "PLAYER_HEARTS Current DTZ.DowntownZuzuCP_Max 7, !PLAYER_HAS_MAIL Current DTZ.Bugfix_Mail_Max_7 Any",
+					"Action": "AddMail Current DTZ.Bugfix_Mail_Max_7 Inbox"
+				},
+				"DTZ.Bugfix_Trigger_Mail_Hazel_3": {
+					"Id": "DTZ.Bugfix_Trigger_Mail_Hazel_3",
+					"Trigger": "DayStarted",
+					"Condition": "PLAYER_HEARTS Current DTZ.DowntownZuzuCP_Hazel 3, !PLAYER_HAS_MAIL Current DTZ.Bugfix_Mail_Hazel_3 Any",
+					"Action": "AddMail Current DTZ.Bugfix_Mail_Hazel_3 Inbox"
+				},
+				"DTZ.Bugfix_Trigger_Mail_Hazel_7": {
+					"Id": "DTZ.Bugfix_Trigger_Mail_Hazel_7",
+					"Trigger": "DayStarted",
+					"Condition": "PLAYER_HEARTS Current DTZ.DowntownZuzuCP_Hazel 7, !PLAYER_HAS_MAIL Current DTZ.Bugfix_Mail_Hazel_7 Any",
+					"Action": "AddMail Current DTZ.Bugfix_Mail_Hazel_7 Inbox"
+				},
+				"DTZ.Bugfix_Trigger_Mail_Giovanni_3": {
+					"Id": "DTZ.Bugfix_Trigger_Mail_Giovanni_3",
+					"Trigger": "DayStarted",
+					"Condition": "PLAYER_HEARTS Current DTZ.DowntownZuzuCP_Giovanni 3, !PLAYER_HAS_MAIL Current DTZ.Bugfix_Mail_Giovanni_3 Any",
+					"Action": "AddMail Current DTZ.Bugfix_Mail_Giovanni_3 Inbox"
+				},
+				"DTZ.Bugfix_Trigger_Mail_Giovanni_7": {
+					"Id": "DTZ.Bugfix_Trigger_Mail_Giovanni_7",
+					"Trigger": "DayStarted",
+					"Condition": "PLAYER_HEARTS Current DTZ.DowntownZuzuCP_Giovanni 7, !PLAYER_HAS_MAIL Current DTZ.Bugfix_Mail_Giovanni_7 Any",
+					"Action": "AddMail Current DTZ.Bugfix_Mail_Giovanni_7 Inbox"
+				}
+			}
+		}
+	]
+}

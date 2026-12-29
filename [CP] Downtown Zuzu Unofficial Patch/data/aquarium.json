@@ -1,0 +1,25 @@
+{
+	"Changes": [
+		{
+			"LogName": "Load custom aquarium fish sheet",
+			"Action": "Load",
+			"Target": "Mods/DTZ.DowntownZuzuCP.BugfixPatch/AquariumFish",
+			"FromFile": "assets/Fish/ZuzuAquariumFish.png"
+		},
+		{
+			"LogName": "Register all Zuzu fish in Data/AquariumFish using custom sheet",
+			"Action": "EditData",
+			"Target": "Data/AquariumFish",
+			"Entries": {
+				"DTZ.DowntownZuzuCP_ZuzuCarp": "0/fish/0/0/0/0/Mods\\DTZ.DowntownZuzuCP.BugfixPatch\\AquariumFish",
+				"DTZ.DowntownZuzuCP_Angelfish": "1/fish/1/1/1/1/Mods\\DTZ.DowntownZuzuCP.BugfixPatch\\AquariumFish",
+				"DTZ.DowntownZuzuCP_Clownfish": "2/fish/2/2/2/2/Mods\\DTZ.DowntownZuzuCP.BugfixPatch\\AquariumFish",
+				"DTZ.DowntownZuzuCP_MarineGold": "3/fish/3/3/3/3/Mods\\DTZ.DowntownZuzuCP.BugfixPatch\\AquariumFish",
+				"DTZ.DowntownZuzuCP_FireJellyfish": "4/cephalopod/4/4/4/4/Mods\\DTZ.DowntownZuzuCP.BugfixPatch\\AquariumFish",
+				"DTZ.DowntownZuzuCP_VampireSquid": "5/cephalopod/5/5/5/5/Mods\\DTZ.DowntownZuzuCP.BugfixPatch\\AquariumFish",
+				"DTZ.DowntownZuzuCP_MarineDragon": "6/eel/6/6/6/6/Mods\\DTZ.DowntownZuzuCP.BugfixPatch\\AquariumFish",
+				"DTZ.DowntownZuzuCP_SapphireStarfish": "7/ground/7/7/7/7/Mods\\DTZ.DowntownZuzuCP.BugfixPatch\\AquariumFish"
+			}
+		}
+	]
+}

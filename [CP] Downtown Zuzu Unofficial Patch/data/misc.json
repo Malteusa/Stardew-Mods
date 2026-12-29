@@ -1,0 +1,151 @@
+{
+	"Changes": [
+		{
+			"LogName": "Fix planeDTZ StreamedVorbis flag on WAV file",
+			"Action": "EditData",
+			"Target": "Data/AudioChanges",
+			"TargetField": [ "planeDTZ" ],
+			"Entries": {
+				"StreamedVorbis": false
+			}
+		},
+		{
+			"LogName": "Fix ZuzuOuterCity seasonal DayAmbience overwrite",
+			"Action": "EditData",
+			"Target": "Data/LocationContexts",
+			"TargetField": [ "ZuzuOuterCity" ],
+			"Entries": {
+				"DayAmbience": "summer_day_ambient"
+			},
+			"When": { "Season": "Summer" }
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/LocationContexts",
+			"TargetField": [ "ZuzuOuterCity" ],
+			"Entries": {
+				"DayAmbience": "fall_day_ambient"
+			},
+			"When": { "Season": "Fall" }
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/LocationContexts",
+			"TargetField": [ "ZuzuOuterCity" ],
+			"Entries": {
+				"DayAmbience": "winter_day_ambient"
+			},
+			"When": { "Season": "Winter" }
+		},
+		{
+			"LogName": "Fix duplicate Fish IDs in Custom_DTZ_ZuzuCityOasis1",
+			"Action": "EditData",
+			"Target": "Data/Locations",
+			"TargetField": [ "Custom_DTZ_ZuzuCityOasis1" ],
+			"Entries": {
+				"Fish": [
+					{
+						"ID": "DTZ.DowntownZuzuCP_OasisZuzuCarp",
+						"ItemId": "(O)DTZ.DowntownZuzuCP_ZuzuCarp",
+						"MinDistanceFromShore": 1
+					},
+					{
+						"ID": "DTZ.DowntownZuzuCP_OasisFish1",
+						"ItemId": "(O)153"
+					},
+					{
+						"ID": "DTZ.DowntownZuzuCP_OasisFish2",
+						"ItemId": "(O)164"
+					},
+					{
+						"ID": "DTZ.DowntownZuzuCP_OasisFish3",
+						"ItemId": "(O)165"
+					}
+				]
+			}
+		},
+		{
+			"LogName": "Fix WalkToDesert EditMap target typo",
+			"Action": "EditMap",
+			"Target": "Maps/Custom_DTZ_ZuzuCityFreeway1",
+			"MapTiles": [
+				{
+					"Position": { "X": 25, "Y": 42 },
+					"Layer": "Back",
+					"SetProperties": {
+						"TouchAction": "LoadMap Tarniyar.CP.WalkToDesert_Interchange 25 1"
+					}
+				}
+			],
+			"When": { "HasMod": "Tarniyar.CP.WalkToDesert" }
+		},
+		{
+			"LogName": "Fix ZuzuCity WorldMap typos and coordinates",
+			"Action": "EditData",
+			"Target": "Data/WorldMap",
+			"TargetField": [ "ZuzuCity", "MapAreas", "DTZ.DowntownZuzuCP_ZuzuCityCrossNorth" ],
+			"Entries": {
+				"PixelArea": { "X": 213, "Y": 32, "Height": 54, "Width": 87 }
+			}
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/WorldMap",
+			"TargetField": [ "ZuzuCity", "MapAreas", "DTZ.DowntownZuzuCP_ZuzuCityBusStop", "WorldPositions", "JojaMini" ],
+			"Entries": {
+				"ScrollText": "Joja Mini",
+				"MapPixelArea": { "X": 218, "Y": 76, "Height": 15, "Width": 11 }
+			}
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/WorldMap",
+			"TargetField": [ "ZuzuCity", "MapAreas", "DTZ.DowntownZuzuCP_ZuzuCityBusStop", "WorldPositions", "Pizzeria" ],
+			"Entries": {
+				"ScrollText": "Gio's Pizzeria",
+				"MapPixelArea": { "X": 205, "Y": 82, "Height": 8, "Width": 9 }
+			}
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/WorldMap",
+			"TargetField": [ "ZuzuCity", "MapAreas", "DTZ.DowntownZuzuCP_ZuzuCityBusStop", "WorldPositions", "Sewer" ],
+			"Entries": {
+				"ScrollText": "Zuzu Sewer",
+				"MapPixelArea": { "X": 232, "Y": 96, "Height": 7, "Width": 7 }
+			}
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/WorldMap",
+			"TargetField": [ "ZuzuCity", "MapAreas", "DTZ.DowntownZuzuCP_ZuzuCityCrossEast", "WorldPositions", "Exterior" ],
+			"Entries": {
+				"LocationNames": [ "Custom_DTZ_CrossEast", "Custom_DTZ_Builders", "Custom_DTZ_Bakery" ]
+			}
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/WorldMap",
+			"TargetField": [ "ZuzuCity", "MapAreas", "DTZ.DowntownZuzuCP_ZuzuCityFreeway", "WorldPositions", "Exterior" ],
+			"Entries": {
+				"ScrollText": "Zuzu Freeway"
+			}
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/WorldMap",
+			"TargetField": [ "ZuzuCity", "MapAreas", "DTZ.DowntownZuzuCP_Oasis", "WorldPositions", "Caves" ],
+			"Entries": {
+				"MapPixelArea": { "X": 108, "Y": 0, "Height": 10, "Width": 22 }
+			}
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/WorldMap",
+			"TargetField": [ "KahunaResort", "MapAreas", "DTZ.DowntownZuzuCP_ResortSouth", "WorldPositions", "Airport" ],
+			"Entries": {
+				"ScrollText": "Kahuna Airport"
+			}
+		}
+	]
+}

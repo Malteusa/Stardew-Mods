@@ -1,0 +1,37 @@
+{
+	"Format": "2.4.0",
+	"ConfigSchema": {
+		"DonatableMinerals": {
+			"AllowValues": "true, false",
+			"Default": "true",
+			"Description": "Allows the 5 Kahuna Resort cave minerals to be donated to the Museum (like Qi Crystal)."
+		},
+		"ExpandedNPCs": {
+			"AllowValues": "true, false",
+			"Default": "true",
+			"Description": "Adds missing heart/seasonal dialogue, friendship mail gifts, and gift taste fixes for Downtown Zuzu NPCs."
+		}
+	},
+	"Changes": [
+		{ "Action": "Include", "FromFile": "data/shops.json" },
+		{ "Action": "Include", "FromFile": "data/items.json" },
+		{ "Action": "Include", "FromFile": "data/misc.json" },
+		{ "Action": "Include", "FromFile": "data/aquarium.json" },
+		{ "Action": "Include", "FromFile": "data/contextTags.json" },
+		{ "Action": "Include", "FromFile": "data/fishPonds.json" },
+		{ "Action": "Include", "FromFile": "data/events.json" },
+		{ "Action": "Include", "FromFile": "data/schedules.json" },
+		{ "Action": "Include", "FromFile": "data/dialogue.json" },
+		{ "Action": "Include", "FromFile": "data/maps.json" },
+		{
+			"Action": "Include",
+			"FromFile": "data/mineralsMuseum.json",
+			"When": { "DonatableMinerals": "true" }
+		},
+		{
+			"Action": "Include",
+			"FromFile": "data/npcMail.json, data/npcExpansion.json",
+			"When": { "ExpandedNPCs": "true" }
+		}
+	]
+}

@@ -1,0 +1,66 @@
+{
+	"Changes": [
+		{
+			"LogName": "Fix Selena Tue/Wed/Thu schedule to use reachable UniversityExterior entrance instead of unreachable fake University",
+			"Action": "EditData",
+			"Target": "Characters/Schedules/DTZ.DowntownZuzuCP_Selena",
+			"Entries": {
+				"Tue": "800 Custom_DTZ_UniversityExterior 31 35 2 \"Strings\\schedules\\DTZ.DowntownZuzuCP_Selena:morning.1\"/1630 Custom_DTZ_CrossEast 27 26 2/1930 Custom_DTZ_SancInt 1 9 1/2300 Custom_DTZ_Apartment1b 19 23 3",
+				"Wed": "1000 Custom_DTZ_UniversityExterior 31 35 2 \"Strings\\schedules\\DTZ.DowntownZuzuCP_Selena:morning.1\"/1630 Custom_DTZ_CrossEast 27 26 2/1930 Custom_DTZ_Apartment1b 26 23 2/2230 Custom_DTZ_Apartment1b 19 23 3",
+				"Thu": "830 Custom_DTZ_Apartment1b 13 31 0 \"Strings\\schedules\\DTZ.DowntownZuzuCP_Selena:morning.1\"/930 Custom_DTZ_UniversityExterior 31 35 2 \"Strings\\schedules\\DTZ.DowntownZuzuCP_Selena:morning.1\"/1430 Custom_DTZ_Apartment1b 26 23 2/1800 Custom_DTZ_Apartment1b 23 23 0/2230 Custom_DTZ_Apartment1b 19 23 3"
+			}
+		},
+		{
+			"LogName": "Fix broken GarbageCan ID on UniversityExterior tile (13, 28)",
+			"Action": "EditMap",
+			"Target": "Maps/Custom_DTZ_UniversityExterior",
+			"MapTiles": [
+				{
+					"Position": { "X": 13, "Y": 28 },
+					"Layer": "Buildings",
+					"SetProperties": {
+						"Action": "Garbage DTZ.DowntownZuzuCP_MiscUni"
+					}
+				}
+			]
+		},
+		{
+			"LogName": "Fix Pelican Town Sewer LocationContext overridden to ZuzuCity's",
+			"Action": "EditMap",
+			"Target": "Maps/Sewer",
+			"MapProperties": {
+				"LocationContext": "Default"
+			},
+			"When": {
+				"HasMod |contains=LemurKat.CleanerSewer.CP": false
+			}
+		},
+		{
+			"LogName": "Fix DowntownZuzuCrossroads NPCWarp landing inside sofa in JojaHQ",
+			"Action": "EditMap",
+			"Target": "Maps/Custom_DTZ_ZuzuCityCrossroads1",
+			"MapProperties": {
+				"NPCWarp": "8 21 Custom_DTZ_JojaHQ 13 17 53 20 Custom_DTZ_NightClubEntrance 13 37"
+			}
+		},
+		{
+			"LogName": "Add missing NPCWarp from JojaHQElevHall back to JojaCEO",
+			"Action": "EditMap",
+			"Target": "Maps/Custom_DTZ_JojaElevHall",
+			"MapProperties": {
+				"NPCWarp": "2 4 Custom_DTZ_JojaOffices 4 4 3 4 Custom_DTZ_JojaHQCafe 4 4 27 4 Custom_DTZ_JojaCEO 22 24"
+			}
+		},
+		{
+			"LogName": "Fix Kristoff bedtime tile (4, 5 -> 4, 4) so he does not path into solid bed tile",
+			"Action": "EditData",
+			"Target": "Characters/Schedules/DTZ.DowntownZuzuCP_Kristoff",
+			"Entries": {
+				"Mon": "900 Custom_DTZ_JojaCEO 5 28 0 \"Strings\\schedules\\DTZ.DowntownZuzuCP_Kristoff:wash.1\"/930 Custom_DTZ_JojaCEO 9 22 0 \"Strings\\schedules\\DTZ.DowntownZuzuCP_Kristoff:job.1\"/1040 Custom_DTZ_JojaOffices 13 7 2 \"Strings\\schedules\\DTZ.DowntownZuzuCP_Kristoff:job.2\"/1300 Custom_DTZ_ZuzuCityCrossroads1 17 22 0 \"Strings\\schedules\\DTZ.DowntownZuzuCP_Kristoff:job.3\"/1500 Custom_DTZ_JojaMini 13 14 2 \"Strings\\schedules\\DTZ.DowntownZuzuCP_Kristoff:job.4\"/1630 Custom_DTZ_JojaOffices 1 16 1 \"Strings\\schedules\\DTZ.DowntownZuzuCP_Kristoff:job.2\"/1900 Custom_DTZ_JojaElevHall 7 4 0/1930 Custom_DTZ_JojaElevHall 9 4 0/2000 Custom_DTZ_JojaElevHall 11 4 0/2030 Custom_DTZ_JojaElevHall 13 4 0/2100 Custom_DTZ_JojaCEO 29 12 2/2210 Custom_DTZ_JojaCEO 4 4 2",
+				"Tue": "910 Custom_DTZ_JojaCEO 1 5 0/1100 Custom_DTZ_JojaHQCafe 1 8 1/1320 Custom_DTZ_JojaMini 13 14 2 \"Strings\\schedules\\DTZ.DowntownZuzuCP_Kristoff:job.4\"/1630 Custom_DTZ_JojaOffices 1 16 1 \"Strings\\schedules\\DTZ.DowntownZuzuCP_Kristoff:job.2\"/1900 Custom_DTZ_JojaElevHall 7 4 0/1930 Custom_DTZ_JojaElevHall 9 4 0/2000 Custom_DTZ_JojaElevHall 11 4 0/2030 Custom_DTZ_JojaElevHall 13 4 0/2100 Custom_DTZ_JojaCEO 29 12 2/2230 Custom_DTZ_JojaCEO 4 4 2",
+				"Wed": "840 Custom_DTZ_JojaCEO 5 28 0 \"Strings\\schedules\\DTZ.DowntownZuzuCP_Kristoff:wash.1\"/920 Custom_DTZ_JojaCEO 9 22 0 \"Strings\\schedules\\DTZ.DowntownZuzuCP_Kristoff:job.1\"/1000 Custom_DTZ_JojaOffices 13 7 2 \"Strings\\schedules\\DTZ.DowntownZuzuCP_Kristoff:job.2\"/1240 Custom_DTZ_ZuzuCityCrossroads1 17 22 0 \"Strings\\schedules\\DTZ.DowntownZuzuCP_Kristoff:job.3\"/1510 Custom_DTZ_JojaMini 13 14 2 \"Strings\\schedules\\DTZ.DowntownZuzuCP_Kristoff:job.4\"/1640 Custom_DTZ_JojaOffices 1 16 1 \"Strings\\schedules\\DTZ.DowntownZuzuCP_Kristoff:job.2\"/1900 Custom_DTZ_JojaElevHall 7 4 0/1930 Custom_DTZ_JojaElevHall 9 4 0/2000 Custom_DTZ_JojaElevHall 11 4 0/2030 Custom_DTZ_JojaElevHall 13 4 0/2200 Custom_DTZ_JojaCEO 29 12 2/2250 Custom_DTZ_JojaCEO 4 4 2",
+				"Thu": "1000 Custom_DTZ_JojaCEO 29 12 2/1200 Custom_DTZ_JojaCEO 11 22 1/1300 Custom_DTZ_JojaOffices 13 7 2 \"Strings\\schedules\\DTZ.DowntownZuzuCP_Kristoff:job.2\"/1640 Custom_DTZ_JojaOffices 1 16 1 \"Strings\\schedules\\DTZ.DowntownZuzuCP_Kristoff:job.2\"/1900 Custom_DTZ_JojaElevHall 7 4 0/1930 Custom_DTZ_JojaElevHall 9 4 0/2000 Custom_DTZ_JojaElevHall 11 4 0/2030 Custom_DTZ_JojaElevHall 13 4 0/2200 Custom_DTZ_JojaCEO 29 12 2/2250 Custom_DTZ_JojaCEO 4 4 2"
+			}
+		}
+	]
+}

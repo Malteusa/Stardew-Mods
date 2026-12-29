@@ -1,0 +1,60 @@
+{
+	"Changes": [
+		{
+			"LogName": "Fix Buddy dialogue missing # before $e",
+			"Action": "EditData",
+			"Target": "Characters/Dialogue/DTZ.DowntownZuzuCP_Buddy",
+			"Entries": {
+				"Mon": "I've got school on my mind today. My classes are going well, thankfully.#$e#Are we done here?$a",
+				"Fri2": "Selena and I split the rent on our apartment.#$e#It's still a bit expensive, but that's city life for you.$u",
+				"spring_Fri_inlaw_Selena": "It's been really quiet without Selena around.#$e#Look for a new roommate? What are you, nuts?$h",
+				"Sat": "Hi, @. How are you?#$e#I see.#$e#Uhh, take a hint, dude.$a",
+				"Sat2": "Hi, @. How's the farming?#$e#That's good.$h#$e#...$u",
+				"summer_Thu": "Hi, @.#$e#Don't you have something better to do?$a",
+				"winter_Mon8": "I turned the heat all the way up, and I'm still cold.#$e#I don't think it's the warmth I need right now.$s"
+			}
+		},
+		{
+			"LogName": "Fix Selena Sat6 dialogue formatting",
+			"Action": "EditData",
+			"Target": "Characters/Dialogue/DTZ.DowntownZuzuCP_Selena",
+			"Entries": {
+				"Sat6": "I should make a day trip to Pelican Town one day and check out the library.#$e#And see your farm, of course!$h"
+			}
+		},
+		{
+			"LogName": "Fix Gwen fall dialogue missing % prefix",
+			"Action": "EditData",
+			"Target": "Characters/Dialogue/DTZ.DowntownZuzuCP_Gwen",
+			"Entries": {
+				"fall": "%Gwen is humming to herself and sometimes lets loose a lyric #$b#Autumn runs red with the blood we spent~"
+			}
+		},
+		{
+			"LogName": "Fix Kristoff Fri10 and Sat10 dialogue formatting",
+			"Action": "EditData",
+			"Target": "Characters/Dialogue/DTZ.DowntownZuzuCP_Kristoff",
+			"Entries": {
+				"Fri10": "Hello there, @. I was wondering if you'd want to go to the movies some time?$h#$b#I found a great one called 'Mysterium'!$h",
+				"Sat10": "Have you ever been to the 'Zuzu Underground' club, @?#$e#Would you like to go with me, some time?$l"
+			}
+		},
+		{
+			"LogName": "Fix MovieInvite_CantInvite keys with full DTZ.DowntownZuzuCP_ NPC IDs",
+			"Action": "EditData",
+			"Target": "Strings/Characters",
+			"Entries": {
+				"MovieInvite_CantInvite_DTZ.DowntownZuzuCP_Callum": "Huh? A movie? Oh, @... I'm sorry... I can't.",
+				"MovieInvite_CantInvite_DTZ.DowntownZuzuCP_David": "A movie, huh? I'm sorry, @, but I can't. I'm going on an expedition...",
+				"MovieInvite_CantInvite_DTZ.DowntownZuzuCP_Kristoff": "Hmm? A film? I apologise, @, but I simply cannot. I'm busy working. I'm sorry.",
+				"MovieInvite_CantInvite_DTZ.DowntownZuzuCP_Gwen": "A m-movie? Y-you want to go to a movie...? I'm sorry, @... I don't think I can come.",
+				"MovieInvite_CantInvite_DTZ.DowntownZuzuCP_Sadie": "Hm? You want to go to a movie?#$b#I'd love to but I have a flight booked for then, sorry.$s",
+				"MovieInvite_CantInvite_DTZ.DowntownZuzuCP_Buddy": "You want to go see a movie together? Umm... nah. I'm busy.$u",
+				"MovieInvite_CantInvite_DTZ.DowntownZuzuCP_Selena": "A movie? I'm sorry, @, I have other commitments. Maybe another day.",
+				"MovieInvite_CantInvite_DTZ.DowntownZuzuCP_Hazel": "I can't right now, @. Sorry!",
+				"MovieInvite_CantInvite_DTZ.DowntownZuzuCP_Max": "Sorry @. I can't.",
+				"MovieInvite_CantInvite_DTZ.DowntownZuzuCP_Giovanni": "Ehhh...#$b#Nah.$h"
+			}
+		}
+	]
+}

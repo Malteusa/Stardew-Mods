@@ -1,0 +1,71 @@
+{
+	"Changes": [
+		{
+			"LogName": "Fix Joja Cola ItemId in JojaCafe",
+			"Action": "EditData",
+			"Target": "Data/Shops",
+			"TargetField": [ "DTZ.DowntownZuzuSTF_JojaCafe", "Items", "DTZ.DowntownZuzuSTF_JojaCafe_Item_0" ],
+			"Entries": {
+				"ItemId": "(O)167"
+			}
+		},
+		{
+			"LogName": "Fix Joja Cola ItemId in JojaEnergy",
+			"Action": "EditData",
+			"Target": "Data/Shops",
+			"TargetField": [ "DTZ.DowntownZuzuSTF_JojaEnergy", "Items", "DTZ.DowntownZuzuSTF_JojaEnergy_Item_0" ],
+			"Entries": {
+				"ItemId": "(O)167"
+			}
+		},
+		{
+			"LogName": "Fix Qi Blade currency in Secret Qi Shop",
+			"Action": "EditData",
+			"Target": "Data/Shops",
+			"TargetField": [ "DTZ.DowntownZuzuSTF_SecretQi", "Items", "DTZ.DowntownZuzuSTF_SecretQi_Item_1" ],
+			"Entries": {
+				"Price": 0,
+				"TradeItemId": "(O)DTZ.DowntownZuzuCP_QiCrystal",
+				"TradeItemAmount": 1
+			}
+		},
+		{
+			"LogName": "Fix Serpent's Smallsword currency in Secret Qi Shop",
+			"Action": "EditData",
+			"Target": "Data/Shops",
+			"TargetField": [ "DTZ.DowntownZuzuSTF_SecretQi", "Items", "DTZ.DowntownZuzuSTF_SecretQi_Item_2" ],
+			"Entries": {
+				"Price": 0,
+				"TradeItemId": "(O)DTZ.DowntownZuzuCP_SerpentFragment",
+				"TradeItemAmount": 5
+			}
+		},
+		{
+			"LogName": "Fix SancStall ClosedOwner condition",
+			"Action": "EditData",
+			"Target": "Data/Shops",
+			"TargetField": [ "DTZ.DowntownZuzuSTF_SancStall", "Owners", "DTZ.DowntownZuzuSTF_SancStall-ClosedOwner" ],
+			"Entries": {
+				"Condition": "!TIME 800 1800"
+			}
+		},
+		{
+			"LogName": "Fix PharmacyZuzu ClosedOwner condition",
+			"Action": "EditData",
+			"Target": "Data/Shops",
+			"TargetField": [ "DTZ.DowntownZuzuSTF_PharmacyZuzu", "Owners", "DTZ.DowntownZuzuSTF_PharmacyZuzu-ClosedOwner" ],
+			"Entries": {
+				"Condition": "ANY \"!TIME 1000 1700\" \"DAY_OF_WEEK Mon Tue Sat Sun\""
+			}
+		},
+		{
+			"LogName": "Fix BlockParty OpenOwner condition type",
+			"Action": "EditData",
+			"Target": "Data/Shops",
+			"TargetField": [ "DTZ.DowntownZuzuSTF_BlockParty", "Owners", "DTZ.DowntownZuzuSTF_BlockParty-OpenOwner" ],
+			"Entries": {
+				"Condition": "TRUE"
+			}
+		}
+	]
+}

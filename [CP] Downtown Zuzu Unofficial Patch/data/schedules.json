@@ -1,0 +1,65 @@
+{
+	"Changes": [
+		{
+			"LogName": "Fix Gwen infinite free food schedule dialogue",
+			"Action": "EditData",
+			"Target": "Strings/Schedules/DTZ.DowntownZuzuCP_Gwen",
+			"Entries": {
+				"lobby.3": "I'm just c-cooking. Want some?"
+			}
+		},
+		{
+			"LogName": "Fix Sadie schedule dialogue stray quote",
+			"Action": "EditData",
+			"Target": "Strings/Schedules/DTZ.DowntownZuzuCP_Sadie",
+			"Entries": {
+				"sanc.1": "Heya there, @. How are ya?$h#$b#I'm just getting some grub."
+			}
+		},
+		{
+			"LogName": "Fix Buddy Tuesday schedule string",
+			"Action": "EditData",
+			"Target": "Characters/Schedules/DTZ.DowntownZuzuCP_Buddy",
+			"Entries": {
+				"Tue": "1000 Custom_DTZ_Apartment1b 14 33 3 \"Strings\\schedules\\DTZ.DowntownZuzuCP_Buddy:morning.1\"/1100 Custom_DTZ_Apartment1b 16 23 0 \"Strings\\schedules\\DTZ.DowntownZuzuCP_Buddy:morning.1\"/1430 Custom_DTZ_ZuzuCityCrossroads1 41 5 2/1730 Custom_DTZ_NightClubEntrance 5 12 0/1930 Custom_DTZ_NightClubMain 30 24 0/2200 Custom_DTZ_NightClubMain 34 13 0/2330 Custom_DTZ_Apartment1b 7 23 3"
+			}
+		},
+		{
+			"LogName": "Fix Cal post-quit schedule location and string keys",
+			"Action": "EditData",
+			"Target": "Characters/Schedules/DTZ.DowntownZuzuCP_Callum",
+			"Entries": {
+				"Tue": "1000 Custom_DTZ_Forest2 46 40 2 \"Strings\\schedules\\DTZ.DowntownZuzuCP_Callum:free.2\"/1200 Custom_DTZ_Forest2 41 70 0/1330 Custom_DTZ_Forest2 91 58 1 \"Strings\\schedules\\DTZ.DowntownZuzuCP_Callum:free.1\"/1500 Custom_DTZ_ZuzuCityOasis1 27 26 3/1730 Custom_DTZ_SancInt 7 9 0/1900 Custom_DTZ_SancInt 18 10 0/2030 Custom_DTZ_ZuzuCityOasis1 4 20 1/2120 Custom_DTZ_Apartment1a 23 11 0/2300 Custom_DTZ_Apartment1a 20 5 1"
+			},
+			"When": { "HasFlag": "DTZ.CalQuit" },
+			"Update": "OnTimeChange"
+		},
+		{
+			"LogName": "Fix Sadie schedule missing spaces and facing directions",
+			"Action": "EditData",
+			"Target": "Characters/Schedules/DTZ.DowntownZuzuCP_Sadie",
+			"Entries": {
+				"Mon": "830 Custom_DTZ_Apartment1c 21 18 0 \"Strings\\schedules\\DTZ.DowntownZuzuCP_Sadie:morning.1\"/930 Custom_DTZ_Apartment1c 15 25 0 \"Strings\\schedules\\DTZ.DowntownZuzuCP_Sadie:morning.2\"/1030 Custom_DTZ_SadieRoomAirport 14 8 2/1900 Custom_DTZ_NightClubMain 30 13 0 \"Strings\\schedules\\DTZ.DowntownZuzuCP_Sadie:club.1\"/2300 Custom_DTZ_Apartment1c 19 18 3",
+				"Tue": "900 Custom_DTZ_Apartment1c 21 18 0 \"Strings\\schedules\\DTZ.DowntownZuzuCP_Sadie:morning.1\"/930 Custom_DTZ_Apartment1c 15 25 0 \"Strings\\schedules\\DTZ.DowntownZuzuCP_Sadie:morning.2\"/1130 Custom_DTZ_SadieRoomAirport 14 8 2/2100 Custom_DTZ_Apartment1c 19 18 3",
+				"Sat": "930 Custom_DTZ_Apartment1c 21 18 0 \"Strings\\schedules\\DTZ.DowntownZuzuCP_Sadie:morning.1\"/1100 Custom_DTZ_SancInt 4 16 3 \"Strings\\schedules\\DTZ.DowntownZuzuCP_Sadie:sanc.1\"/1300 Custom_DTZ_ZuzuCity1 14 22 2/1630 Custom_DTZ_JojaMini 21 10 1/1750 Custom_DTZ_NightClubEntrance 7 10 2/2030 Custom_DTZ_NightClubMain 30 13 0 \"Strings\\schedules\\DTZ.DowntownZuzuCP_Sadie:club.1\"/2300 Custom_DTZ_Apartment1c 19 18 3",
+				"Sun": "930 Custom_DTZ_Apartment1c 21 18 0 \"Strings\\schedules\\DTZ.DowntownZuzuCP_Sadie:morning.1\"/1100 Custom_DTZ_Forest2 40 29 1/1700 Custom_DTZ_NightClubEntrance 7 10 2/2000 Custom_DTZ_NightClubMain 30 13 0 \"Strings\\schedules\\DTZ.DowntownZuzuCP_Sadie:club.1\"/2200 Custom_DTZ_Apartment1c 19 18 3"
+			}
+		},
+		{
+			"LogName": "Fix Selena Thursday schedule missing space",
+			"Action": "EditData",
+			"Target": "Characters/Schedules/DTZ.DowntownZuzuCP_Selena",
+			"Entries": {
+				"Thu": "830 Custom_DTZ_Apartment1b 13 31 0 \"Strings\\schedules\\DTZ.DowntownZuzuCP_Selena:morning.1\"/930 Custom_DTZ_University 14 8 0 \"Strings\\schedules\\DTZ.DowntownZuzuCP_Selena:morning.1\"/1430 Custom_DTZ_Apartment1b 26 23 2/1800 Custom_DTZ_Apartment1b 23 23 0/2230 Custom_DTZ_Apartment1b 19 23 3"
+			}
+		},
+		{
+			"LogName": "Fix David Sunday schedule missing facing directions",
+			"Action": "EditData",
+			"Target": "Characters/Schedules/DTZ.DowntownZuzuCP_David",
+			"Entries": {
+				"Sun": "930 Custom_DTZ_ZuzuCityOasis1 38 10 2 \"Strings\\schedules\\DTZ.DowntownZuzuCP_David:free.1\"/1230 Custom_DTZ_ZuzuCityOasis1 4 20 2 \"Strings\\schedules\\DTZ.DowntownZuzuCP_David:free.2\"/1330 Custom_DTZ_SancInt 24 20 0/1410 Custom_DTZ_SancInt 3 11 3/1530 Custom_DTZ_SancInt 24 20 0/1740 Custom_DTZ_SancInt 19 9 1/1900 Custom_DTZ_SancInt 6 7 2 \"Strings\\schedules\\DTZ.DowntownZuzuCP_David:job.2\"/2030 Custom_DTZ_SancInt 24 20 0/2300 Custom_DTZ_DavidRoom 3 14 0/2330 Custom_DTZ_DavidRoom 1 14 2"
+			}
+		}
+	]
+}

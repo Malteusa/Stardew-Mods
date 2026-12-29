@@ -1,0 +1,442 @@
+{
+	"Changes": [
+		{
+			"LogName": "Add Fish Pond data for all Zuzu fish",
+			"Action": "EditData",
+			"Target": "Data/FishPondData",
+			"Entries": {
+				"DTZ.DowntownZuzuCP_ZuzuCarp": {
+					"Id": "DTZ.DowntownZuzuCP_ZuzuCarp",
+					"RequiredTags": [ "fish_dtz_zuzu_carp" ],
+					"MaxPopulation": 10,
+					"SpawnTime": 3,
+					"Precedence": 0,
+					"BaseMinProduceChance": 0.2,
+					"BaseMaxProduceChance": 0.95,
+					"PopulationGates": {
+						"4": [ "167 2 3", "378 3 5", "78 2 3" ],
+						"7": [ "(O)DTZ.DowntownZuzuCP_JojaSoda 1 2", "749 2", "422 2" ]
+					},
+					"ProducedItems": [
+						{
+							"Id": "DTZ_ZuzuCarp_JojaSoda",
+							"ItemId": "(O)DTZ.DowntownZuzuCP_JojaSoda",
+							"RequiredPopulation": 9,
+							"Chance": 0.04,
+							"MinStack": 1,
+							"MaxStack": 1
+						},
+						{
+							"Id": "DTZ_ZuzuCarp_JojaCola",
+							"ItemId": "(O)167",
+							"RequiredPopulation": 6,
+							"Chance": 0.06,
+							"MinStack": 1,
+							"MaxStack": 2
+						},
+						{
+							"Id": "DTZ_ZuzuCarp_Coal",
+							"ItemId": "(O)382",
+							"RequiredPopulation": 4,
+							"Chance": 0.08,
+							"MinStack": 2,
+							"MaxStack": 4
+						},
+						{
+							"Id": "DTZ_ZuzuCarp_Roe2",
+							"ItemId": "(O)812",
+							"RequiredPopulation": 6,
+							"Chance": 0.5,
+							"MinStack": 1,
+							"MaxStack": 2
+						},
+						{
+							"Id": "DTZ_ZuzuCarp_Roe",
+							"ItemId": "(O)812",
+							"RequiredPopulation": 1,
+							"Chance": 1.0,
+							"MinStack": 1,
+							"MaxStack": 1
+						}
+					],
+					"WaterColor": [
+						{
+							"Id": "DTZ_ZuzuCarp_Water",
+							"Color": "155 75 180",
+							"MinPopulation": 4
+						}
+					]
+				},
+				"DTZ.DowntownZuzuCP_SapphireStarfish": {
+					"Id": "DTZ.DowntownZuzuCP_SapphireStarfish",
+					"RequiredTags": [ "fish_dtz_sapphire_starfish" ],
+					"MaxPopulation": 10,
+					"SpawnTime": 4,
+					"Precedence": 0,
+					"BaseMinProduceChance": 0.2,
+					"BaseMaxProduceChance": 0.9,
+					"PopulationGates": {
+						"3": [ "80 3", "82 2", "380 3 5" ],
+						"6": [ "(O)DTZ.DowntownZuzuCP_Moonstone 1", "749 2 3", "62 2" ],
+						"8": [ "(O)DTZ.DowntownZuzuCP_Stargazer'sOre 1", "68 2", "535 3" ]
+					},
+					"ProducedItems": [
+						{
+							"Id": "DTZ_SapphireStarfish_Moonstone",
+							"ItemId": "(O)DTZ.DowntownZuzuCP_Moonstone",
+							"RequiredPopulation": 9,
+							"Chance": 0.04,
+							"MinStack": 1,
+							"MaxStack": 1
+						},
+						{
+							"Id": "DTZ_SapphireStarfish_Aquamarine",
+							"ItemId": "(O)62",
+							"RequiredPopulation": 6,
+							"Chance": 0.08,
+							"MinStack": 1,
+							"MaxStack": 1
+						},
+						{
+							"Id": "DTZ_SapphireStarfish_Quartz",
+							"ItemId": "(O)80",
+							"RequiredPopulation": 4,
+							"Chance": 0.12,
+							"MinStack": 1,
+							"MaxStack": 2
+						},
+						{
+							"Id": "DTZ_SapphireStarfish_Roe",
+							"ItemId": "(O)812",
+							"RequiredPopulation": 1,
+							"Chance": 1.0,
+							"MinStack": 1,
+							"MaxStack": 1
+						}
+					],
+					"WaterColor": [
+						{
+							"Id": "DTZ_SapphireStarfish_Water",
+							"Color": "60 115 215",
+							"MinPopulation": 4
+						}
+					]
+				},
+				"DTZ.DowntownZuzuCP_Angelfish": {
+					"Id": "DTZ.DowntownZuzuCP_Angelfish",
+					"RequiredTags": [ "fish_dtz_angelfish" ],
+					"MaxPopulation": 10,
+					"SpawnTime": 3,
+					"Precedence": 0,
+					"BaseMinProduceChance": 0.2,
+					"BaseMaxProduceChance": 0.95,
+					"PopulationGates": {
+						"4": [ "392 1 2", "393 2 3", "(O)DTZ.DowntownZuzuCP_SpanishLime 2" ],
+						"7": [ "372 2 3", "723 2 3", "(O)DTZ.DowntownZuzuCP_Cherimoya 2" ]
+					},
+					"ProducedItems": [
+						{
+							"Id": "DTZ_Angelfish_RainbowShell",
+							"ItemId": "(O)394",
+							"RequiredPopulation": 9,
+							"Chance": 0.04,
+							"MinStack": 1,
+							"MaxStack": 1
+						},
+						{
+							"Id": "DTZ_Angelfish_Nautilus",
+							"ItemId": "(O)392",
+							"RequiredPopulation": 6,
+							"Chance": 0.08,
+							"MinStack": 1,
+							"MaxStack": 1
+						},
+						{
+							"Id": "DTZ_Angelfish_Coral",
+							"ItemId": "(O)393",
+							"RequiredPopulation": 4,
+							"Chance": 0.12,
+							"MinStack": 1,
+							"MaxStack": 2
+						},
+						{
+							"Id": "DTZ_Angelfish_Roe",
+							"ItemId": "(O)812",
+							"RequiredPopulation": 1,
+							"Chance": 1.0,
+							"MinStack": 1,
+							"MaxStack": 1
+						}
+					]
+				},
+				"DTZ.DowntownZuzuCP_Clownfish": {
+					"Id": "DTZ.DowntownZuzuCP_Clownfish",
+					"RequiredTags": [ "fish_dtz_clownfish" ],
+					"MaxPopulation": 10,
+					"SpawnTime": 3,
+					"Precedence": 0,
+					"BaseMinProduceChance": 0.2,
+					"BaseMaxProduceChance": 0.95,
+					"PopulationGates": {
+						"4": [ "393 2 3", "152 3 5", "(O)DTZ.DowntownZuzuCP_Araza 2" ],
+						"8": [ "397 1 2", "372 2 3", "718 2 3" ]
+					},
+					"ProducedItems": [
+						{
+							"Id": "DTZ_Clownfish_SeaUrchin",
+							"ItemId": "(O)397",
+							"RequiredPopulation": 8,
+							"Chance": 0.06,
+							"MinStack": 1,
+							"MaxStack": 1
+						},
+						{
+							"Id": "DTZ_Clownfish_Coral",
+							"ItemId": "(O)393",
+							"RequiredPopulation": 5,
+							"Chance": 0.1,
+							"MinStack": 1,
+							"MaxStack": 2
+						},
+						{
+							"Id": "DTZ_Clownfish_Seaweed",
+							"ItemId": "(O)152",
+							"RequiredPopulation": 3,
+							"Chance": 0.12,
+							"MinStack": 1,
+							"MaxStack": 3
+						},
+						{
+							"Id": "DTZ_Clownfish_Roe",
+							"ItemId": "(O)812",
+							"RequiredPopulation": 1,
+							"Chance": 1.0,
+							"MinStack": 1,
+							"MaxStack": 1
+						}
+					]
+				},
+				"DTZ.DowntownZuzuCP_FireJellyfish": {
+					"Id": "DTZ.DowntownZuzuCP_FireJellyfish",
+					"RequiredTags": [ "fish_dtz_fire_jellyfish" ],
+					"MaxPopulation": 10,
+					"SpawnTime": 4,
+					"Precedence": 0,
+					"BaseMinProduceChance": 0.2,
+					"BaseMaxProduceChance": 0.9,
+					"PopulationGates": {
+						"3": [ "82 2", "384 2 3", "(O)DTZ.DowntownZuzuCP_Ackee 2" ],
+						"6": [ "(O)DTZ.DowntownZuzuCP_SunsetFragment 1", "767 3 5", "768 1 2" ],
+						"8": [ "537 2 3", "64 1", "336 1 2" ]
+					},
+					"ProducedItems": [
+						{
+							"Id": "DTZ_FireJellyfish_SunsetFragment",
+							"ItemId": "(O)DTZ.DowntownZuzuCP_SunsetFragment",
+							"RequiredPopulation": 9,
+							"Chance": 0.04,
+							"MinStack": 1,
+							"MaxStack": 1
+						},
+						{
+							"Id": "DTZ_FireJellyfish_FireQuartz",
+							"ItemId": "(O)82",
+							"RequiredPopulation": 6,
+							"Chance": 0.08,
+							"MinStack": 1,
+							"MaxStack": 1
+						},
+						{
+							"Id": "DTZ_FireJellyfish_SolarEssence",
+							"ItemId": "(O)768",
+							"RequiredPopulation": 4,
+							"Chance": 0.1,
+							"MinStack": 1,
+							"MaxStack": 1
+						},
+						{
+							"Id": "DTZ_FireJellyfish_Roe",
+							"ItemId": "(O)812",
+							"RequiredPopulation": 1,
+							"Chance": 1.0,
+							"MinStack": 1,
+							"MaxStack": 1
+						}
+					],
+					"WaterColor": [
+						{
+							"Id": "DTZ_FireJellyfish_Water",
+							"Color": "210 75 55",
+							"MinPopulation": 4
+						}
+					]
+				},
+				"DTZ.DowntownZuzuCP_MarineDragon": {
+					"Id": "DTZ.DowntownZuzuCP_MarineDragon",
+					"RequiredTags": [ "fish_dtz_marine_dragon" ],
+					"MaxPopulation": 10,
+					"SpawnTime": 4,
+					"Precedence": 0,
+					"BaseMinProduceChance": 0.2,
+					"BaseMaxProduceChance": 0.9,
+					"PopulationGates": {
+						"3": [ "394 1 2", "393 2 3", "(O)DTZ.DowntownZuzuCP_Jackfruit 2" ],
+						"6": [ "(O)DTZ.DowntownZuzuCP_Earth'sEssence 1", "562 1", "386 2 3" ],
+						"8": [ "(O)DTZ.DowntownZuzuCP_LotusCrystal 1", "64 2", "749 3" ]
+					},
+					"ProducedItems": [
+						{
+							"Id": "DTZ_MarineDragon_LotusCrystal",
+							"ItemId": "(O)DTZ.DowntownZuzuCP_LotusCrystal",
+							"RequiredPopulation": 9,
+							"Chance": 0.04,
+							"MinStack": 1,
+							"MaxStack": 1
+						},
+						{
+							"Id": "DTZ_MarineDragon_MagmaGeode",
+							"ItemId": "(O)537",
+							"RequiredPopulation": 6,
+							"Chance": 0.08,
+							"MinStack": 1,
+							"MaxStack": 2
+						},
+						{
+							"Id": "DTZ_MarineDragon_RainbowShell",
+							"ItemId": "(O)394",
+							"RequiredPopulation": 4,
+							"Chance": 0.1,
+							"MinStack": 1,
+							"MaxStack": 1
+						},
+						{
+							"Id": "DTZ_MarineDragon_Roe",
+							"ItemId": "(O)812",
+							"RequiredPopulation": 1,
+							"Chance": 1.0,
+							"MinStack": 1,
+							"MaxStack": 1
+						}
+					],
+					"WaterColor": [
+						{
+							"Id": "DTZ_MarineDragon_Water",
+							"Color": "175 50 50",
+							"MinPopulation": 4
+						}
+					]
+				},
+				"DTZ.DowntownZuzuCP_MarineGold": {
+					"Id": "DTZ.DowntownZuzuCP_MarineGold",
+					"RequiredTags": [ "fish_dtz_marine_gold" ],
+					"MaxPopulation": 10,
+					"SpawnTime": 5,
+					"Precedence": 0,
+					"BaseMinProduceChance": 0.2,
+					"BaseMaxProduceChance": 0.9,
+					"PopulationGates": {
+						"2": [ "384 3 5", "68 2" ],
+						"5": [ "336 2", "64 1 2", "749 2 3" ],
+						"8": [ "72 1 2", "(O)DTZ.DowntownZuzuCP_LotusCrystal 1", "749 3 4" ]
+					},
+					"ProducedItems": [
+						{
+							"Id": "DTZ_MarineGold_Diamond",
+							"ItemId": "(O)72",
+							"RequiredPopulation": 9,
+							"Chance": 0.02,
+							"MinStack": 1,
+							"MaxStack": 1
+						},
+						{
+							"Id": "DTZ_MarineGold_GoldBar",
+							"ItemId": "(O)336",
+							"RequiredPopulation": 7,
+							"Chance": 0.06,
+							"MinStack": 1,
+							"MaxStack": 1
+						},
+						{
+							"Id": "DTZ_MarineGold_GoldOre",
+							"ItemId": "(O)384",
+							"RequiredPopulation": 4,
+							"Chance": 0.12,
+							"MinStack": 2,
+							"MaxStack": 5
+						},
+						{
+							"Id": "DTZ_MarineGold_Roe",
+							"ItemId": "(O)812",
+							"RequiredPopulation": 1,
+							"Chance": 1.0,
+							"MinStack": 1,
+							"MaxStack": 1
+						}
+					],
+					"WaterColor": [
+						{
+							"Id": "DTZ_MarineGold_Water",
+							"Color": "215 175 55",
+							"MinPopulation": 4
+						}
+					]
+				},
+				"DTZ.DowntownZuzuCP_VampireSquid": {
+					"Id": "DTZ.DowntownZuzuCP_VampireSquid",
+					"RequiredTags": [ "fish_dtz_vampire_squid" ],
+					"MaxPopulation": 10,
+					"SpawnTime": 4,
+					"Precedence": 0,
+					"BaseMinProduceChance": 0.2,
+					"BaseMaxProduceChance": 0.9,
+					"PopulationGates": {
+						"3": [ "767 3 5", "380 3 5", "814 1" ],
+						"6": [ "769 2 3", "64 1 2", "(O)DTZ.DowntownZuzuCP_SunsetFragment 1" ],
+						"8": [ "386 2 3", "749 2 3", "(O)DTZ.DowntownZuzuCP_Stargazer'sOre 1" ]
+					},
+					"ProducedItems": [
+						{
+							"Id": "DTZ_VampireSquid_VoidEssence",
+							"ItemId": "(O)769",
+							"RequiredPopulation": 8,
+							"Chance": 0.05,
+							"MinStack": 1,
+							"MaxStack": 2
+						},
+						{
+							"Id": "DTZ_VampireSquid_SquidInk",
+							"ItemId": "(O)814",
+							"RequiredPopulation": 5,
+							"Chance": 0.12,
+							"MinStack": 1,
+							"MaxStack": 2
+						},
+						{
+							"Id": "DTZ_VampireSquid_BatWing",
+							"ItemId": "(O)767",
+							"RequiredPopulation": 3,
+							"Chance": 0.1,
+							"MinStack": 2,
+							"MaxStack": 3
+						},
+						{
+							"Id": "DTZ_VampireSquid_Roe",
+							"ItemId": "(O)812",
+							"RequiredPopulation": 1,
+							"Chance": 1.0,
+							"MinStack": 1,
+							"MaxStack": 1
+						}
+					],
+					"WaterColor": [
+						{
+							"Id": "DTZ_VampireSquid_Water",
+							"Color": "125 35 55",
+							"MinPopulation": 4
+						}
+					]
+				}
+			}
+		}
+	]
+}

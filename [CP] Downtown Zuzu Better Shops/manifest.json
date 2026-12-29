@@ -1,0 +1,17 @@
+{
+	"Name": "[CP] Downtown Zuzu Better Shops",
+	"Author": "Shop Overhaul",
+	"Version": "1.0.0",
+	"Description": "Expands and rebalances the custom shops in Downtown Zuzu and Kahuna Resort.",
+	"UniqueID": "DTZ.DowntownZuzuCP.BetterShops",
+	"MinimumApiVersion": "4.1.5",
+	"Dependencies": [
+		{
+			"UniqueID": "DTZ.DowntownZuzuCP",
+			"IsRequired": true
+		}
+	],
+	"ContentPackFor": {
+		"UniqueID": "Pathoschild.ContentPatcher"
+	}
+}

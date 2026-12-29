@@ -1,0 +1,121 @@
+{
+	"Changes": [
+		{
+			"LogName": "Add color context tags to DTZ forage",
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_SpanishLime" ],
+			"Entries": { "ContextTags": [ "color_lime" ] }
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_Jackfruit" ],
+			"Entries": { "ContextTags": [ "color_jade" ] }
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_Araza" ],
+			"Entries": { "ContextTags": [ "color_yellow" ] }
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_Ackee" ],
+			"Entries": { "ContextTags": [ "color_red" ] }
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_Cherimoya" ],
+			"Entries": { "ContextTags": [ "color_brown" ] }
+		},
+		{
+			"LogName": "Add color context tags to DTZ minerals",
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_Earth'sEssence" ],
+			"Entries": { "ContextTags": [ "color_green" ] }
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_LotusCrystal" ],
+			"Entries": { "ContextTags": [ "color_pink" ] }
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_Moonstone" ],
+			"Entries": { "ContextTags": [ "color_blue" ] }
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_Stargazer'sOre" ],
+			"Entries": { "ContextTags": [ "color_dark_blue" ] }
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_SunsetFragment" ],
+			"Entries": { "ContextTags": [ "color_orange" ] }
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_QiCrystal" ],
+			"Entries": { "ContextTags": [ "color_prismatic" ] }
+		},
+		{
+			"LogName": "Add color and fish pond context tags to DTZ fish",
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_ZuzuCarp" ],
+			"Entries": { "ContextTags": [ "color_purple", "fish_dtz_zuzu_carp", "fish_freshwater" ] }
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_SapphireStarfish" ],
+			"Entries": { "ContextTags": [ "color_blue", "fish_dtz_sapphire_starfish", "fish_cavern" ] }
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_Angelfish" ],
+			"Entries": { "ContextTags": [ "color_white", "fish_dtz_angelfish", "fish_ocean" ] }
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_Clownfish" ],
+			"Entries": { "ContextTags": [ "color_orange", "fish_dtz_clownfish", "fish_ocean" ] }
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_FireJellyfish" ],
+			"Entries": { "ContextTags": [ "color_red", "fish_dtz_fire_jellyfish", "fish_ocean" ] }
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_MarineDragon" ],
+			"Entries": { "ContextTags": [ "color_salmon", "fish_dtz_marine_dragon", "fish_ocean" ] }
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_MarineGold" ],
+			"Entries": { "ContextTags": [ "color_gold", "fish_dtz_marine_gold", "fish_ocean" ] }
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_VampireSquid" ],
+			"Entries": { "ContextTags": [ "color_dark_red", "fish_dtz_vampire_squid", "fish_ocean" ] }
+		}
+	]
+}

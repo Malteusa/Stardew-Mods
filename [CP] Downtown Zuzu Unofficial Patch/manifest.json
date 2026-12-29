@@ -1,0 +1,17 @@
+{
+	"Name": "[CP] Downtown Zuzu Unofficial Patch",
+	"Author": "malts",
+	"Version": "1.0.0",
+	"Description": "Bug fixes and patches for Downtown Zuzu.",
+	"UniqueID": "DTZ.DowntownZuzuCP.BugfixPatch",
+	"MinimumApiVersion": "4.1.5",
+	"Dependencies": [
+		{
+			"UniqueID": "DTZ.DowntownZuzuCP",
+			"IsRequired": true
+		}
+	],
+	"ContentPackFor": {
+		"UniqueID": "Pathoschild.ContentPatcher"
+	}
+}

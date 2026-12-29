@@ -1,0 +1,150 @@
+{
+	"Changes": [
+		{
+			"LogName": "Fix Lotus Crystal DisplayName",
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_LotusCrystal" ],
+			"Entries": {
+				"DisplayName": "Lotus Crystal"
+			}
+		},
+		{
+			"LogName": "Remove uncraftable foods from Cooking Collection",
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_BigBurger" ],
+			"Entries": { "Type": "Basic", "Category": -26 }
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_BLT" ],
+			"Entries": { "Type": "Basic", "Category": -26 }
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_ChickenDrumstick" ],
+			"Entries": { "Type": "Basic", "Category": -26 }
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_ChocolateSlice" ],
+			"Entries": { "Type": "Basic", "Category": -26 }
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_Cider" ],
+			"Entries": { "Type": "Basic", "Category": -26 }
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_DowntownDog" ],
+			"Entries": { "Type": "Basic", "Category": -26 }
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_GranaryStack" ],
+			"Entries": { "Type": "Basic", "Category": -26 }
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_IceDelight" ],
+			"Entries": { "Type": "Basic", "Category": -26 }
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_JojaCocktail" ],
+			"Entries": { "Type": "Basic", "Category": -26 }
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_JojaFries" ],
+			"Entries": { "Type": "Basic", "Category": -26 }
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_JojaSoda" ],
+			"Entries": { "Type": "Basic", "Category": -26 }
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_LemonDrizzleCheesecake" ],
+			"Entries": { "Type": "Basic", "Category": -26 }
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_MozzarellaSlice" ],
+			"Entries": { "Type": "Basic", "Category": -26 }
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_StrawberryDaiquiri" ],
+			"Entries": { "Type": "Basic", "Category": -26 }
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_ZuzuChampagne" ],
+			"Entries": { "Type": "Basic", "Category": -26 }
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_ZuzuIceCream" ],
+			"Entries": { "Type": "Basic", "Category": -26 }
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_ZuzuMilkshake" ],
+			"Entries": { "Type": "Basic", "Category": -26 }
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_ZuzuSignatureCocktail" ],
+			"Entries": { "Type": "Basic", "Category": -26 }
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_BubblegumIceCream" ],
+			"Entries": { "Type": "Basic", "Category": -26 },
+			"When": { "HasMod |contains=Aquilegia.SweetTooth": false }
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_StrawberryPopsicle" ],
+			"Entries": { "Type": "Basic", "Category": -26 },
+			"When": { "HasMod |contains=Aquilegia.SweetTooth": false }
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_ChocolateIceCream" ],
+			"Entries": { "Type": "Basic", "Category": -26 },
+			"When": { "HasMod |contains=ppja.artisanvalleymachinegoods": false }
+		},
+		{
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"TargetField": [ "DTZ.DowntownZuzuCP_Popcorn" ],
+			"Entries": { "Type": "Basic", "Category": -26 },
+			"When": { "HasMod |contains=ppja.evenmorerecipes": false }
+		}
+	]
+}

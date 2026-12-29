@@ -1,0 +1,47 @@
+{
+	"Changes": [
+		{
+			"LogName": "Fix Joja Employee Appreciation Day event precondition (Kristoff ID typo)",
+			"Action": "EditData",
+			"Target": "Data/Events/Custom_DTZ_JojaHQ",
+			"Entries": {
+				"85870005/F/d Sat Sun/f DTZ.DowntownZuzu_Kristoff 1500/n DTZ.JojaAppreciationDayMail/t 800 2100": null,
+				"85870005/F/d Sat Sun/f DTZ.DowntownZuzuCP_Kristoff 1500/n DTZ.JojaAppreciationDayMail/t 800 2100": "event2/-99 -99/DTZ.DowntownZuzuCP_Kristoff 16 13 1 farmer 99 99 0 DTZ.DowntownZuzuCP_Max 5 4 2/changeLocation Custom_DTZ_JojaHQAppreciation/viewport 14 10/move DTZ.DowntownZuzuCP_Kristoff -4 0 3/textAboveHead DTZ.DowntownZuzuCP_Kristoff \"Is everything alright? Good, good.\"/move DTZ.DowntownZuzuCP_Kristoff 2 0 0/move DTZ.DowntownZuzuCP_Kristoff 0 -4 2/pause 2000/beginSimultaneousCommand/playSound doorClose/warp farmer 14 17/endSimultaneousCommand/pause 500/textAboveHead DTZ.DowntownZuzuCP_Kristoff \"Oh, you made it!\"/jump DTZ.DowntownZuzuCP_Kristoff/pause 200/speed DTZ.DowntownZuzuCP_Kristoff 4/move DTZ.DowntownZuzuCP_Kristoff 0 4 2/speed DTZ.DowntownZuzuCP_Kristoff 4/speak DTZ.DowntownZuzuCP_Kristoff \"I'm so glad you made it!$h\"/pause 1000/emote DTZ.DowntownZuzuCP_Kristoff 40/pause 2000/emote DTZ.DowntownZuzuCP_Kristoff 16/speak DTZ.DowntownZuzuCP_Kristoff \"Come on, @! We can start the opening ceremony now!$h\"/move DTZ.DowntownZuzuCP_Kristoff 0 -3 1/move DTZ.DowntownZuzuCP_Kristoff -4 0 0/move DTZ.DowntownZuzuCP_Kristoff 0 -3 3/move DTZ.DowntownZuzuCP_Kristoff -3 0 0/move DTZ.DowntownZuzuCP_Kristoff 0 -1 3/move DTZ.DowntownZuzuCP_Kristoff -1 0 2/move farmer 0 -7 1/move farmer -4 0 0/move farmer 0 -3 3/move farmer -3 0 0/move farmer 0 -1 2 true/viewport move -1 -1 3000/pause 3000/speak DTZ.DowntownZuzuCP_Kristoff \"Attention all Joja employees!$h\"/pause 750/playMusic junimoStarSong/pause 500/textAboveHead DTZ.DowntownZuzuCP_Kristoff \"*ahem*...\"/speak DTZ.DowntownZuzuCP_Kristoff \"I'd like to welcome you all to the first annual Joja Employee Appreciation Day!$h\"/speak DTZ.DowntownZuzuCP_Kristoff \"...when I was 19, I started up Joja with the intent of creating a company to help the people.\"/speak DTZ.DowntownZuzuCP_Kristoff \"Since then, the vision of the company has changed, and my views and actions have shifted...$s#$b#Especially since the investors got involved...$6\"/pause 1000/speak DTZ.DowntownZuzuCP_Kristoff \"Money had corrupted me...#$b#...corrupted my soul.$s\"/pause 500/emote DTZ.DowntownZuzuCP_Kristoff 40/pause 500/speak DTZ.DowntownZuzuCP_Kristoff \"But now... thanks to @, our honourary guest, I'm returning back to the idea I had started Joja with.$h\"/pause 1000/faceDirection farmer 3/emote farmer 32/pause 500/faceDirection farmer 2/pause 1000/speak DTZ.DowntownZuzuCP_Kristoff \"And with that, I'd like to wish you all a happy Employee Appreciation day.$h\"/pause 3000/textAboveHead DTZ.DowntownZuzuCP_Kristoff \"Now, let's have some fun!\"/fade/message \"Everyone had a great time, playing games, socialising, and having fun. It was amazing.\"/end newDay"
+			}
+		},
+		{
+			"LogName": "Fix Kristoff 4-heart event precondition and friendship command",
+			"Action": "EditData",
+			"Target": "Data/Events/Custom_DTZ_JojaCEO",
+			"Entries": {
+				"85870013/F/f DTZ.DowntownZuzuCP_Kristoff 1000/n DTZ.Kristoff2Heart/e 85870005/t 900 2200": null,
+				"85870013/F/f DTZ.DowntownZuzuCP_Kristoff 1000/e 85870012/t 900 2200": "50s/-99 -99/DTZ.DowntownZuzuCP_Kristoff 10 22 0 farmer 99 99 0/ignoreCollisions farmer/ignoreCollisions DTZ.DowntownZuzuCP_Kristoff/changeLocation Custom_DTZ_JojaCEOScattered/viewport 14 19/friendship DTZ.DowntownZuzuCP_Kristoff 125/pause 750/textAboveHead DTZ.DowntownZuzuCP_Kristoff \"*sigh*\"/addMailReceived DTZ.genfork1/pause 1000/playSound doorClose/warp farmer 21 24/move farmer 0 -5 3/move farmer -6 0 0/move farmer 0 -1 3/move farmer -1 0 3/speak DTZ.DowntownZuzuCP_Kristoff \"Six more complaints against company policy...#$b#...Four more resignations today...#$b#...And all of them citing unfair working conditions.$s\"/emote DTZ.DowntownZuzuCP_Kristoff 28/move farmer -2 0 2/move farmer 0 4 3/pause 500/faceDirection DTZ.DowntownZuzuCP_Kristoff 1/pause 500/stopMusic/speak DTZ.DowntownZuzuCP_Kristoff \"@, is the problem me? Am I the reason my employees have grown so unhappy and continue to resign?\"/quickQuestion Am I the reason you resigned?#Yes. You only care about the business and not about your employees. It's inhumane.#No, the employees need to realise their place in the business. They need to do their job.(break)fork DTZ.genfork1 DTZ.Kristoff4Heart.Blame(break)fork DTZ.genfork1 DTZ.Kristoff4Heart.Disagree"
+			}
+		},
+		{
+			"LogName": "Fix missing closing quote in Kristoff 4-heart Disagree branch",
+			"Action": "EditData",
+			"Target": "Data/Events/Custom_DTZ_JojaCEOScattered",
+			"Entries": {
+				"DTZ.Kristoff4Heart.Disagree": "pause 500/emote DTZ.DowntownZuzuCP_Kristoff 16/speak DTZ.DowntownZuzuCP_Kristoff \"Wow, @, your outlook on business seems to have grown since you worked here!$h\"/pause 500/playMusic shaneTheme/speak DTZ.DowntownZuzuCP_Kristoff \"...But I do think that there is some validity in these statements.$s\"/pause 500/faceDirection DTZ.DowntownZuzuCP_Kristoff 0/emote DTZ.DowntownZuzuCP_Kristoff 40/speak DTZ.DowntownZuzuCP_Kristoff \"All I have done my entire life is for the benefit of this company.$6#$b#These employees spit in the face of my sacrifices. Pfft.$a\"/pause 1000/emote DTZ.DowntownZuzuCP_Kristoff 32/faceDirection DTZ.DowntownZuzuCP_Kristoff 1/speak DTZ.DowntownZuzuCP_Kristoff \"I agree with you for the most part, @. But, consider the people who have helped you get to where you are in your life.$s#$b#Mentors. Friends. Family. Even those who worked against you.$u#$b#Having someone to positively influence you is important for personal growth.$6#$b#And personal growth can greatly benefit the growth of others around you.\"/pause 1000/emote DTZ.DowntownZuzuCP_Kristoff 40/speak DTZ.DowntownZuzuCP_Kristoff \"Can you excuse me, @? I believe I need to re-evaluate my intentions.#$b#Perhaps there is some truth to the employees' complaints after all.$6\"/faceDirection DTZ.DowntownZuzuCP_Kristoff 3/move farmer 0 -4 0/speak DTZ.DowntownZuzuCP_Kristoff \"Thank you for your feedback, @. Joja Corp truly appreciates your opinion.$6\"/faceDirection farmer 2/speak DTZ.DowntownZuzuCP_Kristoff \"And... I do, as well.$l\"/pause 500/emote farmer 32/end invisibleWarpOut DTZ.DowntownZuzuCP_Kristoff"
+			}
+		},
+		{
+			"LogName": "Fix Gwen 2-heart event actor name and insult branch commands",
+			"Action": "EditData",
+			"Target": "Data/Events/Custom_DTZ_Apartment1a",
+			"Entries": {
+				"85870004/F/d Mon/f DTZ.DowntownZuzuCP_Gwen 500/t 1100 2230": "kindadumbautumn/8 8/DTZ.DowntownZuzuCP_Gwen 10 9 1 farmer 11 25 0 DTZ.DowntownZuzuCP_Callum 23 11 0/skippable/pause 2000/emote DTZ.DowntownZuzuCP_Gwen 40/speak DTZ.DowntownZuzuCP_Gwen \"...GAH! I m-messed up my makeup!$s\"/speak DTZ.DowntownZuzuCP_Gwen \"N-now I have t-to d-do it again...\"/speed DTZ.DowntownZuzuCP_Gwen 3/move DTZ.DowntownZuzuCP_Gwen -1 0 0/move DTZ.DowntownZuzuCP_Gwen 0 -4 3/move DTZ.DowntownZuzuCP_Gwen -3 0 0/textAboveHead DTZ.DowntownZuzuCP_Gwen \"Ugh... no...\"/move farmer 0 -8 0/doAction 11 16/move farmer 0 -6 3/move farmer -3 0 0/move farmer 0 -4 0/move farmer 1 0 0/faceDirection DTZ.DowntownZuzuCP_Gwen 1/textAboveHead DTZ.DowntownZuzuCP_Gwen \"...h-huh?\"/move farmer 0 -2 3/pause 2000/speak DTZ.DowntownZuzuCP_Gwen \"Oh... @.\"/stopMusic/emote farmer 8/playMusic sadpiano/speak DTZ.DowntownZuzuCP_Gwen \"Sometimes I feel like such a crybaby... I get emotional over almost anything!$s\"/question fork1 \"...#What happened?#Stop crying, it's childish.\"/fork DTZ.insultGwen/emote DTZ.DowntownZuzuCP_Gwen 28/speak DTZ.DowntownZuzuCP_Gwen \"...it's silly, I know, but, I was doing my makeup, and I smudged it all. It's ruined.$s\"/emote farmer 28/move DTZ.DowntownZuzuCP_Gwen 2 0 1/speak DTZ.DowntownZuzuCP_Gwen \"Oh, @. I'm sorry. I didn't mean to bring you down.\"/pause 4000/speak DTZ.DowntownZuzuCP_Gwen \"Anyway, I'll s-see you later, @... I've got to go out. B-bye.\"/emote DTZ.DowntownZuzuCP_Gwen 40/ignoreCollisions DTZ.DowntownZuzuCP_Gwen/move DTZ.DowntownZuzuCP_Gwen 0 7 2/pause 500/end position 32 38",
+				"DTZ.insultGwen": "speak DTZ.DowntownZuzuCP_Gwen \"...I'm sorry, I have to go.$s\"/friendship DTZ.DowntownZuzuCP_Gwen -500/emote DTZ.DowntownZuzuCP_Gwen 28 true/ignoreCollisions DTZ.DowntownZuzuCP_Gwen/move DTZ.DowntownZuzuCP_Gwen 0 7 2/pause 500/end position 32 38"
+			}
+		},
+		{
+			"LogName": "Fix missing closing quote in Sadie Vlog Option1c",
+			"Action": "EditData",
+			"Target": "Data/Events/Custom_DTZ_SancInt",
+			"Entries": {
+				"DTZ.SadieVlog.Option1c": "stopMusic/speak DTZ.DowntownZuzuCP_David \"Hey, @. That wasn't very nice.$a\"/speak DTZ.DowntownZuzuCP_Sadie \"Geez, @. I only asked. Fine, I'll just carry on without you...$s\"/friendship DTZ.DowntownZuzuCP_Sadie -250/friendship DTZ.DowntownZuzuCP_David -250/move farmer -13 0 3 true/end warpOut"
+			}
+		}
+	]
+}

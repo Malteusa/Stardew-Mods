@@ -1,0 +1,263 @@
+{
+	"Changes": [
+		{
+			"LogName": "Fix Gwen, Hazel, and Max gift tastes",
+			"Action": "EditData",
+			"Target": "Data/NPCGiftTastes",
+			"Entries": {
+				"DTZ.DowntownZuzuCP_Gwen": "Huh?! @? T-this is for me? Wow, thank you so much!/575 215 410 708 308/A gift? @, this is great. Thanks!/422 769 395 -27/Oh, u-uh, a gift? Thanks... I guess.../717 66 60 269/I- @, this g-gift... Please, I don't w-want it./239 18 88 90/@, y-you brought me a gift? T-thanks.//",
+				"DTZ.DowntownZuzuCP_Hazel": "Oooh! Thank you so much, @!/-7/@, is this for me? Thank you./-27 -75 -81/Erm, thanks.../-12 DTZ.DowntownZuzuCP_MozzarellaSlice/Yuck! What the flip?/206 -8/Thanks a bunch!//",
+				"DTZ.DowntownZuzuCP_Max": "{{i18n:gifts.max.love}}/253 220 DTZ.DowntownZuzuCP_ZuzuMilkshake/{{i18n:gifts.max.like}}/-7 -79 614 395/{{i18n:gifts.max.dislike}}/-12 -81/{{i18n:gifts.max.hate}}/167 DTZ.DowntownZuzuCP_JojaSoda 24/{{i18n:gifts.max.neutral}}//"
+			}
+		},
+		{
+			"LogName": "Fill missing Cal post-quit dialogue",
+			"Action": "EditData",
+			"Target": "Characters/Dialogue/DTZ.DowntownZuzuCP_Callum",
+			"Entries": {
+				"Fri2": "{{i18n:dialogue.calquit.Fri2}}",
+				"Fri6": "{{i18n:dialogue.calquit.Fri6}}",
+				"Sun6": "{{i18n:dialogue.calquit.Sun6}}",
+				"Sun8": "{{i18n:dialogue.calquit.Sun8}}",
+				"rainy": "{{i18n:dialogue.calquit.rainy}}"
+			},
+			"When": { "HasFlag": "DTZ.CalQuit" },
+			"Update": "OnTimeChange"
+		},
+		{
+			"LogName": "Fix Gwen minor typo and add missing seasonal lines",
+			"Action": "EditData",
+			"Target": "Characters/Dialogue/DTZ.DowntownZuzuCP_Gwen",
+			"Entries": {
+				"Tue4": "{{i18n:dialogue.gwen.Tue4}}",
+				"spring_Fri": "{{i18n:dialogue.gwen.spring_Fri}}",
+				"summer_Wed": "{{i18n:dialogue.gwen.summer_Wed}}",
+				"winter_Fri": "{{i18n:dialogue.gwen.winter_Fri}}",
+				"winter_Sat": "{{i18n:dialogue.gwen.winter_Sat}}"
+			}
+		},
+		{
+			"LogName": "Add missing Kristoff heart and seasonal dialogue",
+			"Action": "EditData",
+			"Target": "Characters/Dialogue/DTZ.DowntownZuzuCP_Kristoff",
+			"Entries": {
+				"Mon6": "{{i18n:dialogue.kristoff.Mon6}}",
+				"Wed6": "{{i18n:dialogue.kristoff.Wed6}}",
+				"Thu6": "{{i18n:dialogue.kristoff.Thu6}}",
+				"Thu8": "{{i18n:dialogue.kristoff.Thu8}}",
+				"Fri8": "{{i18n:dialogue.kristoff.Fri8}}",
+				"summer": "{{i18n:dialogue.kristoff.summer}}",
+				"fall": "{{i18n:dialogue.kristoff.fall}}",
+				"winter": "{{i18n:dialogue.kristoff.winter}}"
+			}
+		},
+		{
+			"LogName": "Add missing David 10-heart, seasonal, and rainy dialogue",
+			"Action": "EditData",
+			"Target": "Characters/Dialogue/DTZ.DowntownZuzuCP_David",
+			"Entries": {
+				"Fri10": "{{i18n:dialogue.david.Fri10}}",
+				"Sat10": "{{i18n:dialogue.david.Sat10}}",
+				"Sun10": "{{i18n:dialogue.david.Sun10}}",
+				"spring": "{{i18n:dialogue.david.spring}}",
+				"summer": "{{i18n:dialogue.david.summer}}",
+				"fall": "{{i18n:dialogue.david.fall}}",
+				"winter": "{{i18n:dialogue.david.winter}}",
+				"rainy": "{{i18n:dialogue.david.rainy}}"
+			}
+		},
+		{
+			"LogName": "Fix David marriage patio spacing typo",
+			"Action": "EditData",
+			"Target": "Characters/Dialogue/MarriageDialogueDTZ.DowntownZuzuCP_David",
+			"Entries": {
+				"patio_David": "{{i18n:dialogue.david.patio}}"
+			}
+		},
+		{
+			"LogName": "Fix Sadie typos and add missing heart, seasonal, and rainy dialogue",
+			"Action": "EditData",
+			"Target": "Characters/Dialogue/DTZ.DowntownZuzuCP_Sadie",
+			"Entries": {
+				"Thu4": "{{i18n:dialogue.sadie.Thu4}}",
+				"Sun6": "{{i18n:dialogue.sadie.Sun6}}",
+				"Wed4": "{{i18n:dialogue.sadie.Wed4}}",
+				"Sat4": "{{i18n:dialogue.sadie.Sat4}}",
+				"Wed8": "{{i18n:dialogue.sadie.Wed8}}",
+				"Thu8": "{{i18n:dialogue.sadie.Thu8}}",
+				"Fri8": "{{i18n:dialogue.sadie.Fri8}}",
+				"Sun8": "{{i18n:dialogue.sadie.Sun8}}",
+				"Mon10": "{{i18n:dialogue.sadie.Mon10}}",
+				"Tue10": "{{i18n:dialogue.sadie.Tue10}}",
+				"Wed10": "{{i18n:dialogue.sadie.Wed10}}",
+				"Thu10": "{{i18n:dialogue.sadie.Thu10}}",
+				"Fri10": "{{i18n:dialogue.sadie.Fri10}}",
+				"Sat10": "{{i18n:dialogue.sadie.Sat10}}",
+				"Sun10": "{{i18n:dialogue.sadie.Sun10}}",
+				"spring": "{{i18n:dialogue.sadie.spring}}",
+				"summer": "{{i18n:dialogue.sadie.summer}}",
+				"fall": "{{i18n:dialogue.sadie.fall}}",
+				"winter": "{{i18n:dialogue.sadie.winter}}",
+				"rainy": "{{i18n:dialogue.sadie.rainy}}"
+			}
+		},
+		{
+			"LogName": "Add missing Selena heart, seasonal, and rainy dialogue",
+			"Action": "EditData",
+			"Target": "Characters/Dialogue/DTZ.DowntownZuzuCP_Selena",
+			"Entries": {
+				"Tue2": "{{i18n:dialogue.selena.Tue2}}",
+				"Wed2": "{{i18n:dialogue.selena.Wed2}}",
+				"Fri2": "{{i18n:dialogue.selena.Fri2}}",
+				"Sun2": "{{i18n:dialogue.selena.Sun2}}",
+				"Mon4": "{{i18n:dialogue.selena.Mon4}}",
+				"Thu4": "{{i18n:dialogue.selena.Thu4}}",
+				"Sat4": "{{i18n:dialogue.selena.Sat4}}",
+				"Mon6": "{{i18n:dialogue.selena.Mon6}}",
+				"Tue6": "{{i18n:dialogue.selena.Tue6}}",
+				"Wed6": "{{i18n:dialogue.selena.Wed6}}",
+				"Fri6": "{{i18n:dialogue.selena.Fri6}}",
+				"Sun6": "{{i18n:dialogue.selena.Sun6}}",
+				"Mon8": "{{i18n:dialogue.selena.Mon8}}",
+				"Tue8": "{{i18n:dialogue.selena.Tue8}}",
+				"Wed8": "{{i18n:dialogue.selena.Wed8}}",
+				"Thu8": "{{i18n:dialogue.selena.Thu8}}",
+				"Fri8": "{{i18n:dialogue.selena.Fri8}}",
+				"Sat8": "{{i18n:dialogue.selena.Sat8}}",
+				"Sun8": "{{i18n:dialogue.selena.Sun8}}",
+				"Mon10": "{{i18n:dialogue.selena.Mon10}}",
+				"Tue10": "{{i18n:dialogue.selena.Tue10}}",
+				"Wed10": "{{i18n:dialogue.selena.Wed10}}",
+				"Thu10": "{{i18n:dialogue.selena.Thu10}}",
+				"Fri10": "{{i18n:dialogue.selena.Fri10}}",
+				"Sat10": "{{i18n:dialogue.selena.Sat10}}",
+				"Sun10": "{{i18n:dialogue.selena.Sun10}}",
+				"spring": "{{i18n:dialogue.selena.spring}}",
+				"summer": "{{i18n:dialogue.selena.summer}}",
+				"fall": "{{i18n:dialogue.selena.fall}}",
+				"winter": "{{i18n:dialogue.selena.winter}}",
+				"rainy": "{{i18n:dialogue.selena.rainy}}"
+			}
+		},
+		{
+			"LogName": "Add missing Buddy 10-heart and rainy dialogue",
+			"Action": "EditData",
+			"Target": "Characters/Dialogue/DTZ.DowntownZuzuCP_Buddy",
+			"Entries": {
+				"Mon10": "{{i18n:dialogue.buddy.Mon10}}",
+				"Tue10": "{{i18n:dialogue.buddy.Tue10}}",
+				"Wed10": "{{i18n:dialogue.buddy.Wed10}}",
+				"Thu10": "{{i18n:dialogue.buddy.Thu10}}",
+				"Fri10": "{{i18n:dialogue.buddy.Fri10}}",
+				"Sat10": "{{i18n:dialogue.buddy.Sat10}}",
+				"Sun10": "{{i18n:dialogue.buddy.Sun10}}",
+				"rainy": "{{i18n:dialogue.buddy.rainy}}"
+			}
+		},
+		{
+			"LogName": "Add missing Max heart, seasonal, and rainy dialogue",
+			"Action": "EditData",
+			"Target": "Characters/Dialogue/DTZ.DowntownZuzuCP_Max",
+			"Entries": {
+				"Tue2": "{{i18n:dialogue.max.Tue2}}",
+				"Wed2": "{{i18n:dialogue.max.Wed2}}",
+				"Sun2": "{{i18n:dialogue.max.Sun2}}",
+				"Mon4": "{{i18n:dialogue.max.Mon4}}",
+				"Mon6": "{{i18n:dialogue.max.Mon6}}",
+				"Mon8": "{{i18n:dialogue.max.Mon8}}",
+				"Tue8": "{{i18n:dialogue.max.Tue8}}",
+				"Wed8": "{{i18n:dialogue.max.Wed8}}",
+				"Thu8": "{{i18n:dialogue.max.Thu8}}",
+				"Fri8": "{{i18n:dialogue.max.Fri8}}",
+				"Sat8": "{{i18n:dialogue.max.Sat8}}",
+				"Sun8": "{{i18n:dialogue.max.Sun8}}",
+				"Mon10": "{{i18n:dialogue.max.Mon10}}",
+				"Tue10": "{{i18n:dialogue.max.Tue10}}",
+				"Wed10": "{{i18n:dialogue.max.Wed10}}",
+				"Thu10": "{{i18n:dialogue.max.Thu10}}",
+				"Fri10": "{{i18n:dialogue.max.Fri10}}",
+				"Sat10": "{{i18n:dialogue.max.Sat10}}",
+				"Sun10": "{{i18n:dialogue.max.Sun10}}",
+				"spring": "{{i18n:dialogue.max.spring}}",
+				"summer": "{{i18n:dialogue.max.summer}}",
+				"fall": "{{i18n:dialogue.max.fall}}",
+				"winter": "{{i18n:dialogue.max.winter}}",
+				"rainy": "{{i18n:dialogue.max.rainy}}"
+			}
+		},
+		{
+			"LogName": "Fix Hazel rain key typo and add missing heart and seasonal dialogue",
+			"Action": "EditData",
+			"Target": "Characters/Dialogue/DTZ.DowntownZuzuCP_Hazel",
+			"Entries": {
+				"rain": null,
+				"rainy": "{{i18n:dialogue.hazel.rainy}}",
+				"Tue2": "{{i18n:dialogue.hazel.Tue2}}",
+				"Wed2": "{{i18n:dialogue.hazel.Wed2}}",
+				"Fri2": "{{i18n:dialogue.hazel.Fri2}}",
+				"Sun2": "{{i18n:dialogue.hazel.Sun2}}",
+				"Mon4": "{{i18n:dialogue.hazel.Mon4}}",
+				"Thu4": "{{i18n:dialogue.hazel.Thu4}}",
+				"Sat4": "{{i18n:dialogue.hazel.Sat4}}",
+				"Mon6": "{{i18n:dialogue.hazel.Mon6}}",
+				"Tue6": "{{i18n:dialogue.hazel.Tue6}}",
+				"Wed6": "{{i18n:dialogue.hazel.Wed6}}",
+				"Fri6": "{{i18n:dialogue.hazel.Fri6}}",
+				"Sun6": "{{i18n:dialogue.hazel.Sun6}}",
+				"Mon8": "{{i18n:dialogue.hazel.Mon8}}",
+				"Tue8": "{{i18n:dialogue.hazel.Tue8}}",
+				"Wed8": "{{i18n:dialogue.hazel.Wed8}}",
+				"Thu8": "{{i18n:dialogue.hazel.Thu8}}",
+				"Fri8": "{{i18n:dialogue.hazel.Fri8}}",
+				"Sat8": "{{i18n:dialogue.hazel.Sat8}}",
+				"Sun8": "{{i18n:dialogue.hazel.Sun8}}",
+				"Mon10": "{{i18n:dialogue.hazel.Mon10}}",
+				"Tue10": "{{i18n:dialogue.hazel.Tue10}}",
+				"Wed10": "{{i18n:dialogue.hazel.Wed10}}",
+				"Thu10": "{{i18n:dialogue.hazel.Thu10}}",
+				"Fri10": "{{i18n:dialogue.hazel.Fri10}}",
+				"Sat10": "{{i18n:dialogue.hazel.Sat10}}",
+				"Sun10": "{{i18n:dialogue.hazel.Sun10}}",
+				"spring": "{{i18n:dialogue.hazel.spring}}",
+				"summer": "{{i18n:dialogue.hazel.summer}}",
+				"fall": "{{i18n:dialogue.hazel.fall}}",
+				"winter": "{{i18n:dialogue.hazel.winter}}"
+			}
+		},
+		{
+			"LogName": "Add missing Giovanni heart, seasonal, and rainy dialogue",
+			"Action": "EditData",
+			"Target": "Characters/Dialogue/DTZ.DowntownZuzuCP_Giovanni",
+			"Entries": {
+				"Mon2": "{{i18n:dialogue.giovanni.Mon2}}",
+				"Wed2": "{{i18n:dialogue.giovanni.Wed2}}",
+				"Sun2": "{{i18n:dialogue.giovanni.Sun2}}",
+				"Mon4": "{{i18n:dialogue.giovanni.Mon4}}",
+				"Thu4": "{{i18n:dialogue.giovanni.Thu4}}",
+				"Sat4": "{{i18n:dialogue.giovanni.Sat4}}",
+				"Mon6": "{{i18n:dialogue.giovanni.Mon6}}",
+				"Fri6": "{{i18n:dialogue.giovanni.Fri6}}",
+				"Sun6": "{{i18n:dialogue.giovanni.Sun6}}",
+				"Mon8": "{{i18n:dialogue.giovanni.Mon8}}",
+				"Tue8": "{{i18n:dialogue.giovanni.Tue8}}",
+				"Wed8": "{{i18n:dialogue.giovanni.Wed8}}",
+				"Thu8": "{{i18n:dialogue.giovanni.Thu8}}",
+				"Fri8": "{{i18n:dialogue.giovanni.Fri8}}",
+				"Sat8": "{{i18n:dialogue.giovanni.Sat8}}",
+				"Sun8": "{{i18n:dialogue.giovanni.Sun8}}",
+				"Mon10": "{{i18n:dialogue.giovanni.Mon10}}",
+				"Tue10": "{{i18n:dialogue.giovanni.Tue10}}",
+				"Wed10": "{{i18n:dialogue.giovanni.Wed10}}",
+				"Thu10": "{{i18n:dialogue.giovanni.Thu10}}",
+				"Fri10": "{{i18n:dialogue.giovanni.Fri10}}",
+				"Sat10": "{{i18n:dialogue.giovanni.Sat10}}",
+				"Sun10": "{{i18n:dialogue.giovanni.Sun10}}",
+				"spring": "{{i18n:dialogue.giovanni.spring}}",
+				"summer": "{{i18n:dialogue.giovanni.summer}}",
+				"fall": "{{i18n:dialogue.giovanni.fall}}",
+				"winter": "{{i18n:dialogue.giovanni.winter}}",
+				"rainy": "{{i18n:dialogue.giovanni.rainy}}"
+			}
+		}
+	]
+}
