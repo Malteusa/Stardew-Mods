@@ -1,0 +1,85 @@
+{
+    "Format": "2.0.0",
+    "ConfigSchema": {
+        "UpdateTeaCookingRecipes": {
+            "Name": "{{i18n:Config.UpdateTeaCookingRecipes.name}}",
+            "Description": "{{i18n:Config.UpdateTeaCookingRecipes.description}}",
+            "AllowValues": "true, false",
+            "Default": "false",
+            "AllowBlank": false,
+            "AllowMultiple": false
+        },
+		"NightMarketGojiBerryCompat": {
+            "Name": "{{i18n:Config.NightMarketGojiBerryCompat.name}}",
+            "Description": "{{i18n:Config.NightMarketGojiBerryCompat.description}}",
+            "AllowValues": "true, false",
+            "Default": "true",
+            "AllowBlank": false,
+            "AllowMultiple": false
+        },
+		"RiceExpansionBrownRiceCompat": {
+            "Name": "{{i18n:Config.RiceExpansionBrownRiceCompat.name}}",
+            "Description": "{{i18n:Config.RiceExpansionBrownRiceCompat.description}}",
+            "AllowValues": "true, false",
+            "Default": "true",
+            "AllowBlank": false,
+            "AllowMultiple": false
+        },
+		"BalancePricesAndHealing": {
+            "Name": "{{i18n:Config.BalancePricesAndHealing.name}}",
+            "Description": "{{i18n:Config.BalancePricesAndHealing.description}}",
+            "AllowValues": "true, false",
+            "Default": "true",
+            "AllowBlank": false,
+            "AllowMultiple": false
+        }
+    },
+    "Changes": [
+        {
+            "LogName": "Remove conflicting objects, crops, bushes, and shop entries",
+            "Action": "Include",
+            "FromFile": "data/Removals.json"
+        },
+        {
+            "LogName": "Update Teapot and Dehydrator rules for Cornucopia items",
+            "Action": "Include",
+            "FromFile": "data/Machines.json"
+        },
+        {
+            "LogName": "Update Crafting Recipes, Cooking Recipes, and Shop entries",
+            "Action": "Include",
+            "FromFile": "data/RecipesAndShops.json"
+        },
+        {
+            "LogName": "Clean up and fix NPC Gift Tastes",
+            "Action": "Include",
+            "FromFile": "data/GiftTastes.json"
+        },
+		{
+            "LogName": "Night Market Expansion compatibility and balancing",
+            "Action": "Include",
+            "FromFile": "data/NightMarketExpansion.json",
+            "When": {
+                "HasMod |contains=chocolatte12.NightMarketExpansion": true,
+                "NightMarketGojiBerryCompat": true
+            }
+        },
+		{
+            "LogName": "Rice Expansion compatibility",
+            "Action": "Include",
+            "FromFile": "data/RiceExpansion.json",
+            "When": {
+                "HasMod |contains=Wem.RE": true,
+                "RiceExpansionBrownRiceCompat": true
+            }
+        },
+		{
+            "LogName": "Balance prices and healing",
+            "Action": "Include",
+            "FromFile": "data/Balancing.json",
+            "When": {
+                "BalancePricesAndHealing": true
+            }
+        }
+    ]
+}

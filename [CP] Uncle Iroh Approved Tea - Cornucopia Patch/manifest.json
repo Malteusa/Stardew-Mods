@@ -1,0 +1,45 @@
+{
+    "Name": "[CP] Uncle Iroh Approved Tea - Cornucopia Patch",
+    "Author": "malts",
+    "Description": "Various patches for other mods",
+    "Version": "1.0.0",
+    "MinimumApiVersion": "4.0.0",
+    "UniqueID": "malts.uncleirohapprovedteacornucopiapatch",
+    "ContentPackFor": {
+        "UniqueID": "Pathoschild.ContentPatcher"
+    },
+    "Dependencies": [
+        {
+            "UniqueID": "slimerrain.uncleirohapprovedteacp",
+            "IsRequired": true
+        },
+        {
+            "UniqueID": "Cornucopia.MoreCrops",
+            "IsRequired": false
+        },
+        {
+            "UniqueID": "Cornucopia.MoreFlowers",
+            "IsRequired": false
+        },
+        {
+            "UniqueID": "spacechase0.SpaceCore",
+            "IsRequired": false
+        },
+        {
+            "UniqueID": "furyx639.CustomBush",
+            "IsRequired": false
+        },
+		{
+            "UniqueID": "chocolatte12.NightMarketExpansion",
+            "IsRequired": false
+        },
+		{
+            "UniqueID": "Wem.RE",
+            "IsRequired": false
+        },
+        {
+            "UniqueID": "malts.grainsoverhullcornucopiapatch",
+            "IsRequired": false
+        }
+    ]
+}
