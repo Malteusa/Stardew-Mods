@@ -1,0 +1,10 @@
+{
+  "Name": "Uncrafting Mod",
+  "Author": "malts",
+  "Version": "1.0.0",
+  "Description": "Uncraft almost anything! A Deconstructor...? What's that?",
+  "UniqueID": "malts.UncraftingMod",
+  "EntryDll": "UncraftingMod.dll",
+  "MinimumApiVersion": "4.0.0",
+  "UpdateKeys": [ "Nexus:57996" ]
+}
