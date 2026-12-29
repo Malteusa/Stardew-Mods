@@ -1,0 +1,146 @@
+{
+  "Changes": [
+    {
+      "LogName": "Fix Opalized Microraptor Egg museum mineral Type and Finger Bone category",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "Fields": {
+        "Opalized_Microraptor_Egg": {
+          "Type": "Minerals"
+        },
+        "Microraptor_ElongatedFingerBone": {
+          "Category": 0
+        }
+      }
+    },
+    {
+      "LogName": "Add Elongated Finger Bone to Geode drops",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "535", "GeodeDrops" ],
+      "Entries": {
+        "Microraptor_ElongatedFingerBone": {
+          "Id": "Microraptor_ElongatedFingerBone",
+          "ItemId": "(O)Microraptor_ElongatedFingerBone",
+          "Chance": 0.1,
+          "Precedence": -20
+        }
+      }
+    },
+    {
+      "LogName": "Add Elongated Finger Bone to Frozen Geode drops",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "536", "GeodeDrops" ],
+      "Entries": {
+        "Microraptor_ElongatedFingerBone": {
+          "Id": "Microraptor_ElongatedFingerBone",
+          "ItemId": "(O)Microraptor_ElongatedFingerBone",
+          "Chance": 0.1,
+          "Precedence": -20
+        }
+      }
+    },
+    {
+      "LogName": "Add Elongated Finger Bone to Magma Geode drops",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "537", "GeodeDrops" ],
+      "Entries": {
+        "Microraptor_ElongatedFingerBone": {
+          "Id": "Microraptor_ElongatedFingerBone",
+          "ItemId": "(O)Microraptor_ElongatedFingerBone",
+          "Chance": 0.1,
+          "Precedence": -20
+        }
+      }
+    },
+    {
+      "LogName": "Add Elongated Finger Bone to Omni Geode drops",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "749", "GeodeDrops" ],
+      "Entries": {
+        "Microraptor_ElongatedFingerBone": {
+          "Id": "Microraptor_ElongatedFingerBone",
+          "ItemId": "(O)Microraptor_ElongatedFingerBone",
+          "Chance": 0.1,
+          "Precedence": -20
+        }
+      }
+    },
+    {
+      "LogName": "Fix Microraptor incubation time and HarvestTool",
+      "Action": "EditData",
+      "Target": "Data/FarmAnimals",
+      "TargetField": [ "Microraptor" ],
+      "Entries": {
+        "DaysToMature": 5,
+        "DaysToProduce": 1,
+        "IncubationTime": 18000,
+        "HarvestTool": null,
+        "SpriteWidth": 16,
+        "SpriteHeight": 16
+      }
+    },
+    {
+      "LogName": "Fix Microraptor special skins unlock mail flag",
+      "Action": "EditData",
+      "Target": "Data/FarmAnimals",
+      "TargetField": [ "Microraptor", "Skins" ],
+      "When": {
+        "HasFlag": "Bibliobeast.MicroraptorSkinUnlockLetter"
+      },
+      "Entries": {
+        "Vivid": {
+          "Id": "Vivid",
+          "Texture": "Mods/bibliobeast.microraptor/Micro_Adult_Vivid",
+          "BabyTexture": "Mods/bibliobeast.microraptor/Micro_Baby_Vivid",
+          "Weight": 0.5
+        },
+        "Cave": {
+          "Id": "Cave",
+          "Texture": "Mods/bibliobeast.microraptor/Micro_Adult_Cave",
+          "BabyTexture": "Mods/bibliobeast.microraptor/Micro_Baby_Cave",
+          "Weight": 0.5
+        },
+        "Void": {
+          "Id": "Void",
+          "Texture": "Mods/bibliobeast.microraptor/Micro_Adult_Void",
+          "BabyTexture": "Mods/bibliobeast.microraptor/Micro_Baby_Void",
+          "Weight": 0.5
+        }
+      }
+    },
+    {
+      "LogName": "Ensure Microraptor Egg Crystalarium rule is intact",
+      "Action": "EditData",
+      "Target": "Data/Machines",
+      "TargetField": [ "(BC)21", "OutputRules" ],
+      "Entries": {
+        "Microraptor_Egg": {
+          "Id": "Microraptor_Egg",
+          "Triggers": [
+            {
+              "Id": "ItemPlacedInMachine",
+              "Trigger": "ItemPlacedInMachine",
+              "RequiredItemId": "Microraptor_Egg",
+              "RequiredCount": 1
+            }
+          ],
+          "UseFirstValidOutput": true,
+          "OutputItem": [
+            {
+              "Id": "Opalized_Microraptor_Egg",
+              "ItemId": "Opalized_Microraptor_Egg",
+              "CopyQuality": true,
+              "MinStack": 1,
+              "MaxStack": 1
+            }
+          ],
+          "MinutesUntilReady": 4000
+        }
+      }
+    }
+  ]
+}

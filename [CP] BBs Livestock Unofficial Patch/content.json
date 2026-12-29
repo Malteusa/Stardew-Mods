@@ -1,0 +1,69 @@
+{
+  "Format": "2.9.0",
+  "ConfigSchema": {
+    "NerfXenacanthusEdibility": {
+      "AllowValues": "true, false",
+      "Default": "true",
+      "Description": "Reduces the stamina and health restored by Xenacanthus fish, it's Roe, and Aged Roe."
+    }
+  },
+  "Changes": [
+    {
+      "LogName": "Include Kiwi fixes",
+      "Action": "Include",
+      "FromFile": "data/kiwi.json",
+      "When": {
+        "HasMod": "bibliobeast.kiwibird"
+      }
+    },
+    {
+      "LogName": "Include Quetzalcoatlus fixes",
+      "Action": "Include",
+      "FromFile": "data/quetzalcoatlus.json",
+      "When": {
+        "HasMod": "bibliobeast.Quetzalcoatlus"
+      }
+    },
+    {
+      "LogName": "Include optional Xenacanthus edibility nerf",
+      "Action": "Include",
+      "FromFile": "data/xenacanthus_edibility.json",
+      "When": {
+        "HasMod": "bibliobeast.Quetzalcoatlus",
+        "NerfXenacanthusEdibility": true
+      }
+    },
+    {
+      "LogName": "Include Microraptors fixes",
+      "Action": "Include",
+      "FromFile": "data/microraptors.json",
+      "When": {
+        "HasMod": "bibliobeast.microraptor"
+      }
+    },
+    {
+      "LogName": "Include Compsognathus fixes",
+      "Action": "Include",
+      "FromFile": "data/compsognathus.json",
+      "When": {
+        "HasMod": "bibliobeast.compsognathus"
+      }
+    },
+    {
+      "LogName": "Include Platypuses fixes",
+      "Action": "Include",
+      "FromFile": "data/platypuses.json",
+      "When": {
+        "HasMod": "bibliobeast.platypus"
+      }
+    },
+    {
+      "LogName": "Include Shoebills fixes",
+      "Action": "Include",
+      "FromFile": "data/shoebills.json",
+      "When": {
+        "HasMod": "bibliobeast.shoebills"
+      }
+    }
+  ]
+}

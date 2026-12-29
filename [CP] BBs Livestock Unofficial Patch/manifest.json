@@ -1,0 +1,40 @@
+{
+  "Name": "[CP] BBs Livestock Unofficial Patch",
+  "Author": "malts",
+  "Version": "1.0.0",
+  "Description": "Fixes bugs across bibliobeast's livestock mods.",
+  "UniqueID": "malts.BBLivestockFix",
+  "ContentPackFor": {
+    "UniqueID": "Pathoschild.ContentPatcher"
+  },
+  "Dependencies": [
+    {
+      "UniqueID": "bibliobeast.horseshoecrabs",
+      "IsRequired": false
+    },
+    {
+      "UniqueID": "bibliobeast.kiwibird",
+      "IsRequired": false
+    },
+    {
+      "UniqueID": "bibliobeast.Quetzalcoatlus",
+      "IsRequired": false
+    },
+    {
+      "UniqueID": "bibliobeast.microraptor",
+      "IsRequired": false
+    },
+    {
+      "UniqueID": "bibliobeast.compsognathus",
+      "IsRequired": false
+    },
+    {
+      "UniqueID": "bibliobeast.platypus",
+      "IsRequired": false
+    },
+    {
+      "UniqueID": "bibliobeast.shoebills",
+      "IsRequired": false
+    }
+  ]
+}

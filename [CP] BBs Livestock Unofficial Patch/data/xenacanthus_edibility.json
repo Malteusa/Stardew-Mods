@@ -1,0 +1,20 @@
+{
+  "Changes": [
+    {
+      "LogName": "Balance Xenacanthus, Roe, and Aged Roe edibility",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "Fields": {
+        "Xenacanthus": {
+          "Edibility": 25
+        },
+        "Xenacanthus_Roe": {
+          "Edibility": 5
+        },
+        "Xenacanthus_AgedRoe": {
+          "Edibility": 35
+        }
+      }
+    }
+  ]
+}

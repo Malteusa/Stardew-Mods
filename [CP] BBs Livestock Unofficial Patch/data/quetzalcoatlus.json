@@ -1,0 +1,147 @@
+{
+  "Changes": [
+    {
+      "LogName": "Fix Quetzalcoatlus museum mineral Type values",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "Fields": {
+        "Quetzalcoatlus_Egg_Opalized": {
+          "Type": "Minerals"
+        },
+        "Quetzalcoatlus_UnusualDNA": {
+          "Type": "Minerals"
+        }
+      }
+    },
+    {
+      "LogName": "Load custom Xenacanthus aquarium sprite",
+      "Action": "Load",
+      "Target": "Mods/{{ModId}}/AquariumFish",
+      "FromFile": "assets/AquariumFish.png"
+    },
+    {
+      "LogName": "Register Xenacanthus in Data/AquariumFish",
+      "Action": "EditData",
+      "Target": "Data/AquariumFish",
+      "Entries": {
+        "Xenacanthus": "0/eel/0/0/0/0/Mods\\{{ModId}}\\AquariumFish"
+      }
+    },
+    {
+      "LogName": "Fix Xenacanthus Fish Pond RequiredTags",
+      "Action": "EditData",
+      "Target": "Data/FishPondData",
+      "Entries": {
+        "Xenacanthus": {
+          "Id": "Xenacanthus",
+          "RequiredTags": [
+            "item_xenacanthus"
+          ],
+          "SpawnTime": 5,
+          "ProducedItems": [
+            {
+              "RequiredPopulation": 1,
+              "Chance": 1.0,
+              "ItemId": "Xenacanthus_Roe",
+              "MinQuantity": 1,
+              "MaxQuantity": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "LogName": "Fix Quetzalcoatlus misplaced produce fields and HarvestTool",
+      "Action": "EditData",
+      "Target": "Data/FarmAnimals",
+      "TargetField": [ "Quetzalcoatlus" ],
+      "Entries": {
+        "DaysToMature": 3,
+        "DaysToProduce": 2,
+        "HarvestTool": null,
+        "ProduceOnMature": true,
+        "DeluxeProduceMinimumFriendship": 500,
+        "DeluxeProduceCareDivisor": 1200.0,
+        "DeluxeProduceLuckMultiplier": 0.0,
+        "FriendshipForFasterProduce": 900,
+        "ProfessionForHappinessBoost": 3,
+        "ProfessionForQualityBoost": 3,
+        "SpriteWidth": 32,
+        "SpriteHeight": 32,
+        "DeluxeProduceItemIds": [
+          {
+            "Id": "Default",
+            "MinimumFriendship": 500,
+            "ItemId": "Xenacanthus"
+          }
+        ]
+      }
+    },
+    {
+      "LogName": "Ensure Quetzalcoatlus Void skin remains unlocked via mail flag",
+      "Action": "EditData",
+      "Target": "Data/FarmAnimals",
+      "TargetField": [ "Quetzalcoatlus", "Skins" ],
+      "When": {
+        "HasFlag": "Quetzalcoatlus_VoidSkinUnlockLetter"
+      },
+      "Entries": {
+        "Quetzalcoatlus_Void": {
+          "Id": "Quetzalcoatlus_Void",
+          "Texture": "Mods/bibliobeast.Quetzalcoatlus/Quetzalcoatlus_Void_Harvest",
+          "HarvestedTexture": "Mods/bibliobeast.Quetzalcoatlus/Quetzalcoatlus_Void",
+          "BabyTexture": "Mods/bibliobeast.Quetzalcoatlus/Quetzalcoatlus_Baby_Void",
+          "Weight": 0.5
+        }
+      }
+    },
+    {
+      "LogName": "Ensure Quetzalcoatlus Ikran skin remains unlocked via mail flag",
+      "Action": "EditData",
+      "Target": "Data/FarmAnimals",
+      "TargetField": [ "Quetzalcoatlus", "Skins" ],
+      "When": {
+        "HasFlag": "Quetzalcoatlus_IkranSkinUnlockLetter"
+      },
+      "Entries": {
+        "Quetzalcoatlus_Ikran": {
+          "Id": "Quetzalcoatlus_Ikran",
+          "Texture": "Mods/bibliobeast.Quetzalcoatlus/Quetzalcoatlus_Hybrid_Harvest",
+          "HarvestedTexture": "Mods/bibliobeast.Quetzalcoatlus/Quetzalcoatlus_Hybrid",
+          "BabyTexture": "Mods/bibliobeast.Quetzalcoatlus/Quetzalcoatlus_Baby_Hybrid",
+          "Weight": 0.5
+        }
+      }
+    },
+    {
+      "LogName": "Fix Quetzalcoatlus Crystalarium key collision with Microraptors",
+      "Action": "EditData",
+      "Target": "Data/Machines",
+      "TargetField": [ "(BC)21", "OutputRules" ],
+      "Entries": {
+        "Quetzalcoatlus_Egg": {
+          "Id": "Quetzalcoatlus_Egg",
+          "Triggers": [
+            {
+              "Id": "ItemPlacedInMachine",
+              "Trigger": "ItemPlacedInMachine",
+              "RequiredItemId": "Quetzalcoatlus_Egg",
+              "RequiredCount": 1
+            }
+          ],
+          "UseFirstValidOutput": true,
+          "OutputItem": [
+            {
+              "Id": "Quetzalcoatlus_Egg_Opalized",
+              "ItemId": "Quetzalcoatlus_Egg_Opalized",
+              "CopyQuality": true,
+              "MinStack": 1,
+              "MaxStack": 1
+            }
+          ],
+          "MinutesUntilReady": 4000
+        }
+      }
+    }
+  ]
+}

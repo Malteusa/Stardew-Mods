@@ -1,0 +1,54 @@
+{
+  "Changes": [
+    {
+      "LogName": "Fix Insect Amber museum mineral Type",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "Fields": {
+        "InsectAmber": {
+          "Type": "Minerals"
+        }
+      }
+    },
+    {
+      "LogName": "Fix Insect Amber Magma Geode ItemId typo",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "537", "GeodeDrops" ],
+      "Fields": {
+        "InsectAmberDrop": {
+          "ItemId": "(O)InsectAmber"
+        }
+      }
+    },
+    {
+      "LogName": "Fix Compsognathus misplaced produce fields, HarvestTool, and incubation time",
+      "Action": "EditData",
+      "Target": "Data/FarmAnimals",
+      "TargetField": [ "Compy" ],
+      "Entries": {
+        "DaysToMature": 4,
+        "DaysToProduce": 1,
+        "IncubationTime": 18000,
+        "HarvestTool": null,
+        "ProduceOnMature": true,
+        "DeluxeProduceMinimumFriendship": 500,
+        "DeluxeProduceCareDivisor": 1200.0,
+        "DeluxeProduceLuckMultiplier": 0.0,
+        "FriendshipForFasterProduce": 900,
+        "ProfessionForHappinessBoost": 2,
+        "ProfessionForQualityBoost": 2,
+        "SpriteWidth": 16,
+        "SpriteHeight": 16,
+        "DeluxeProduceItemIds": [
+          {
+            "Id": "Default",
+            "Condition": null,
+            "MinimumFriendship": 500,
+            "ItemId": "InsectAmber"
+          }
+        ]
+      }
+    }
+  ]
+}

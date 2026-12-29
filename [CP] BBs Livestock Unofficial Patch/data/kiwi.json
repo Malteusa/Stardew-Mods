@@ -1,0 +1,85 @@
+{
+  "Changes": [
+    {
+      "LogName": "Fix Kiwi produce fields, profession IDs, and incubation time",
+      "Action": "EditData",
+      "Target": "Data/FarmAnimals",
+      "TargetField": [ "KiwiBird" ],
+      "Entries": {
+        "DaysToMature": 3,
+        "DaysToProduce": 1,
+        "IncubationTime": 9000,
+        "ProduceOnMature": true,
+        "DeluxeProduceMinimumFriendship": 500,
+        "DeluxeProduceCareDivisor": 1200.0,
+        "DeluxeProduceLuckMultiplier": 0.0,
+        "FriendshipForFasterProduce": 900,
+        "ProfessionForHappinessBoost": 2,
+        "ProfessionForQualityBoost": 2,
+        "SpriteWidth": 32,
+        "SpriteHeight": 32,
+        "ProduceItemIds": [
+          {
+            "Id": "KiwiBirdEgg",
+            "MinimumFriendship": 0,
+            "ItemId": "KiwiBird_Egg"
+          }
+        ],
+        "DeluxeProduceItemIds": [
+          {
+            "Id": "Default",
+            "MinimumFriendship": 500,
+            "ItemId": "KiwiBird_Feather"
+          }
+        ]
+      }
+    },
+    {
+      "LogName": "Fix Junimiwi skin unlock entry key and Id",
+      "Action": "EditData",
+      "Target": "Data/FarmAnimals",
+      "TargetField": [ "KiwiBird", "Skins" ],
+      "When": {
+        "HasFlag": "Mail_KiwiBird_JunimiwiSkinUnlockLetter"
+      },
+      "Entries": {
+        "KiwiBird_Junimiwi": {
+          "Id": "KiwiBird_Junimiwi",
+          "Weight": 0.5,
+          "Texture": "Mods/bibliobeast.kiwibird/BB_Kiwi_Adult_Junimo",
+          "BabyTexture": "Mods/bibliobeast.kiwibird/BB_Kiwi_Baby_Junimo"
+        }
+      }
+    },
+    {
+      "LogName": "Fix Kiwi Egg mayonnaise machine trigger metadata",
+      "Action": "EditData",
+      "Target": "Data/Machines",
+      "TargetField": [ "(BC)24", "OutputRules" ],
+      "Entries": {
+        "KiwiBird_Egg": {
+          "Id": "KiwiBird_Egg",
+          "Triggers": [
+            {
+              "Id": "ItemPlacedInMachine",
+              "Trigger": "ItemPlacedInMachine",
+              "RequiredItemId": "KiwiBird_Egg",
+              "RequiredCount": 1
+            }
+          ],
+          "UseFirstValidOutput": true,
+          "OutputItem": [
+            {
+              "Id": "KiwiBird_Mayo",
+              "ItemId": "KiwiBird_Mayo",
+              "CopyQuality": true,
+              "MinStack": 1,
+              "MaxStack": 1
+            }
+          ],
+          "MinutesUntilReady": 120
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "Changes": [
+    {
+      "LogName": "Add ShoebillFeather to Universal_Like",
+      "Action": "EditData",
+      "Target": "Data/NPCGiftTastes",
+      "TextOperations": [
+        {
+          "Operation": "Append",
+          "Target": [ "Entries", "Universal_Like" ],
+          "Value": "ShoebillFeather",
+          "Delimiter": " "
+        }
+      ]
+    },
+    {
+      "LogName": "Fix Shoebill misplaced produce fields and HarvestTool",
+      "Action": "EditData",
+      "Target": "Data/FarmAnimals",
+      "TargetField": [ "Shoebill" ],
+      "Entries": {
+        "DaysToMature": 4,
+        "DaysToProduce": 2,
+        "HarvestTool": null,
+        "ProduceOnMature": true,
+        "DeluxeProduceMinimumFriendship": 300,
+        "DeluxeProduceCareDivisor": 1200.0,
+        "DeluxeProduceLuckMultiplier": 0.0,
+        "FriendshipForFasterProduce": 700,
+        "ProfessionForHappinessBoost": 3,
+        "ProfessionForQualityBoost": 3,
+        "SpriteWidth": 32,
+        "SpriteHeight": 32,
+        "DeluxeProduceItemIds": [
+          {
+            "Id": "Default",
+            "Condition": null,
+            "MinimumFriendship": 300,
+            "ItemId": "ShoebillFeather"
+          }
+        ]
+      }
+    }
+  ]
+}

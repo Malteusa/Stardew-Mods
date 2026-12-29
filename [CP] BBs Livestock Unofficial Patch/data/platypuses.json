@@ -1,0 +1,13 @@
+{
+  "Changes": [
+    {
+      "LogName": "Fix Platypus infinite money exploit (SellPrice 5000 -> 1300)",
+      "Action": "EditData",
+      "Target": "Data/FarmAnimals",
+      "TargetField": [ "Platypus" ],
+      "Entries": {
+        "SellPrice": 1300
+      }
+    }
+  ]
+}
