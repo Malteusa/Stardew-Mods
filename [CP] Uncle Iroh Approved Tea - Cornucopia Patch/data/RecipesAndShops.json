@@ -1,0 +1,115 @@
+{
+    "Changes": [
+        {
+            "LogName": "Update Jasmine Sapling crafting recipe when MoreFlowers Essential is installed without Extended Flowers",
+            "Action": "EditData",
+            "Target": "Data/CraftingRecipes",
+            "When": {
+                "HasMod |contains=Cornucopia.MoreFlowers": true,
+                "HasFlag |contains=Cornucopia.MoreFlowers_ExtendedFlowersPackEnabled": false
+            },
+            "Entries": {
+                "slimerrain.uncleirohapprovedteacp_Jasmine_Sapling": "slimerrain.uncleirohapprovedteacp_Chamomile 1 Cornucopia_Chrysanthemum 1 771 5 388 5/Field/slimerrain.uncleirohapprovedteacp_Jasmine_Sapling/false/Farming 6/{{i18n:JasmineSapling.name}}"
+            }
+        },
+        {
+            "LogName": "Remove Jasmine Sapling recipe and update Osmanthus Sapling recipe for Extended Flowers",
+            "Action": "EditData",
+            "Target": "Data/CraftingRecipes",
+            "When": {
+                "HasMod |contains=Cornucopia.MoreFlowers": true,
+                "HasFlag": "Cornucopia.MoreFlowers_ExtendedFlowersPackEnabled"
+            },
+            "Entries": {
+                "slimerrain.uncleirohapprovedteacp_Jasmine_Sapling": null,
+                "slimerrain.uncleirohapprovedteacp_Osmanthus_Sapling": "Cornucopia_Jasmine 1 Cornucopia_Lavender 1 771 5 388 5/Field/slimerrain.uncleirohapprovedteacp_Osmanthus_Sapling/false/Farming 8/{{i18n:OsmanthusSapling.name}}"
+            }
+        },
+        {
+            "LogName": "Ensure Rice Porridge uses Cornucopia Lily",
+            "Action": "EditData",
+            "Target": "Data/CookingRecipes",
+            "When": {
+                "HasMod |contains=Cornucopia.MoreFlowers": true
+            },
+            "Entries": {
+                "slimerrain.uncleirohapprovedteacp_Rice_Porridge": "423 1 399 1 829 1 slimerrain.uncleirohapprovedteacp_Dried_Orange_Peel 1 Cornucopia_Lily 1/6 9/slimerrain.uncleirohapprovedteacp_Rice_Porridge 1/null/{{i18n:RicePorridge.name}}"
+            }
+        },
+        {
+            "LogName": "Update Chrysanthemum Tea cooking recipe for Cornucopia (when TeaRecipes enabled)",
+            "Action": "EditData",
+            "Target": "Data/CookingRecipes",
+            "When": {
+                "UpdateTeaCookingRecipes": true,
+                "HasMod |contains=Cornucopia.MoreFlowers": true
+            },
+            "Entries": {
+                "slimerrain.uncleirohapprovedteacp_Chrysanthemum_Tea": "Cornucopia_Chrysanthemum 1/6 9/slimerrain.uncleirohapprovedteacp_Chrysanthemum_Tea 2/null/{{i18n:ChrysanthemumTea.name}}"
+            }
+        },
+        {
+            "LogName": "Keep Uncle Iroh Chamomile Tea cooking recipe if Extended Flowers is disabled (when TeaRecipes enabled)",
+            "Action": "EditData",
+            "Target": "Data/CookingRecipes",
+            "When": {
+                "UpdateTeaCookingRecipes": true,
+                "HasMod |contains=Cornucopia.MoreFlowers": true,
+                "HasFlag |contains=Cornucopia.MoreFlowers_ExtendedFlowersPackEnabled": false
+            },
+            "Entries": {
+                "slimerrain.uncleirohapprovedteacp_Chamomile_Tea": "slimerrain.uncleirohapprovedteacp_Chamomile 1/6 9/slimerrain.uncleirohapprovedteacp_Chamomile_Tea 2/null/{{i18n:ChamomileTea.name}}"
+            }
+        },
+        {
+            "LogName": "Update Extended Flowers tea cooking recipes for Cornucopia (when TeaRecipes enabled)",
+            "Action": "EditData",
+            "Target": "Data/CookingRecipes",
+            "When": {
+                "UpdateTeaCookingRecipes": true,
+                "HasMod |contains=Cornucopia.MoreFlowers": true,
+                "HasFlag": "Cornucopia.MoreFlowers_ExtendedFlowersPackEnabled"
+            },
+            "Entries": {
+                "slimerrain.uncleirohapprovedteacp_Chamomile_Tea": "Cornucopia_Chamomile 1/6 9/slimerrain.uncleirohapprovedteacp_Chamomile_Tea 2/null/{{i18n:ChamomileTea.name}}",
+                "slimerrain.uncleirohapprovedteacp_Lavender_Tea": "Cornucopia_Lavender 1/6 9/slimerrain.uncleirohapprovedteacp_Lavender_Tea 2/null/{{i18n:LavenderTea.name}}",
+                "slimerrain.uncleirohapprovedteacp_Jasmine_Tea": "Cornucopia_Jasmine 1/6 9/slimerrain.uncleirohapprovedteacp_Jasmine_Tea 1/null/{{i18n:JasmineTea.name}}"
+            }
+        },
+        {
+            "LogName": "Update Barley Tea cooking recipe for Cornucopia Barley (when TeaRecipes enabled)",
+            "Action": "EditData",
+            "Target": "Data/CookingRecipes",
+            "When": {
+                "UpdateTeaCookingRecipes": true,
+                "HasMod |contains=Cornucopia.MoreCrops": true,
+                "HasFlag": "Cornucopia.MoreCrops_ExtendedCropsPackEnabled"
+            },
+            "Entries": {
+                "slimerrain.uncleirohapprovedteacp_Barley_Tea": "Cornucopia_Barley 1/6 9/slimerrain.uncleirohapprovedteacp_Barley_Tea 1/null/{{i18n:BarleyTea.name}}"
+            }
+        },
+        {
+            "LogName": "Ensure Sandy sells Barley Tea recipe for Cornucopia Barley (when TeaRecipes enabled)",
+            "Action": "EditData",
+            "Target": "Data/Shops",
+            "TargetField": [
+                "Sandy",
+                "Items"
+            ],
+            "When": {
+                "UpdateTeaCookingRecipes": true,
+                "HasMod |contains=Cornucopia.MoreCrops": true,
+                "HasFlag": "Cornucopia.MoreCrops_ExtendedCropsPackEnabled"
+            },
+            "Entries": {
+                "slimerrain.uncleirohapprovedteacp_Barley_Tea": {
+                    "Condition": "DAY_OF_WEEK Friday, !PLAYER_HAS_COOKING_RECIPE Current slimerrain.uncleirohapprovedteacp_Barley_Tea",
+                    "ItemId": "slimerrain.uncleirohapprovedteacp_Barley_Tea",
+                    "Price": 1800,
+                    "isRecipe": true
+                }
+            }
+        }
+    ]
+}

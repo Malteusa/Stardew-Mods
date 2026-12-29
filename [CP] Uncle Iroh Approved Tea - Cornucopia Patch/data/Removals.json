@@ -1,0 +1,178 @@
+{
+    "Changes": [
+        {
+            "LogName": "Remove Sugarcane from Uncle Iroh when Cornucopia.MoreCrops is installed",
+            "Action": "EditData",
+            "Target": "Data/Objects",
+            "When": {
+                "HasMod |contains=Cornucopia.MoreCrops": true
+            },
+            "Entries": {
+                "slimerrain.uncleirohapprovedteacp_Sugarcane": null,
+                "slimerrain.uncleirohapprovedteacp_Sugarcane_Seeds": null
+            }
+        },
+        {
+            "LogName": "Remove Sugarcane crop from Uncle Iroh when Cornucopia.MoreCrops is installed",
+            "Action": "EditData",
+            "Target": "Data/Crops",
+            "When": {
+                "HasMod |contains=Cornucopia.MoreCrops": true
+            },
+            "Entries": {
+                "slimerrain.uncleirohapprovedteacp_Sugarcane_Seeds": null
+            }
+        },
+        {
+            "LogName": "Remove Sugarcane Seeds from Pierre's SeedShop",
+            "Action": "EditData",
+            "Target": "Data/Shops",
+            "TargetField": [
+                "SeedShop",
+                "Items"
+            ],
+            "When": {
+                "HasMod |contains=Cornucopia.MoreCrops": true
+            },
+            "Entries": {
+                "slimerrain.uncleirohapprovedteacp_Sugarcane_Seeds": null
+            }
+        },
+        {
+            "LogName": "Remove Essential Flowers conflicts when Cornucopia.MoreFlowers is installed",
+            "Action": "EditData",
+            "Target": "Data/Objects",
+            "When": {
+                "HasMod |contains=Cornucopia.MoreFlowers": true
+            },
+            "Entries": {
+                "slimerrain.uncleirohapprovedteacp_Chrysanthemum": null,
+                "slimerrain.uncleirohapprovedteacp_Chrysanthemum_Seeds": null,
+                "slimerrain.uncleirohapprovedteacp_Lily": null,
+                "slimerrain.uncleirohapprovedteacp_Lily_Bulb": null,
+                "slimerrain.uncleirohapprovedteacp_Lily_Bulb_2": null,
+                "slimerrain.uncleirohapprovedteacp_Lotus": null,
+                "slimerrain.uncleirohapprovedteacp_Lotus_Seeds": null
+            }
+        },
+        {
+            "LogName": "Remove Essential Flowers crops when Cornucopia.MoreFlowers is installed",
+            "Action": "EditData",
+            "Target": "Data/Crops",
+            "When": {
+                "HasMod |contains=Cornucopia.MoreFlowers": true
+            },
+            "Entries": {
+                "slimerrain.uncleirohapprovedteacp_Chrysanthemum_Seeds": null,
+                "slimerrain.uncleirohapprovedteacp_Lily_Bulb": null,
+                "slimerrain.uncleirohapprovedteacp_Lotus_Seeds": null
+            }
+        },
+        {
+            "LogName": "Remove Essential Flowers SpaceCore crop extensions",
+            "Action": "EditData",
+            "Target": "spacechase0.SpaceCore/CropExtensionData",
+            "When": {
+                "HasMod |contains=Cornucopia.MoreFlowers": true,
+                "HasMod |contains=spacechase0.SpaceCore": true
+            },
+            "Entries": {
+                "slimerrain.uncleirohapprovedteacp_Chrysanthemum_Seeds": null,
+                "slimerrain.uncleirohapprovedteacp_Lily_Bulb": null,
+                "slimerrain.uncleirohapprovedteacp_Lotus_Seeds": null
+            }
+        },
+        {
+            "LogName": "Remove Essential Flowers seeds from Pierre's SeedShop",
+            "Action": "EditData",
+            "Target": "Data/Shops",
+            "TargetField": [
+                "SeedShop",
+                "Items"
+            ],
+            "When": {
+                "HasMod |contains=Cornucopia.MoreFlowers": true
+            },
+            "Entries": {
+                "slimerrain.uncleirohapprovedteacp_Chrysanthemum_Seeds": null,
+                "slimerrain.uncleirohapprovedteacp_Lily_Bulb": null,
+                "slimerrain.uncleirohapprovedteacp_Lotus_Seeds": null
+            }
+        },
+        {
+            "LogName": "Remove Extended Flowers conflicts when Cornucopia.MoreFlowers Extended Flowers is enabled",
+            "Action": "EditData",
+            "Target": "Data/Objects",
+            "When": {
+                "HasMod |contains=Cornucopia.MoreFlowers": true,
+                "HasFlag": "Cornucopia.MoreFlowers_ExtendedFlowersPackEnabled"
+            },
+            "Entries": {
+                "slimerrain.uncleirohapprovedteacp_Chamomile": null,
+                "slimerrain.uncleirohapprovedteacp_Chamomile_Seeds": null,
+                "slimerrain.uncleirohapprovedteacp_Jasmine": null,
+                "slimerrain.uncleirohapprovedteacp_Jasmine_Sapling": null,
+                "slimerrain.uncleirohapprovedteacp_Lavender": null,
+                "slimerrain.uncleirohapprovedteacp_Lavender_Seeds": null
+            }
+        },
+        {
+            "LogName": "Remove Extended Flowers crops when Cornucopia.MoreFlowers Extended Flowers is enabled",
+            "Action": "EditData",
+            "Target": "Data/Crops",
+            "When": {
+                "HasMod |contains=Cornucopia.MoreFlowers": true,
+                "HasFlag": "Cornucopia.MoreFlowers_ExtendedFlowersPackEnabled"
+            },
+            "Entries": {
+                "slimerrain.uncleirohapprovedteacp_Chamomile_Seeds": null,
+                "slimerrain.uncleirohapprovedteacp_Lavender_Seeds": null
+            }
+        },
+        {
+            "LogName": "Remove Extended Flowers SpaceCore crop extensions",
+            "Action": "EditData",
+            "Target": "spacechase0.SpaceCore/CropExtensionData",
+            "When": {
+                "HasMod |contains=Cornucopia.MoreFlowers": true,
+                "HasFlag": "Cornucopia.MoreFlowers_ExtendedFlowersPackEnabled",
+                "HasMod |contains=spacechase0.SpaceCore": true
+            },
+            "Entries": {
+                "slimerrain.uncleirohapprovedteacp_Chamomile_Seeds": null,
+                "slimerrain.uncleirohapprovedteacp_Lavender_Seeds": null
+            }
+        },
+        {
+            "LogName": "Remove Jasmine Custom Bush when Cornucopia.MoreFlowers Extended Flowers is enabled",
+            "Action": "EditData",
+            "Target": "furyx639.CustomBush/Data",
+            "When": {
+                "HasMod |contains=Cornucopia.MoreFlowers": true,
+                "HasFlag": "Cornucopia.MoreFlowers_ExtendedFlowersPackEnabled",
+                "HasMod |contains=furyx639.CustomBush": true
+            },
+            "Entries": {
+                "(O)slimerrain.uncleirohapprovedteacp_Jasmine_Sapling": null
+            }
+        },
+        {
+            "LogName": "Remove Extended Flowers seeds and sapling from Pierre's SeedShop",
+            "Action": "EditData",
+            "Target": "Data/Shops",
+            "TargetField": [
+                "SeedShop",
+                "Items"
+            ],
+            "When": {
+                "HasMod |contains=Cornucopia.MoreFlowers": true,
+                "HasFlag": "Cornucopia.MoreFlowers_ExtendedFlowersPackEnabled"
+            },
+            "Entries": {
+                "slimerrain.uncleirohapprovedteacp_Chamomile_Seeds": null,
+                "slimerrain.uncleirohapprovedteacp_Lavender_Seeds": null,
+                "slimerrain.uncleirohapprovedteacp_Jasmine_Sapling": null
+            }
+        }
+    ]
+}

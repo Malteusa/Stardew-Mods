@@ -1,0 +1,21 @@
+{
+  "Name": "[CP] Roosters Blue Mayo Patch",
+  "Author": "malts",
+  "Version": "1.0.0",
+  "Description": "Allows Blue Eggs from the Roosters mod to be turned into Blue Mayonnaise.",
+  "UniqueID": "malts.RoostersBlueMayoPatch",
+  "MinimumGameVersion": "1.6.0",
+  "ContentPackFor": {
+    "UniqueID": "Pathoschild.ContentPatcher"
+  },
+  "Dependencies": [
+    {
+      "UniqueID": "6480.blueegg",
+      "IsRequired": true
+    },
+    {
+      "UniqueID": "Meara.Roosters",
+      "IsRequired": true
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+    "Config.UpdateTeaCookingRecipes.name": "Update Tea Cooking Recipes",
+    "Config.UpdateTeaCookingRecipes.description": "Enable this if you turned on 'TeaRecipes' in Approved Tea so kitchen tea recipes and Sandy's shop use Cornucopia crops.",
+    "JasmineSapling.name": "Jasmine Sapling",
+    "OsmanthusSapling.name": "Osmanthus Sapling",
+    "RicePorridge.name": "Rice Porridge",
+    "ChamomileTea.name": "Chamomile Tea",
+    "ChrysanthemumTea.name": "Chrysanthemum Tea",
+    "LavenderTea.name": "Lavender Tea",
+    "JasmineTea.name": "Jasmine Tea",
+    "BarleyTea.name": "Barley Tea",
+	"Config.NightMarketGojiBerryCompat.name": "Night Market Expansion Goji Berry Compat",
+    "Config.NightMarketGojiBerryCompat.description": "Renames and rebalances Night Market Expansion's Goji Berries as Gotoro Goji Berries and lets them dehydrate into Dried Goji Berries.",
+    "NME.GojiBerries.name": "Gotoro Goji Berries",
+    "NME.GojiBerries.description": "A rare autumn-grown berry from across the sea, prized for its many health benefits.",
+    "NME.GojiBerrySeeds.name": "Gotoro Goji Berry Seeds",
+    "NME.GojiBerrySeeds.description": "Plant these in the fall. Takes 10 days to mature, and continues to produce after first harvest.",
+	"Config.RiceExpansionBrownRiceCompat.name": "Rice Expansion Compat",
+    "Config.RiceExpansionBrownRiceCompat.description": "Makes Brown Rice Tea use Rice Expansion's Brown Rice instead of vanilla Unmilled Rice.",
+    "BrownRiceTea.name": "Brown Rice Tea",
+	"Config.BalancePricesAndHealing.name": "Rebalance Goods",
+    "Config.BalancePricesAndHealing.description": "Rebalances goods and dishes so that they are consistently more profitable and heal more than their ingredients."
+}

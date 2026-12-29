@@ -1,0 +1,119 @@
+{
+  "Format": "2.0",
+  "Changes": [
+    {
+      "LogName": "Remove 6480's Blue Egg",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "Entries": {
+        "6480.blueegg_BlueEgg": null
+      }
+    },
+    {
+      "LogName": "Replace 6480's Blue Egg mayo rule with Roosters Blue Eggs and add Large Golden Egg rule",
+      "Action": "EditData",
+      "Target": "Data/Machines",
+      "TargetField": [
+        "(BC)24",
+        "OutputRules"
+      ],
+      "Entries": {
+        "6480.blueegg_BlueEgg": null,
+        "Custom.RoostersBlueMayo_Regular": {
+          "Id": "Custom.RoostersBlueMayo_Regular",
+          "Triggers": [
+            {
+              "Trigger": "ItemPlacedInMachine",
+              "RequiredItemId": "(O)Meara.RoostersBlueEgg",
+              "RequiredCount": 1
+            }
+          ],
+          "OutputItem": [
+            {
+              "Id": "(O)6480.blueegg_BlueMayo",
+              "ItemId": "(O)6480.blueegg_BlueMayo"
+            }
+          ],
+          "MinutesUntilReady": 180
+        },
+        "Custom.RoostersBlueMayo_Large": {
+          "Id": "Custom.RoostersBlueMayo_Large",
+          "Triggers": [
+            {
+              "Trigger": "ItemPlacedInMachine",
+              "RequiredItemId": "(O)Meara.RoostersLargeBlueEgg",
+              "RequiredCount": 1
+            },
+            {
+              "Trigger": "ItemPlacedInMachine",
+              "RequiredItemId": "(O)Meara.Roosters_FertEggBlue",
+              "RequiredCount": 1
+            }
+          ],
+          "OutputItem": [
+            {
+              "Id": "(O)6480.blueegg_BlueMayo",
+              "ItemId": "(O)6480.blueegg_BlueMayo",
+              "Quality": 2
+            }
+          ],
+          "MinutesUntilReady": 180
+        },
+        "Custom.RoostersGoldenMayo_Large": {
+          "Id": "Custom.RoostersGoldenMayo_Large",
+          "Triggers": [
+            {
+              "Trigger": "ItemPlacedInMachine",
+              "RequiredItemId": "(O)Meara.RoostersLargegoldEgg",
+              "RequiredCount": 1
+            },
+            {
+              "Trigger": "ItemPlacedInMachine",
+              "RequiredItemId": "(O)Meara.Roosters_FertEggGold",
+              "RequiredCount": 1
+            }
+          ],
+          "OutputItem": [
+            {
+              "Id": "(O)6480.blueegg_GoldenMayo",
+              "ItemId": "(O)6480.blueegg_GoldenMayo",
+              "Quality": 2
+            }
+          ],
+          "MinutesUntilReady": 180
+        }
+      },
+      "MoveEntries": [
+        {
+          "Id": "Custom.RoostersBlueMayo_Regular",
+          "ToPosition": "Top"
+        },
+        {
+          "Id": "Custom.RoostersBlueMayo_Large",
+          "ToPosition": "Top"
+        },
+        {
+          "Id": "Custom.RoostersGoldenMayo_Large",
+          "ToPosition": "Top"
+        }
+      ]
+    },
+    {
+      "LogName": "Add Roosters Blue Eggs to Shane Loved Gifts",
+      "Action": "EditData",
+      "Target": "Data/NPCGiftTastes",
+      "TextOperations": [
+        {
+          "Operation": "Append",
+          "Target": [
+            "Fields",
+            "Shane",
+            1
+          ],
+          "Value": "Meara.RoostersBlueEgg Meara.RoostersLargeBlueEgg",
+          "Delimiter": " "
+        }
+      ]
+    }
+  ]
+}
