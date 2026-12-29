@@ -1,0 +1,454 @@
+{
+  "Format": "2.0",
+  "DynamicTokens": [
+    {
+      "Name": "RoostersFix_5EggPerc",
+      "Value": "{{Random: true,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false |key=fixluck1}}"
+    },
+    {
+      "Name": "RoostersFix_10EggPerc",
+      "Value": "{{Random: true,false,false,false,false,false,false,false,false,false |key=fixluck2}}"
+    },
+    {
+      "Name": "RoostersFix_15EggPerc",
+      "Value": "{{Random: true,true,true,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false |key=fixluck3}}"
+    },
+    {
+      "Name": "RoostersFix_20EggPerc",
+      "Value": "{{Random: true,true,false,false,false,false,false,false,false,false |key=fixluck4}}"
+    },
+    {
+      "Name": "FixBlueEggPerc",
+      "Value": "false",
+      "When": {
+        "Query: {{DailyLuck}} < -0.07": true
+      }
+    },
+    {
+      "Name": "FixBlueEggPerc",
+      "Value": "{{RoostersFix_5EggPerc}}",
+      "When": {
+        "Query: {{DailyLuck}} >= -0.07 AND {{DailyLuck}} < -0.02": true
+      }
+    },
+    {
+      "Name": "FixBlueEggPerc",
+      "Value": "{{RoostersFix_10EggPerc}}",
+      "When": {
+        "Query: {{DailyLuck}} >= -0.02 AND {{DailyLuck}} <= 0.02": true
+      }
+    },
+    {
+      "Name": "FixBlueEggPerc",
+      "Value": "{{RoostersFix_15EggPerc}}",
+      "When": {
+        "Query: {{DailyLuck}} > 0.02 AND {{DailyLuck}} <= 0.07": true
+      }
+    },
+    {
+      "Name": "FixBlueEggPerc",
+      "Value": "{{RoostersFix_20EggPerc}}",
+      "When": {
+        "Query: {{DailyLuck}} > 0.07": true
+      }
+    }
+  ],
+  "Changes": [
+    {
+      "LogName": "Fix Roosters mayo machine rules",
+      "Action": "EditData",
+      "Target": "Data/Machines",
+      "TargetField": [
+        "(BC)24",
+        "OutputRules"
+      ],
+      "Entries": {
+        "Meara.RoostersBlueEggMayo": null,
+        "Meara.RoostersVoidEggMayo": null,
+        "malts.RoostersFix_VoidMayo": {
+          "Id": "malts.RoostersFix_VoidMayo",
+          "Triggers": [
+            {
+              "Trigger": "ItemPlacedInMachine",
+              "RequiredItemId": "(O)Meara.RoostersLargevoidEgg",
+              "RequiredCount": 1
+            },
+            {
+              "Trigger": "ItemPlacedInMachine",
+              "RequiredItemId": "(O)Meara.Roosters_FertEggVoid",
+              "RequiredCount": 1
+            }
+          ],
+          "OutputItem": [
+            {
+              "Id": "(O)308",
+              "ItemId": "(O)308",
+              "Quality": 2
+            }
+          ],
+          "MinutesUntilReady": 180
+        },
+        "malts.RoostersFix_LargeChickenMayo": {
+          "Id": "malts.RoostersFix_LargeChickenMayo",
+          "Triggers": [
+            {
+              "Trigger": "ItemPlacedInMachine",
+              "RequiredItemId": "(O)Meara.Roosters_FertEggBrown",
+              "RequiredCount": 1
+            },
+            {
+              "Trigger": "ItemPlacedInMachine",
+              "RequiredItemId": "(O)Meara.Roosters_FertEggWhite",
+              "RequiredCount": 1
+            }
+          ],
+          "OutputItem": [
+            {
+              "Id": "(O)306",
+              "ItemId": "(O)306",
+              "Quality": 2
+            }
+          ],
+          "MinutesUntilReady": 180
+        }
+      },
+      "MoveEntries": [
+        {
+          "Id": "malts.RoostersFix_VoidMayo",
+          "ToPosition": "Top"
+        },
+        {
+          "Id": "malts.RoostersFix_LargeChickenMayo",
+          "ToPosition": "Top"
+        }
+      ]
+    },
+    {
+      "LogName": "Fix Roosters blue and large golden egg mayo rules when Blue Mayo patch is not installed",
+      "Action": "EditData",
+      "Target": "Data/Machines",
+      "TargetField": [
+        "(BC)24",
+        "OutputRules"
+      ],
+      "When": {
+        "HasMod |contains=malts.RoostersBlueMayoPatch": false
+      },
+      "Entries": {
+        "malts.RoostersFix_BlueMayo_Regular": {
+          "Id": "malts.RoostersFix_BlueMayo_Regular",
+          "Triggers": [
+            {
+              "Trigger": "ItemPlacedInMachine",
+              "RequiredItemId": "(O)Meara.RoostersBlueEgg",
+              "RequiredCount": 1
+            }
+          ],
+          "OutputItem": [
+            {
+              "Id": "(O)306",
+              "ItemId": "(O)306"
+            }
+          ],
+          "MinutesUntilReady": 180
+        },
+        "malts.RoostersFix_BlueMayo_Large": {
+          "Id": "malts.RoostersFix_BlueMayo_Large",
+          "Triggers": [
+            {
+              "Trigger": "ItemPlacedInMachine",
+              "RequiredItemId": "(O)Meara.RoostersLargeBlueEgg",
+              "RequiredCount": 1
+            },
+            {
+              "Trigger": "ItemPlacedInMachine",
+              "RequiredItemId": "(O)Meara.Roosters_FertEggBlue",
+              "RequiredCount": 1
+            }
+          ],
+          "OutputItem": [
+            {
+              "Id": "(O)306",
+              "ItemId": "(O)306",
+              "Quality": 2
+            }
+          ],
+          "MinutesUntilReady": 180
+        },
+        "malts.RoostersFix_LargeGoldMayo": {
+          "Id": "malts.RoostersFix_LargeGoldMayo",
+          "Triggers": [
+            {
+              "Trigger": "ItemPlacedInMachine",
+              "RequiredItemId": "(O)Meara.RoostersLargegoldEgg",
+              "RequiredCount": 1
+            },
+            {
+              "Trigger": "ItemPlacedInMachine",
+              "RequiredItemId": "(O)Meara.Roosters_FertEggGold",
+              "RequiredCount": 1
+            }
+          ],
+          "OutputItem": [
+            {
+              "Id": "(O)306",
+              "ItemId": "(O)306",
+              "Quality": 2,
+              "MinStack": 3,
+              "MaxStack": 3
+            }
+          ],
+          "MinutesUntilReady": 180
+        }
+      },
+      "MoveEntries": [
+        {
+          "Id": "malts.RoostersFix_BlueMayo_Regular",
+          "ToPosition": "Top"
+        },
+        {
+          "Id": "malts.RoostersFix_BlueMayo_Large",
+          "ToPosition": "Top"
+        },
+        {
+          "Id": "malts.RoostersFix_LargeGoldMayo",
+          "ToPosition": "Top"
+        }
+      ]
+    },
+    {
+      "LogName": "Fix Roosters blue egg mayo rules when Blue Mayo patch is not installed",
+      "Action": "EditData",
+      "Target": "Data/Machines",
+      "TargetField": [
+        "(BC)24",
+        "OutputRules"
+      ],
+      "When": {
+        "HasMod |contains=malts.RoostersBlueMayoPatch": false
+      },
+      "Entries": {
+        "malts.RoostersFix_BlueMayo_Regular": {
+          "Id": "malts.RoostersFix_BlueMayo_Regular",
+          "Triggers": [
+            {
+              "Trigger": "ItemPlacedInMachine",
+              "RequiredItemId": "(O)Meara.RoostersBlueEgg",
+              "RequiredCount": 1
+            }
+          ],
+          "OutputItem": [
+            {
+              "Id": "(O)306",
+              "ItemId": "(O)306"
+            }
+          ],
+          "MinutesUntilReady": 180
+        },
+        "malts.RoostersFix_BlueMayo_Large": {
+          "Id": "malts.RoostersFix_BlueMayo_Large",
+          "Triggers": [
+            {
+              "Trigger": "ItemPlacedInMachine",
+              "RequiredItemId": "(O)Meara.RoostersLargeBlueEgg",
+              "RequiredCount": 1
+            },
+            {
+              "Trigger": "ItemPlacedInMachine",
+              "RequiredItemId": "(O)Meara.Roosters_FertEggBlue",
+              "RequiredCount": 1
+            }
+          ],
+          "OutputItem": [
+            {
+              "Id": "(O)306",
+              "ItemId": "(O)306",
+              "Quality": 2
+            }
+          ],
+          "MinutesUntilReady": 180
+        }
+      },
+      "MoveEntries": [
+        {
+          "Id": "malts.RoostersFix_BlueMayo_Regular",
+          "ToPosition": "Top"
+        },
+        {
+          "Id": "malts.RoostersFix_BlueMayo_Large",
+          "ToPosition": "Top"
+        }
+      ]
+    },
+    {
+      "LogName": "Fix Egg Fertilizer missing (O) item ID prefixes",
+      "Action": "EditData",
+      "Target": "Data/Machines",
+      "TargetField": [
+        "(BC)Meara.Roosters_EggFertMach"
+      ],
+      "Entries": {
+        "OutputRules": [
+          {
+            "Id": "BrownEggFertilizing",
+            "Triggers": [
+              {
+                "Id": "BrownInFertEgg",
+                "Trigger": "ItemPlacedInMachine",
+                "RequiredItemId": "(O)182",
+                "RequiredCount": 1
+              }
+            ],
+            "OutputItem": [
+              {
+                "Id": "BrownOutFertEgg",
+                "ItemId": "(O)Meara.Roosters_FertEggBrown",
+                "CopyQuality": false
+              }
+            ],
+            "DaysUntilReady": 7
+          },
+          {
+            "Id": "GoldEggFertilizing",
+            "Triggers": [
+              {
+                "Id": "Meara.Roosters_GoldInFertEgg",
+                "Trigger": "ItemPlacedInMachine",
+                "RequiredItemId": "(O)Meara.RoostersLargegoldEgg",
+                "RequiredCount": 1
+              }
+            ],
+            "OutputItem": [
+              {
+                "Id": "Meara.Roosters_GoldOutFertEgg",
+                "ItemId": "(O)Meara.Roosters_FertEggGold",
+                "CopyQuality": false
+              }
+            ],
+            "DaysUntilReady": 7
+          },
+          {
+            "Id": "VoidEggFertilizing",
+            "Triggers": [
+              {
+                "Id": "VoidInFertEgg",
+                "Trigger": "ItemPlacedInMachine",
+                "RequiredItemId": "(O)Meara.RoostersLargevoidEgg",
+                "RequiredCount": 1
+              }
+            ],
+            "OutputItem": [
+              {
+                "Id": "VoidOutFertEgg",
+                "ItemId": "(O)Meara.Roosters_FertEggVoid",
+                "CopyQuality": false
+              }
+            ],
+            "DaysUntilReady": 7
+          },
+          {
+            "Id": "BlueEggFertilizing",
+            "Triggers": [
+              {
+                "Id": "BlueInFertEgg",
+                "Trigger": "ItemPlacedInMachine",
+                "RequiredItemId": "(O)Meara.RoostersLargeBlueEgg",
+                "RequiredCount": 1
+              }
+            ],
+            "OutputItem": [
+              {
+                "Id": "BlueOutFertEgg",
+                "ItemId": "(O)Meara.Roosters_FertEggBlue",
+                "CopyQuality": false
+              }
+            ],
+            "DaysUntilReady": 7
+          },
+          {
+            "Id": "WhiteEggFertilizing",
+            "Triggers": [
+              {
+                "Id": "WhiteInFertEgg",
+                "Trigger": "ItemPlacedInMachine",
+                "RequiredItemId": "(O)174",
+                "RequiredCount": 1
+              }
+            ],
+            "OutputItem": [
+              {
+                "Id": "WhiteOutFertEgg",
+                "ItemId": "(O)Meara.Roosters_FertEggWhite",
+                "CopyQuality": false
+              }
+            ],
+            "DaysUntilReady": 7
+          }
+        ]
+      }
+    },
+    {
+      "LogName": "Fix Brown Rooster SleepFrame",
+      "Action": "EditData",
+      "Target": "Data/FarmAnimals",
+      "TargetField": [
+        "cockbrown"
+      ],
+      "Entries": {
+        "SleepFrame": 17
+      }
+    },
+    {
+      "LogName": "Remove unnecessary upper friendship cap on Blue Rooster",
+      "Action": "EditData",
+      "Target": "Data/FarmAnimals",
+      "TargetField": [
+        "cockblue"
+      ],
+      "Entries": {
+        "UnlockCondition": "PLAYER_FRIENDSHIP_POINTS Current Shane 2000"
+      }
+    },
+    {
+      "LogName": "Fix Blue Rooster and Blue Chicken hatching EggItemIds (normal day)",
+      "Action": "EditData",
+      "Target": "Data/FarmAnimals",
+      "When": {
+        "FixBlueEggPerc": "false"
+      },
+      "Fields": {
+        "cockblue": {
+          "EggItemIds": [
+            "Meara.Roosters_FertEggBlue"
+          ]
+        },
+        "Blue Chicken": {
+          "EggItemIds": [
+            "Meara.RoostersBlueEgg",
+            "Meara.RoostersLargeBlueEgg"
+          ]
+        }
+      }
+    },
+    {
+      "LogName": "Fix Blue Rooster missing LargeBlueEgg in EggItemIds (lucky rooster day)",
+      "Action": "EditData",
+      "Target": "Data/FarmAnimals",
+      "When": {
+        "FixBlueEggPerc": "true"
+      },
+      "Fields": {
+        "cockblue": {
+          "EggItemIds": [
+            "Meara.RoostersBlueEgg",
+            "Meara.RoostersLargeBlueEgg",
+            "Meara.Roosters_FertEggBlue"
+          ]
+        },
+        "Blue Chicken": {
+          "EggItemIds": null
+        }
+      }
+    }
+  ]
+}

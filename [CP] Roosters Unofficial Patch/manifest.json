@@ -1,0 +1,21 @@
+{
+  "Name": "[CP] Roosters Unofficial Patch",
+  "Author": "malts",
+  "Version": "1.0.0",
+  "Description": "Fixes bugs in the Roosters mod including mayo machine rules, egg fertilizer inputs, blue rooster hatching, and sleep animation.",
+  "UniqueID": "malts.RoostersBugfixPatch",
+  "MinimumGameVersion": "1.6.0",
+  "ContentPackFor": {
+    "UniqueID": "Pathoschild.ContentPatcher"
+  },
+  "Dependencies": [
+    {
+      "UniqueID": "Meara.Roosters",
+      "IsRequired": true
+    },
+    {
+      "UniqueID": "malts.RoostersBlueMayoPatch",
+      "IsRequired": false
+    }
+  ]
+}
