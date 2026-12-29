@@ -1,0 +1,162 @@
+{
+  "Format": "2.9.0",
+  "Changes": [
+    {
+      "LogName": "Add Quetzalcoatlus items to Genetic Decoder",
+      "Action": "EditData",
+      "Target": "Data/Machines",
+      "TargetField": [ "(BC)SM.GeneticDecoder", "OutputRules" ],
+      "When": {
+        "HasMod": "bibliobeast.Quetzalcoatlus"
+      },
+      "Entries": {
+        "Compat.QuetzalcoatlusEgg": {
+          "Id": "Compat.QuetzalcoatlusEgg",
+          "Triggers": [
+            {
+              "RequiredItemId": "(O)Quetzalcoatlus_Egg"
+            }
+          ],
+          "OutputItem": [
+            {
+              "ItemId": "(O)SM.DinosaurDNA",
+              "CopyQuality": true
+            }
+          ],
+          "MinutesUntilReady": 600
+        },
+        "Compat.QuetzalcoatlusEggOpalized": {
+          "Id": "Compat.QuetzalcoatlusEggOpalized",
+          "Triggers": [
+            {
+              "RequiredItemId": "(O)Quetzalcoatlus_Egg_Opalized"
+            }
+          ],
+          "OutputItem": [
+            {
+              "ItemId": "(O)SM.DinosaurDNA",
+              "CopyQuality": true
+            }
+          ],
+          "MinutesUntilReady": 600
+        },
+        "Compat.QuetzalcoatlusUnusualDNA": {
+          "Id": "Compat.QuetzalcoatlusUnusualDNA",
+          "Triggers": [
+            {
+              "RequiredItemId": "(O)Quetzalcoatlus_UnusualDNA"
+            }
+          ],
+          "OutputItem": [
+            {
+              "ItemId": "(O)SM.DinosaurDNA",
+              "CopyQuality": true,
+              "MinStack": 2,
+              "MaxStack": 2
+            }
+          ],
+          "MinutesUntilReady": 600
+        }
+      }
+    },
+    {
+      "LogName": "Add Microraptor items to Genetic Decoder",
+      "Action": "EditData",
+      "Target": "Data/Machines",
+      "TargetField": [ "(BC)SM.GeneticDecoder", "OutputRules" ],
+      "When": {
+        "HasMod": "bibliobeast.microraptor"
+      },
+      "Entries": {
+        "Compat.MicroraptorEgg": {
+          "Id": "Compat.MicroraptorEgg",
+          "Triggers": [
+            {
+              "RequiredItemId": "(O)Microraptor_Egg"
+            }
+          ],
+          "OutputItem": [
+            {
+              "ItemId": "(O)SM.DinosaurDNA",
+              "CopyQuality": true
+            }
+          ],
+          "MinutesUntilReady": 600
+        },
+        "Compat.OpalizedMicroraptorEgg": {
+          "Id": "Compat.OpalizedMicroraptorEgg",
+          "Triggers": [
+            {
+              "RequiredItemId": "(O)Opalized_Microraptor_Egg"
+            }
+          ],
+          "OutputItem": [
+            {
+              "ItemId": "(O)SM.DinosaurDNA",
+              "CopyQuality": true
+            }
+          ],
+          "MinutesUntilReady": 600
+        },
+        "Compat.MicroraptorElongatedFingerBone": {
+          "Id": "Compat.MicroraptorElongatedFingerBone",
+          "Triggers": [
+            {
+              "RequiredItemId": "(O)Microraptor_ElongatedFingerBone"
+            }
+          ],
+          "OutputItem": [
+            {
+              "ItemId": "(O)SM.DinosaurDNA",
+              "CopyQuality": true
+            }
+          ],
+          "MinutesUntilReady": 600
+        }
+      }
+    },
+    {
+      "LogName": "Add Compsognathus items to Genetic Decoder",
+      "Action": "EditData",
+      "Target": "Data/Machines",
+      "TargetField": [ "(BC)SM.GeneticDecoder", "OutputRules" ],
+      "When": {
+        "HasMod": "bibliobeast.compsognathus"
+      },
+      "Entries": {
+        "Compat.CompyEgg": {
+          "Id": "Compat.CompyEgg",
+          "Triggers": [
+            {
+              "RequiredItemId": "(O)CompyEgg"
+            }
+          ],
+          "OutputItem": [
+            {
+              "ItemId": "(O)SM.DinosaurDNA",
+              "CopyQuality": true
+            }
+          ],
+          "MinutesUntilReady": 600
+        },
+        "Compat.InsectAmber": {
+          "Id": "Compat.InsectAmber",
+          "Triggers": [
+            {
+              "RequiredItemId": "(O)InsectAmber"
+            }
+          ],
+          "OutputItem": [
+            {
+              "ItemId": "(O)SM.DinosaurDNA",
+              "CopyQuality": true,
+              "MinStack": 2,
+              "MaxStack": 2
+            }
+          ],
+          "MinutesUntilReady": 600
+        }
+      }
+    }
+  ]
+}

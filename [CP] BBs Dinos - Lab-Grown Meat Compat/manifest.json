@@ -1,0 +1,28 @@
+{
+  "Name": "[CP] BBs Dinos - Lab-Grown Meat Compat",
+  "Author": "malts",
+  "Version": "1.0.0",
+  "Description": "Adds Genetic Decoder support for BB's Quetzalcoatlus, Microraptor, and Compsognathus items in Appleseed's Lab-Grown Meat.",
+  "UniqueID": "malts.BBsDinosLabGrownMeatCompat",
+  "ContentPackFor": {
+    "UniqueID": "Pathoschild.ContentPatcher"
+  },
+  "Dependencies": [
+    {
+      "UniqueID": "appleseed.SM",
+      "IsRequired": true
+    },
+    {
+      "UniqueID": "bibliobeast.Quetzalcoatlus",
+      "IsRequired": false
+    },
+    {
+      "UniqueID": "bibliobeast.microraptor",
+      "IsRequired": false
+    },
+    {
+      "UniqueID": "bibliobeast.compsognathus",
+      "IsRequired": false
+    }
+  ]
+}

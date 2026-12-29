@@ -1,0 +1,28 @@
+{
+  "Name": "[CP] BB's Dinos - Dino Expanded Compat",
+  "Author": "malts",
+  "Version": "1.0.0",
+  "Description": "Moves BB's Quetzalcoatlus, Microraptor, and Compsognathus to Dino Expanded's Dinosaur Hutch and adds Dinosaur Incubator support.",
+  "UniqueID": "malts.BBsDinosDinoExpandedCompat",
+  "ContentPackFor": {
+    "UniqueID": "Pathoschild.ContentPatcher"
+  },
+  "Dependencies": [
+    {
+      "UniqueID": "Amichwan.DinoExpanded",
+      "IsRequired": true
+    },
+    {
+      "UniqueID": "bibliobeast.Quetzalcoatlus",
+      "IsRequired": false
+    },
+    {
+      "UniqueID": "bibliobeast.microraptor",
+      "IsRequired": false
+    },
+    {
+      "UniqueID": "bibliobeast.compsognathus",
+      "IsRequired": false
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "Format": "2.9.0",
+  "Changes": [
+    {
+      "LogName": "Move Quetzalcoatlus to Dino Hutch",
+      "Action": "EditData",
+      "Target": "Data/FarmAnimals",
+      "TargetField": [ "Quetzalcoatlus" ],
+      "Priority": "Late",
+      "When": {
+        "HasMod": "bibliobeast.Quetzalcoatlus"
+      },
+      "Entries": {
+        "House": "Amichwan.DinoExpanded_DinoHutch",
+        "RequiredBuilding": "Amichwan.DinoExpanded_DinoHutch",
+        "IncubationTime": 9000
+      }
+    },
+    {
+      "LogName": "Add Quetzalcoatlus Egg to Dino Incubator",
+      "Action": "EditData",
+      "Target": "Data/Machines",
+      "TargetField": [ "(BC)Amichwan.DinoExpanded_DinoIncubator", "OutputRules" ],
+      "When": {
+        "HasMod": "bibliobeast.Quetzalcoatlus"
+      },
+      "Entries": {
+        "Quetzalcoatlus_Egg": {
+          "Id": "Quetzalcoatlus_Egg",
+          "Triggers": [
+            {
+              "Id": "QuetzalcoatlusEggItem",
+              "Trigger": "ItemPlacedInMachine",
+              "RequiredItemId": "(O)Quetzalcoatlus_Egg",
+              "RequiredCount": 1
+            }
+          ],
+          "OutputItem": [
+            {
+              "OutputMethod": "StardewValley.Object, Stardew Valley: OutputIncubator",
+              "Id": "QuetzalcoatlusOutput",
+              "ItemId": null
+            }
+          ],
+          "MinutesUntilReady": 9000,
+          "DaysUntilReady": -1,
+          "RecalculateOnCollect": false
+        }
+      }
+    },
+    {
+      "LogName": "Move Microraptor to Dino Hutch",
+      "Action": "EditData",
+      "Target": "Data/FarmAnimals",
+      "TargetField": [ "Microraptor" ],
+      "Priority": "Late",
+      "When": {
+        "HasMod": "bibliobeast.microraptor"
+      },
+      "Entries": {
+        "House": "Amichwan.DinoExpanded_DinoHutch",
+        "RequiredBuilding": "Amichwan.DinoExpanded_DinoHutch"
+      }
+    },
+    {
+      "LogName": "Add Microraptor Egg to Dino Incubator",
+      "Action": "EditData",
+      "Target": "Data/Machines",
+      "TargetField": [ "(BC)Amichwan.DinoExpanded_DinoIncubator", "OutputRules" ],
+      "When": {
+        "HasMod": "bibliobeast.microraptor"
+      },
+      "Entries": {
+        "Microraptor_Egg": {
+          "Id": "Microraptor_Egg",
+          "Triggers": [
+            {
+              "Id": "MicroraptorEggItem",
+              "Trigger": "ItemPlacedInMachine",
+              "RequiredItemId": "(O)Microraptor_Egg",
+              "RequiredCount": 1
+            }
+          ],
+          "OutputItem": [
+            {
+              "OutputMethod": "StardewValley.Object, Stardew Valley: OutputIncubator",
+              "Id": "MicroraptorOutput",
+              "ItemId": null
+            }
+          ],
+          "MinutesUntilReady": 9000,
+          "DaysUntilReady": -1,
+          "RecalculateOnCollect": false
+        }
+      }
+    },
+    {
+      "LogName": "Move Compsognathus to Dino Hutch",
+      "Action": "EditData",
+      "Target": "Data/FarmAnimals",
+      "TargetField": [ "Compy" ],
+      "Priority": "Late",
+      "When": {
+        "HasMod": "bibliobeast.compsognathus"
+      },
+      "Entries": {
+        "House": "Amichwan.DinoExpanded_DinoHutch",
+        "RequiredBuilding": "Amichwan.DinoExpanded_DinoHutch"
+      }
+    },
+    {
+      "LogName": "Add Compsognathus Egg to Dino Incubator",
+      "Action": "EditData",
+      "Target": "Data/Machines",
+      "TargetField": [ "(BC)Amichwan.DinoExpanded_DinoIncubator", "OutputRules" ],
+      "When": {
+        "HasMod": "bibliobeast.compsognathus"
+      },
+      "Entries": {
+        "CompyEgg": {
+          "Id": "CompyEgg",
+          "Triggers": [
+            {
+              "Id": "CompyEggItem",
+              "Trigger": "ItemPlacedInMachine",
+              "RequiredItemId": "(O)CompyEgg",
+              "RequiredCount": 1
+            }
+          ],
+          "OutputItem": [
+            {
+              "OutputMethod": "StardewValley.Object, Stardew Valley: OutputIncubator",
+              "Id": "CompyOutput",
+              "ItemId": null
+            }
+          ],
+          "MinutesUntilReady": 9000,
+          "DaysUntilReady": -1,
+          "RecalculateOnCollect": false
+        }
+      }
+    }
+  ]
+}
