@@ -1,0 +1,16 @@
+{
+  "Name": "Big Farmhouse - Waterfall Forest Patch",
+  "Author": "malts",
+  "Version": "1.0.0",
+  "Description": "Adds Husky's Big Farmhouse starter furniture and seeds position to the Waterfall Forest (WaFF) and Waterfall Forest LE (WaFFLE) farm maps.",
+  "UniqueID": "malts.BigFarmhouseWaFFPatch",
+  "ContentPackFor": {
+    "UniqueID": "Pathoschild.ContentPatcher"
+  },
+  "Dependencies": [
+    {
+      "UniqueID": "Huskyn1nja.RBFarmhouse",
+      "IsRequired": true
+    }
+  ]
+}
