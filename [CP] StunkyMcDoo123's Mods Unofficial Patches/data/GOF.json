@@ -1,0 +1,1387 @@
+{
+  "Changes": [
+    {
+      "LogName": "GOF - Fix Blue Moon Grappa Texture",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "When": {
+        "HasMod|contains=NCarigon.CopperStillCP": true,
+        "HasMod|contains=FlashShifter.StardewValleyExpandedCP": true
+      },
+      "TargetField": [ "GOF_Blue_Moon_Grappa" ],
+      "Entries": {
+        "Texture": "StunkyMcDoo.GrapesofFerngill.cp/blue_moon"
+      }
+    },
+    {
+      "LogName": "GOF - Fix Vapius White Grape Wine Base Prices",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "When": {
+        "HasMod|contains=Lumisteria.MtVapius": true,
+        "HasMod|contains=Cornucopia.MoreCrops": false
+      },
+      "Fields": {
+        "GOF_Vapius_White_Grape_Wine": {
+          "Price": 360
+        },
+        "GOF_Vapius_White_Sparkling_Wine": {
+          "Price": 480
+        }
+      }
+    },
+    {
+      "LogName": "GOF - Fix SVE Sophia Marriage Prices",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "When": {
+        "HasSeenEvent": "8185300",
+        "Spouse": "Sophia",
+        "HasMod|contains=FlashShifter.StardewValleyExpandedCP": true
+      },
+      "Fields": {
+        "GOF_Ancient_Fortified_Wine": {
+          "Price": 2400
+        },
+        "GOF_Lunatone_Fortified_Wine": {
+          "Price": 1800
+        },
+        "GOF_Ocean_Mist_Fortified_Wine": {
+          "Price": 1800
+        },
+        "GOF_Sweet_Wine": {
+          "Price": 1800
+        },
+        "GOF_Titania_Grape": {
+          "Price": 480
+        }
+      }
+    },
+    {
+      "LogName": "GOF - Fix SVE Sophia Marriage Price for Vapius White Sparkling Wine",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "When": {
+        "HasSeenEvent": "8185300",
+        "Spouse": "Sophia",
+        "HasMod|contains=FlashShifter.StardewValleyExpandedCP": true,
+        "HasMod|contains=Lumisteria.MtVapius": true,
+        "HasMod|contains=Cornucopia.MoreCrops": false
+      },
+      "Fields": {
+        "GOF_Vapius_White_Sparkling_Wine": {
+          "Price": 960
+        }
+      }
+    },
+    {
+      "LogName": "GOF - Fix Titania Grapes Mail Trigger Condition",
+      "Action": "EditData",
+      "Target": "Data/TriggerActions",
+      "TargetField": [ "StunkyMcDoo.GrapesofFerngill.cp_GoFTitaniaGrapes" ],
+      "Entries": {
+        "Condition": "SEASON fall, YEAR 2, PLAYER_HAS_MAIL current StunkyMcDoo.GrapesofFerngill.cp_GoFlLunatoneStarter Received"
+      }
+    },
+    {
+      "LogName": "GOF - Fix Vanilla Gift Tastes",
+      "Action": "EditData",
+      "Target": "Data/NPCGiftTastes",
+      "TextOperations": [
+        {
+          "Operation": "RemoveDelimited",
+          "Target": [ "Fields", "Willy", 1 ],
+          "Search": "GOF_Ocean_Mist_Fortified_Win",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "Append",
+          "Target": [ "Fields", "Willy", 1 ],
+          "Value": "GOF_Ocean_Mist_Fortified_Wine",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "RemoveDelimited",
+          "Target": [ "Fields", "Pam", 3 ],
+          "Search": "GOF_Sparkling",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "RemoveDelimited",
+          "Target": [ "Fields", "Pam", 3 ],
+          "Search": "Wine",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "Append",
+          "Target": [ "Fields", "Pam", 3 ],
+          "Value": "GOF_Sparkling_Wine",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "RemoveDelimited",
+          "Target": [ "Fields", "Penny", 7 ],
+          "Search": "GOF_Sparkling",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "RemoveDelimited",
+          "Target": [ "Fields", "Penny", 7 ],
+          "Search": "Wine",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "Append",
+          "Target": [ "Fields", "Penny", 7 ],
+          "Value": "GOF_Sparkling_Wine",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "RemoveDelimited",
+          "Target": [ "Fields", "Jas", 7 ],
+          "Search": "GOF_Sparkling",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "RemoveDelimited",
+          "Target": [ "Fields", "Jas", 7 ],
+          "Search": "Wine",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "Append",
+          "Target": [ "Fields", "Jas", 7 ],
+          "Value": "GOF_Sparkling_Wine",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "RemoveDelimited",
+          "Target": [ "Fields", "Vincent", 7 ],
+          "Search": "GOF_Sparkling",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "RemoveDelimited",
+          "Target": [ "Fields", "Vincent", 7 ],
+          "Search": "Wine",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "Append",
+          "Target": [ "Fields", "Vincent", 7 ],
+          "Value": "GOF_Sparkling_Wine",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "RemoveDelimited",
+          "Target": [ "Fields", "Leo", 7 ],
+          "Search": "GOF_Sparkling",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "RemoveDelimited",
+          "Target": [ "Fields", "Leo", 7 ],
+          "Search": "Wine",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "Append",
+          "Target": [ "Fields", "Leo", 7 ],
+          "Value": "GOF_Sparkling_Wine",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "RemoveDelimited",
+          "Target": [ "Fields", "Sebastian", 7 ],
+          "Search": "GOF_Sparkling",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "RemoveDelimited",
+          "Target": [ "Fields", "Sebastian", 7 ],
+          "Search": "Wine",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "Append",
+          "Target": [ "Fields", "Sebastian", 7 ],
+          "Value": "GOF_Sparkling_Wine",
+          "Delimiter": " "
+        }
+      ]
+    },
+    {
+      "LogName": "GOF - Fix SVE Gift Tastes",
+      "Action": "EditData",
+      "Target": "Data/NPCGiftTastes",
+      "When": {
+        "HasMod|contains=FlashShifter.StardewValleyExpandedCP": true
+      },
+      "TextOperations": [
+        {
+          "Operation": "RemoveDelimited",
+          "Target": [ "Fields", "Morgan", 7 ],
+          "Search": "GOF_Sparkling",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "RemoveDelimited",
+          "Target": [ "Fields", "Morgan", 7 ],
+          "Search": "Wine",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "Append",
+          "Target": [ "Fields", "Morgan", 7 ],
+          "Value": "GOF_Sparkling_Wine",
+          "Delimiter": " "
+        }
+      ]
+    },
+    {
+      "LogName": "GOF - Fix Apples Gift Tastes",
+      "Action": "EditData",
+      "Target": "Data/NPCGiftTastes",
+      "When": {
+        "HasMod|contains=FlashShifter.StardewValleyExpandedCP": true,
+        "HasSeenEvent": "7776006"
+      },
+      "TextOperations": [
+        {
+          "Operation": "RemoveDelimited",
+          "Target": [ "Fields", "Apples", 7 ],
+          "Search": "GOF_Sparkling",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "RemoveDelimited",
+          "Target": [ "Fields", "Apples", 7 ],
+          "Search": "Wine",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "Append",
+          "Target": [ "Fields", "Apples", 7 ],
+          "Value": "GOF_Sparkling_Wine",
+          "Delimiter": " "
+        }
+      ]
+    },
+    {
+      "LogName": "GOF - Fix Mr Ginger Gift Tastes",
+      "Action": "EditData",
+      "Target": "Data/NPCGiftTastes",
+      "When": {
+        "HasMod|contains=LemurKat.MrGinger.NPC": true
+      },
+      "TextOperations": [
+        {
+          "Operation": "RemoveDelimited",
+          "Target": [ "Fields", "MisterGinger", 7 ],
+          "Search": "GOF_Sparkling",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "RemoveDelimited",
+          "Target": [ "Fields", "MisterGinger", 7 ],
+          "Search": "Wine",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "Append",
+          "Target": [ "Fields", "MisterGinger", 7 ],
+          "Value": "GOF_Sparkling_Wine",
+          "Delimiter": " "
+        }
+      ]
+    },
+    {
+      "LogName": "GOF - Fix East Scarp Gift Tastes",
+      "Action": "EditData",
+      "Target": "Data/NPCGiftTastes",
+      "When": {
+        "HasMod|contains=Lemurkat.EastScarpNPCs.CP": true
+      },
+      "TextOperations": [
+        {
+          "Operation": "RemoveDelimited",
+          "Target": [ "Fields", "Eloise", 7 ],
+          "Search": "GOF_Sparkling",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "RemoveDelimited",
+          "Target": [ "Fields", "Eloise", 7 ],
+          "Search": "Wine",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "Append",
+          "Target": [ "Fields", "Eloise", 7 ],
+          "Value": "GOF_Sparkling_Wine",
+          "Delimiter": " "
+        }
+      ]
+    },
+    {
+      "LogName": "GOF - Fix Ridgeside Village Gift Tastes",
+      "Action": "EditData",
+      "Target": "Data/NPCGiftTastes",
+      "When": {
+        "HasMod|contains=Rafseazz.RSVCP": true
+      },
+      "TextOperations": [
+        {
+          "Operation": "RemoveDelimited",
+          "Target": [ "Fields", "Ariah", 7 ],
+          "Search": "GOF_Sparkling",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "RemoveDelimited",
+          "Target": [ "Fields", "Ariah", 7 ],
+          "Search": "Wine",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "Append",
+          "Target": [ "Fields", "Ariah", 7 ],
+          "Value": "GOF_Sparkling_Wine",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "RemoveDelimited",
+          "Target": [ "Fields", "Keahi", 7 ],
+          "Search": "GOF_Sparkling",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "RemoveDelimited",
+          "Target": [ "Fields", "Keahi", 7 ],
+          "Search": "Wine",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "Append",
+          "Target": [ "Fields", "Keahi", 7 ],
+          "Value": "GOF_Sparkling_Wine",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "RemoveDelimited",
+          "Target": [ "Fields", "Louie", 7 ],
+          "Search": "GOF_Sparkling",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "RemoveDelimited",
+          "Target": [ "Fields", "Louie", 7 ],
+          "Search": "Wine",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "Append",
+          "Target": [ "Fields", "Louie", 7 ],
+          "Value": "GOF_Sparkling_Wine",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "RemoveDelimited",
+          "Target": [ "Fields", "Trinnie", 7 ],
+          "Search": "GOF_Sparkling",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "RemoveDelimited",
+          "Target": [ "Fields", "Trinnie", 7 ],
+          "Search": "Wine",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "Append",
+          "Target": [ "Fields", "Trinnie", 7 ],
+          "Value": "GOF_Sparkling_Wine",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "RemoveDelimited",
+          "Target": [ "Fields", "Yuuma", 7 ],
+          "Search": "GOF_Sparkling",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "RemoveDelimited",
+          "Target": [ "Fields", "Yuuma", 7 ],
+          "Search": "Wine",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "Append",
+          "Target": [ "Fields", "Yuuma", 7 ],
+          "Value": "GOF_Sparkling_Wine",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "RemoveDelimited",
+          "Target": [ "Fields", "Torts", 7 ],
+          "Search": "GOF_Sparkling",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "RemoveDelimited",
+          "Target": [ "Fields", "Torts", 7 ],
+          "Search": "Wine",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "Append",
+          "Target": [ "Fields", "Torts", 7 ],
+          "Value": "GOF_Sparkling_Wine",
+          "Delimiter": " "
+        }
+      ]
+    },
+    {
+      "LogName": "GOF - Fix Undreya Gift Tastes",
+      "Action": "EditData",
+      "Target": "Data/NPCGiftTastes",
+      "When": {
+        "HasMod|contains=Rafseazz.RSVCP": true,
+        "HasSeenEvent: hostPlayer|contains=75160386": true
+      },
+      "TextOperations": [
+        {
+          "Operation": "RemoveDelimited",
+          "Target": [ "Fields", "Undreya", 7 ],
+          "Search": "GOF_Sparkling",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "RemoveDelimited",
+          "Target": [ "Fields", "Undreya", 7 ],
+          "Search": "Wine",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "Append",
+          "Target": [ "Fields", "Undreya", 7 ],
+          "Value": "GOF_Sparkling_Wine",
+          "Delimiter": " "
+        }
+      ]
+    },
+    {
+      "LogName": "GOF - Fix Mt Vapius Gift Tastes",
+      "Action": "EditData",
+      "Target": "Data/NPCGiftTastes",
+      "When": {
+        "HasMod|contains=Lumisteria.MtVapius": true,
+        "HasFlag": "DLX.Bundles.Lumisteria.MtVapius_BusBundle"
+      },
+      "TextOperations": [
+        {
+          "Operation": "RemoveDelimited",
+          "Target": [ "Fields", "PriyaFaycombeSereneVMV", 7 ],
+          "Search": "GOF_Sparkling",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "RemoveDelimited",
+          "Target": [ "Fields", "PriyaFaycombeSereneVMV", 7 ],
+          "Search": "Wine",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "Append",
+          "Target": [ "Fields", "PriyaFaycombeSereneVMV", 7 ],
+          "Value": "GOF_Sparkling_Wine",
+          "Delimiter": " "
+        }
+      ]
+    },
+    {
+      "LogName": "GOF - Fix Ayeisha Gift Tastes",
+      "Action": "EditData",
+      "Target": "Data/NPCGiftTastes",
+      "When": {
+        "HasMod|contains=TheLimeyDragon.Ayeisha": true,
+        "HasMod|contains=malic.cp.jadeNPC": false
+      },
+      "TextOperations": [
+        {
+          "Operation": "Append",
+          "Target": [ "Fields", "Ayeisha", 1 ],
+          "Value": "GOF_Sweet_Wine GOF_Deep_Envy_Sweet_Wine GOF_Gallant_Grove_Sweet_Wine GOF_Golden_Aura_Sweet_Wine GOF_Passion_Rouge_Sweet_Wine GOF_Sunset_Blush_Sweet_Wine GOF_Rosy_Riot_Sweet_Wine GOF_Lunatone_Sweet_Wine GOF_Joja_Brand_Sweet_Wine GOF_Joja_Sweet_Wine GOF_Ocean_Mist_Sweet_Wine GOF_Grappa GOF_Blue_Moon_Grappa GOF_Blue_Moon_Sweet_Wine",
+          "Delimiter": " "
+        }
+      ]
+    },
+    {
+      "LogName": "GOF - Fix Hat Mouse Lacey Gift Tastes",
+      "Action": "EditData",
+      "Target": "Data/NPCGiftTastes",
+      "When": {
+        "HasMod|contains=ichortower.HatMouseLacey.Core": true
+      },
+      "TextOperations": [
+        {
+          "Operation": "Append",
+          "Target": [ "Fields", "Lacey", 1 ],
+          "Value": "GOF_Sweet_Wine GOF_Deep_Envy_Sweet_Wine GOF_Gallant_Grove_Sweet_Wine GOF_Golden_Aura_Sweet_Wine GOF_Passion_Rouge_Sweet_Wine GOF_Sunset_Blush_Sweet_Wine GOF_Rosy_Riot_Sweet_Wine GOF_Lunatone_Sweet_Wine GOF_Joja_Brand_Sweet_Wine GOF_Joja_Sweet_Wine GOF_Ocean_Mist_Sweet_Wine GOF_Grappa GOF_Blue_Moon_Grappa GOF_Blue_Moon_Sweet_Wine",
+          "Delimiter": " "
+        }
+      ]
+    },
+    {
+      "LogName": "GOF - Fix Oil Maker Priority for Titania Grapes",
+      "Action": "EditData",
+      "Target": "Data/Machines",
+      "TargetField": [ "(BC)19", "OutputRules" ],
+      "MoveEntries": [
+        {
+          "Id": "GOF_Titania_Oil",
+          "BeforeId": "GOF_Grape_Seed_Oil"
+        },
+        {
+          "Id": "GOF_Ancient_Titania_Oil",
+          "BeforeId": "GOF_Grape_Seed_Oil"
+        }
+      ]
+    },
+    {
+      "LogName": "GOF - Restore Overwritten Oil Maker Rule with Cornucopia",
+      "Action": "EditData",
+      "Target": "Data/Machines",
+      "When": {
+        "HasMod|contains=Cornucopia.MoreCrops": true
+      },
+      "TargetField": [ "(BC)19", "OutputRules" ],
+      "Entries": {
+        "GOF_Grape_Seed_Oil": {
+          "Id": "GOF_Grape_Seed_Oil",
+          "Triggers": [
+            {
+              "RequiredTags": [ "grape_item" ]
+            },
+            {
+              "RequiredItemId": "(O)398"
+            }
+          ],
+          "OutputItem": [
+            {
+              "ItemId": "(O)GOF_Grape_Seed_Oil",
+              "PreserveId": "DROP_IN",
+              "CopyColor": true,
+              "CopyPrice": true,
+              "CopyQuality": true,
+              "PriceModifiers": [
+                {
+                  "Modification": "Multiply",
+                  "Amount": 2
+                }
+              ]
+            }
+          ],
+          "MinutesUntilReady": 1600
+        },
+        "GOF_Cornucopia_White_Grape_Seed_Oil": {
+          "Id": "GOF_Cornucopia_White_Grape_Seed_Oil",
+          "Triggers": [
+            {
+              "RequiredItemId": "(O)Cornucopia_WhiteGrape",
+              "RequiredCount": 1
+            }
+          ],
+          "OutputItem": [
+            {
+              "ItemId": "(O)GOF_Grape_Seed_Oil",
+              "CopyPrice": true,
+              "CopyQuality": true,
+              "PriceModifiers": [
+                {
+                  "Modification": "Multiply",
+                  "Amount": 2
+                }
+              ]
+            }
+          ],
+          "MinutesUntilReady": 1600
+        }
+      },
+      "MoveEntries": [
+        {
+          "Id": "GOF_Titania_Oil",
+          "BeforeId": "GOF_Grape_Seed_Oil"
+        },
+        {
+          "Id": "GOF_Ancient_Titania_Oil",
+          "BeforeId": "GOF_Grape_Seed_Oil"
+        }
+      ]
+    },
+    {
+      "LogName": "GOF - Restore Overwritten Preserves Jar Wine Vinegar Rule with Cornucopia",
+      "Action": "EditData",
+      "Target": "Data/Machines",
+      "When": {
+        "HasMod|contains=Cornucopia.MoreCrops": true
+      },
+      "TargetField": [ "(BC)15", "OutputRules" ],
+      "Entries": {
+        "GOF_Wine_Vinegar": {
+          "Id": "GOF_wine_vinegar_maker",
+          "Triggers": [
+            {
+              "RequiredTags": [ "wine_vinegar_maker" ]
+            },
+            {
+              "RequiredItemId": "(O)348"
+            }
+          ],
+          "OutputItem": [
+            {
+              "ItemId": "(O)GOF_Wine_Vinegar",
+              "PreserveId": "DROP_IN",
+              "CopyColor": true,
+              "CopyPrice": true,
+              "CopyQuality": true,
+              "MinStack": 2,
+              "MaxStack": 2,
+              "PriceModifiers": [
+                {
+                  "Modification": "Multiply",
+                  "Amount": 0.75
+                }
+              ]
+            }
+          ],
+          "MinutesUntilReady": 6000
+        },
+        "GOF_Cornucopia_White_Grape_Wine_Vinegar": {
+          "Id": "GOF_Cornucopia_White_Grape_Wine_Vinegar",
+          "Triggers": [
+            {
+              "RequiredItemId": "(O)GOF_White_Grape_Wine",
+              "RequiredCount": 1
+            }
+          ],
+          "OutputItem": [
+            {
+              "ItemId": "(O)GOF_Wine_Vinegar",
+              "CopyQuality": true,
+              "CopyPrice": true,
+              "MinStack": 2,
+              "PriceModifiers": [
+                {
+                  "Modification": "Multiply",
+                  "Amount": 0.75
+                }
+              ]
+            }
+          ],
+          "MinutesUntilReady": 6000
+        }
+      }
+    },
+    {
+      "LogName": "GOF - Fix Hardwood Keg Blue Moon Wine Rules",
+      "Action": "EditData",
+      "Target": "Data/Machines",
+      "When": {
+        "HasMod|contains=FlashShifter.StardewValleyExpandedCP": true
+      },
+      "TargetField": [ "(BC)GOF_Hardwood_Keg", "OutputRules" ],
+      "Entries": {
+        "GOF_Blue_Moon_Fortified_Wine": {
+          "Id": "GOF_Blue_Moon_Fortified_Wine",
+          "Triggers": [
+            {
+              "Trigger": "ItemPlacedInMachine",
+              "RequiredItemId": "(O)FlashShifter.StardewValleyExpandedCP_Blue_Moon_Wine"
+            }
+          ],
+          "OutputItem": [
+            {
+              "ItemId": "(O)GOF_Lunatone_Fortified_Wine",
+              "CopyQuality": true
+            }
+          ],
+          "MinutesUntilReady": 5000
+        },
+        "GOF_Blue_Moon_Sweet_Wine": {
+          "Id": "GOF_Blue_Moon_Sweet_Wine",
+          "Triggers": [
+            {
+              "RequiredItemId": "(O)GOF_Blue_Moon_Raisins"
+            }
+          ],
+          "OutputItem": [
+            {
+              "ItemId": "(O)GOF_Lunatone_Sweet_Wine",
+              "CopyQuality": true
+            }
+          ],
+          "MinutesUntilReady": 5000
+        }
+      }
+    },
+    {
+      "LogName": "GOF - Fix Hardwood Keg Cornucopia White Grape Sweet Wine Id and Priority",
+      "Action": "EditData",
+      "Target": "Data/Machines",
+      "When": {
+        "HasMod|contains=Cornucopia.MoreCrops": true
+      },
+      "TargetField": [ "(BC)GOF_Hardwood_Keg", "OutputRules", "GOF_White_Grape_Raisins" ],
+      "Entries": {
+        "Id": "GOF_White_Grape_Sweet_Wine"
+      }
+    },
+    {
+      "LogName": "GOF - Move Fixed Cornucopia White Grape Sweet Wine Rule",
+      "Action": "EditData",
+      "Target": "Data/Machines",
+      "When": {
+        "HasMod|contains=Cornucopia.MoreCrops": true
+      },
+      "TargetField": [ "(BC)GOF_Hardwood_Keg", "OutputRules" ],
+      "MoveEntries": [
+        {
+          "Id": "GOF_White_Grape_Sweet_Wine",
+          "BeforeId": "GOF_Sweet_Wine"
+        }
+      ]
+    },
+    {
+      "LogName": "GOF - Fix Seed Maker Invalid Item 748 to 747 (Rotten Plant)",
+      "Action": "EditData",
+      "Target": "Data/Machines",
+      "TargetField": [ "(BC)25", "OutputRules" ],
+      "Entries": {
+        "GOF_Grape_Starter": {
+          "OutputItem": [
+            {
+              "ItemId": "(O)301",
+              "MinStack": 1,
+              "MaxStack": 3
+            },
+            {
+              "ItemId": "(O)747",
+              "Condition": "RANDOM 0.25"
+            },
+            {
+              "ItemId": "(O)GOF_Titania_Sapling",
+              "Condition": "RANDOM 0.05"
+            }
+          ]
+        },
+        "GOF_Deep_Envy_Starter": {
+          "OutputItem": [
+            {
+              "ItemId": "(O)GOF_Deep_Envy_Starter",
+              "MinStack": 1,
+              "MaxStack": 3
+            },
+            {
+              "ItemId": "(O)747",
+              "Condition": "RANDOM 0.25"
+            }
+          ]
+        },
+        "GOF_Gallant_Grove_Starter": {
+          "OutputItem": [
+            {
+              "ItemId": "(O)GOF_Gallant_Grove_Starter",
+              "MinStack": 1,
+              "MaxStack": 3
+            },
+            {
+              "ItemId": "(O)747",
+              "Condition": "RANDOM 0.25"
+            }
+          ]
+        },
+        "GOF_Golden_Aura_Starter": {
+          "OutputItem": [
+            {
+              "ItemId": "(O)GOF_Golden_Aura_Starter",
+              "MinStack": 1,
+              "MaxStack": 3
+            },
+            {
+              "ItemId": "(O)747",
+              "Condition": "RANDOM 0.25"
+            }
+          ]
+        },
+        "GOF_Passion_Rouge_Starter": {
+          "OutputItem": [
+            {
+              "ItemId": "(O)GOF_Passion_Rouge_Starter",
+              "MinStack": 1,
+              "MaxStack": 3
+            },
+            {
+              "ItemId": "(O)747",
+              "Condition": "RANDOM 0.25"
+            }
+          ]
+        },
+        "GOF_Sunset_Blush_Starter": {
+          "OutputItem": [
+            {
+              "ItemId": "(O)GOF_Sunset_Blush_Starter",
+              "MinStack": 1,
+              "MaxStack": 3
+            },
+            {
+              "ItemId": "(O)747",
+              "Condition": "RANDOM 0.25"
+            }
+          ]
+        },
+        "GOF_Rosy_Riot_Starter": {
+          "OutputItem": [
+            {
+              "ItemId": "(O)GOF_Rosy_Riot_Starter",
+              "MinStack": 1,
+              "MaxStack": 3
+            },
+            {
+              "ItemId": "(O)747",
+              "Condition": "RANDOM 0.25"
+            }
+          ]
+        },
+        "GOF_Lunatone_Starter": {
+          "OutputItem": [
+            {
+              "ItemId": "(O)GOF_Lunatone_Starter",
+              "MinStack": 1,
+              "MaxStack": 3
+            },
+            {
+              "ItemId": "(O)747",
+              "Condition": "RANDOM 0.25"
+            }
+          ]
+        },
+        "GOF_Joja_Grape_Starter": {
+          "OutputItem": [
+            {
+              "ItemId": "(O)747",
+              "MinStack": 1,
+              "MaxStack": 3
+            }
+          ]
+        },
+        "GOF_Ocean_Mist_Starter": {
+          "OutputItem": [
+            {
+              "ItemId": "(O)747",
+              "MinStack": 1,
+              "MaxStack": 3
+            }
+          ]
+        },
+        "GOF_Ancient_Grape_Starter": {
+          "OutputItem": [
+            {
+              "ItemId": "(O)GOF_Ancient_Grape_Starter",
+              "MinStack": 1,
+              "MaxStack": 3
+            },
+            {
+              "ItemId": "(O)747",
+              "Condition": "RANDOM 0.25"
+            },
+            {
+              "RandomItemId": [
+                "(O)GOF_Deep_Envy_Starter",
+                "(O)GOF_Gallant_Grove_Starter",
+                "(O)GOF_Golden_Aura_Starter",
+                "(O)GOF_Passion_Rouge_Starter",
+                "(O)GOF_Sunset_Blush_Starter",
+                "(O)GOF_Rosy_Riot_Starter",
+                "(O)GOF_Lunatone_Starter",
+                "(O)GOF_Ocean_Mist_Starter"
+              ],
+              "Condition": "RANDOM 0.018"
+            },
+            {
+              "ItemId": "(O)GOF_Ancient_Titania_Sapling",
+              "Condition": "RANDOM 0.1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "LogName": "GOF - Fix Cask Rules for Cornucopia White Grape Wines",
+      "Action": "EditData",
+      "Target": "Data/Machines",
+      "When": {
+        "HasMod|contains=Cornucopia.MoreCrops": true
+      },
+      "TargetField": [ "(BC)163", "OutputRules" ],
+      "Entries": {
+        "GOF_Aged_White_Sparkling_Wine": {
+          "Id": "GOF_Aged_White_Sparkling_Wine",
+          "Triggers": [
+            {
+              "RequiredItemId": "(O)GOF_White_Grape_Sparkling_Wine"
+            }
+          ],
+          "OutputItem": [
+            {
+              "OutputMethod": "StardewValley.Objects.Cask, Stardew Valley: OutputCask",
+              "CustomData": {
+                "AgingMultiplier": "4"
+              }
+            }
+          ]
+        },
+        "GOF_Aged_White_Fortified_Wine": {
+          "Id": "GOF_Aged_White_Fortified_Wine",
+          "Triggers": [
+            {
+              "RequiredItemId": "(O)GOF_White_Grape_Fortified_Wine"
+            }
+          ],
+          "OutputItem": [
+            {
+              "OutputMethod": "StardewValley.Objects.Cask, Stardew Valley: OutputCask",
+              "CustomData": {
+                "AgingMultiplier": "4"
+              }
+            }
+          ]
+        },
+        "GOF_Aged_White_Sweet_Wine": {
+          "Id": "GOF_Aged_White_Sweet_Wine",
+          "Triggers": [
+            {
+              "RequiredItemId": "(O)GOF_White_Grape_Sweet_Wine"
+            }
+          ],
+          "OutputItem": [
+            {
+              "OutputMethod": "StardewValley.Objects.Cask, Stardew Valley: OutputCask",
+              "CustomData": {
+                "AgingMultiplier": "4"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "LogName": "GOF - Fix Cask Rules for Mt Vapius White Grape Wines",
+      "Action": "EditData",
+      "Target": "Data/Machines",
+      "When": {
+        "HasMod|contains=Lumisteria.MtVapius": true,
+        "HasMod|contains=Cornucopia.MoreCrops": false
+      },
+      "TargetField": [ "(BC)163", "OutputRules" ],
+      "Entries": {
+        "GOF_Aged_Vapius_White_Grape_Sparkling_Wine": {
+          "Id": "GOF_Aged_Vapius_White_Grape_Sparkling_Wine",
+          "Triggers": [
+            {
+              "RequiredItemId": "(O)GOF_Vapius_White_Sparkling_Wine"
+            }
+          ],
+          "OutputItem": [
+            {
+              "OutputMethod": "StardewValley.Objects.Cask, Stardew Valley: OutputCask",
+              "CustomData": {
+                "AgingMultiplier": "4"
+              }
+            }
+          ]
+        },
+        "GOF_Aged_Vapius_White_Grape_Fortified_Wine": {
+          "Id": "GOF_Aged_Vapius_White_Grape_Fortified_Wine",
+          "Triggers": [
+            {
+              "RequiredItemId": "(O)GOF_Vapius_White_Grape_Fortified_Wine"
+            }
+          ],
+          "OutputItem": [
+            {
+              "OutputMethod": "StardewValley.Objects.Cask, Stardew Valley: OutputCask",
+              "CustomData": {
+                "AgingMultiplier": "4"
+              }
+            }
+          ]
+        },
+        "GOF_Aged_Vapius_White_Grape_Sweet_Wine": {
+          "Id": "GOF_Aged_Vapius_White_Grape_Sweet_Wine",
+          "Triggers": [
+            {
+              "RequiredItemId": "(O)GOF_Vapius_White_Grape_Sweet_Wine"
+            }
+          ],
+          "OutputItem": [
+            {
+              "OutputMethod": "StardewValley.Objects.Cask, Stardew Valley: OutputCask",
+              "CustomData": {
+                "AgingMultiplier": "4"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "LogName": "GOF - Fix Cask Rules for Mt Vapius Sun Grape Wines",
+      "Action": "EditData",
+      "Target": "Data/Machines",
+      "When": {
+        "HasMod|contains=Lumisteria.MtVapius": true
+      },
+      "TargetField": [ "(BC)163", "OutputRules" ],
+      "Entries": {
+        "GOF_Aged_Vapius_Sun_Grape_Sparkling_Wine": {
+          "Id": "GOF_Aged_Vapius_Sun_Grape_Sparkling_Wine",
+          "Triggers": [
+            {
+              "RequiredItemId": "(O)GOF_Vapius_Sun_Grape_Sparkling_Wine"
+            }
+          ],
+          "OutputItem": [
+            {
+              "OutputMethod": "StardewValley.Objects.Cask, Stardew Valley: OutputCask",
+              "CustomData": {
+                "AgingMultiplier": "4"
+              }
+            }
+          ]
+        },
+        "GOF_Aged_Vapius_Sun_Grape_Sweet_Wine": {
+          "Id": "GOF_Aged_Vapius_Sun_Grape_Sweet_Wine",
+          "Triggers": [
+            {
+              "RequiredItemId": "(O)GOF_Vapius_Sun_Grape_Sweet_Wine"
+            }
+          ],
+          "OutputItem": [
+            {
+              "OutputMethod": "StardewValley.Objects.Cask, Stardew Valley: OutputCask",
+              "CustomData": {
+                "AgingMultiplier": "4"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "LogName": "GOF - Fix Grappa Shop Entries (No RSSI)",
+      "Action": "EditData",
+      "Target": "Data/Shops",
+      "When": {
+        "HasMod|contains=NCarigon.CopperStillCP": true,
+        "HasMod|contains=boringvlln.rshops": false
+      },
+      "TargetField": [ "Joja", "Items" ],
+      "Entries": {
+        "GOF_Heaps_Grappa": {
+          "ItemId": "GOF_Joja_Brand_Grappa",
+          "Price": 400,
+          "IgnoreShopPriceModifiers": true
+        }
+      }
+    },
+    {
+      "LogName": "GOF - Fix Pierre Grappa Shop Entry (No RSSI)",
+      "Action": "EditData",
+      "Target": "Data/Shops",
+      "When": {
+        "HasMod|contains=NCarigon.CopperStillCP": true,
+        "HasMod|contains=boringvlln.rshops": false
+      },
+      "TargetField": [ "SeedShop", "Items" ],
+      "Entries": {
+        "GOF_Pierre_Grappa": {
+          "ItemId": "GOF_Grappa",
+          "Price": 1000,
+          "IgnoreShopPriceModifiers": true
+        }
+      }
+    },
+    {
+      "LogName": "GOF - Fix Sophia Grappa Shop Entry (No RSSI)",
+      "Action": "EditData",
+      "Target": "Data/Shops",
+      "When": {
+        "HasMod|contains=FlashShifter.StardewValleyExpandedCP": true,
+        "HasMod|contains=NCarigon.CopperStillCP": true,
+        "HasMod|contains=boringvlln.rshops": false
+      },
+      "TargetField": [ "FlashShifter.StardewValleyExpandedCP_SophiaLedger", "Items" ],
+      "Entries": {
+        "GOF_Sophia_Grappa": {
+          "ItemId": "GOF_Blue_Moon_Grappa",
+          "Price": 2500,
+          "IgnoreShopPriceModifiers": true
+        }
+      }
+    },
+    {
+      "LogName": "GOF - Fix RSV Heaps Grappa Shop Entry (No RSSI)",
+      "Action": "EditData",
+      "Target": "Data/Shops",
+      "When": {
+        "HasMod|contains=Rafseazz.RSVCP": true,
+        "HasMod|contains=NCarigon.CopperStillCP": true,
+        "HasMod|contains=boringvlln.rshops": false
+      },
+      "TargetField": [ "RSVHeapsStore", "Items" ],
+      "Entries": {
+        "GOF_Heaps_Grappa": {
+          "ItemId": "GOF_Grappa",
+          "Price": 1000
+        }
+      }
+    },
+    {
+      "LogName": "GOF - Fix Joja Grappa Shop Entry (RSSI)",
+      "Action": "EditData",
+      "Target": "Data/Shops",
+      "When": {
+        "HasMod|contains=NCarigon.CopperStillCP": true,
+        "HasMod|contains=boringvlln.rshops": true
+      },
+      "TargetField": [ "Joja", "Items" ],
+      "Entries": {
+        "RSSI_GOF_Joja_Grappa": {
+          "ItemId": "GOF_Joja_Brand_Grappa",
+          "Price": 4000,
+          "AvoidRepeat": false,
+          "AvailableStockModifiers": [
+            {
+              "Modification": "Set",
+              "RandomAmount": [ 4, 8, 12, 16, 20 ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "LogName": "GOF - Fix Pierre Grappa Shop Entry (RSSI)",
+      "Action": "EditData",
+      "Target": "Data/Shops",
+      "When": {
+        "HasMod|contains=NCarigon.CopperStillCP": true,
+        "HasMod|contains=boringvlln.rshops": true
+      },
+      "TargetField": [ "SeedShop", "Items" ],
+      "Entries": {
+        "RSSI_GOF_Pierre_Grappa": {
+          "ItemId": "GOF_Grappa",
+          "Condition": "SYNCED_RANDOM day GOF_Grappa 0.5",
+          "Price": 4000,
+          "AvailableStock": 4,
+          "AvailableStockModifiers": [
+            {
+              "Modification": "Set",
+              "RandomAmount": [ 1, 2, 4, 6, 8, 10 ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "LogName": "GOF - Fix Sophia Grappa Shop Entry (RSSI)",
+      "Action": "EditData",
+      "Target": "Data/Shops",
+      "When": {
+        "HasMod|contains=FlashShifter.StardewValleyExpandedCP": true,
+        "HasMod|contains=NCarigon.CopperStillCP": true,
+        "HasMod|contains=boringvlln.rshops": true
+      },
+      "TargetField": [ "FlashShifter.StardewValleyExpandedCP_SophiaLedger", "Items" ],
+      "Entries": {
+        "RSSI_GOF_Sophia_Grappa": {
+          "ItemId": "GOF_Blue_Moon_Grappa",
+          "Condition": "SYNCED_RANDOM day GOF_Blue_Moon_Grappa 0.5",
+          "Price": 6000,
+          "AvailableStock": 2,
+          "AvailableStockModifiers": [
+            {
+              "Modification": "Set",
+              "RandomAmount": [ 1, 2, 4, 6, 8, 10 ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "LogName": "GOF - Fix RSV Heaps Grappa Shop Entry (RSSI)",
+      "Action": "EditData",
+      "Target": "Data/Shops",
+      "When": {
+        "HasMod|contains=Rafseazz.RSVCP": true,
+        "HasMod|contains=NCarigon.CopperStillCP": true,
+        "HasMod|contains=boringvlln.rshops": true
+      },
+      "TargetField": [ "RSVHeapsStore", "Items" ],
+      "Entries": {
+        "RSSI_GOF_Heaps_Grappa": {
+          "ItemId": "GOF_Grappa",
+          "Condition": "SYNCED_RANDOM day GOF_Grappa 0.5",
+          "Price": 2000,
+          "AvailableStock": 2,
+          "AvailableStockModifiers": [
+            {
+              "Modification": "Set",
+              "RandomAmount": [ 1, 2, 4, 6, 8, 10 ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "LogName": "GOF - Fix Wildflour Atelier Goods Compat (Gem Pudding)",
+      "Action": "EditData",
+      "Target": "Data/Machines",
+      "TargetField": [
+        "(BC)Wildflour.AtelierGoods_Deluxe_Dessert_Stand",
+        "OutputRules",
+        "Wildflour.AtelierGoods_Gem_Pudding",
+        "OutputItem",
+        "Wildflour.AtelierGoods_Gem_Pudding"
+      ],
+      "When": {
+        "HasMod|contains=Wildflour.AtelierGoods": true,
+        "HasMod|contains=Atelier.Cauldron": true,
+        "Atelier.Cauldron/ConfigValue:Puddings": true,
+        "Atelier.Cauldron/ConfigValue:DifficultyToggle": "Advanced"
+      },
+      "Entries": {
+        "CustomData": {
+          "selph.ExtraMachineConfig.RequirementTags.1": "grape_item",
+          "selph.ExtraMachineConfig.RequirementInvalidMsg": "{{i18n:Grape_Needed_Message}}",
+          "selph.ExtraMachineConfig.RequirementAddPriceMultiplier.1": "1.0"
+        },
+        "CopyQuality": true,
+        "CopyPrice": true,
+        "PriceModifiers": [
+          {
+            "Modification": "Multiply",
+            "Amount": 2.5
+          },
+          {
+            "Modification": "Add",
+            "Amount": 200
+          }
+        ]
+      }
+    },
+    {
+      "LogName": "GOF - Fix Wildflour Atelier Goods Compat (Blast Chiller)",
+      "Action": "EditData",
+      "Target": "Data/Machines",
+      "TargetField": [ "(BC)Wildflour.AtelierGoods_BlastChiller", "OutputRules" ],
+      "When": {
+        "HasMod|contains=Wildflour.AtelierGoods": true,
+        "HasMod|contains=Atelier.Cauldron": true,
+        "Atelier.Cauldron/ConfigValue:Popsicles": true,
+        "Atelier.Cauldron/ConfigValue:DifficultyToggle": "Advanced"
+      },
+      "Entries": {
+        "GOF_Cotton_Candy_Popsicle": {
+          "Id": "GOF_Cotton_Candy_Popsicle",
+          "Triggers": [
+            {
+              "RequiredTags": [ "grape_item" ],
+              "RequiredCount": 1
+            }
+          ],
+          "OutputItem": [
+            {
+              "Id": "Wildflour.AtelierGoods_Cotton_Candy_Popsicle",
+              "ItemId": "Wildflour.AtelierGoods_Cotton_Candy_Popsicle",
+              "CustomData": {
+                "selph.ExtraMachineConfig.RequirementId.1": "(O)245",
+                "selph.ExtraMachineConfig.RequirementInvalidMsg": "{{i18n:Sugar_Needed_Message}}",
+                "selph.ExtraMachineConfig.RequirementAddPriceMultiplier.1": "1.0"
+              },
+              "CopyQuality": true,
+              "CopyPrice": true,
+              "PriceModifiers": [
+                {
+                  "Modification": "Multiply",
+                  "Amount": 2.0
+                },
+                {
+                  "Modification": "Add",
+                  "Amount": 60
+                }
+              ]
+            }
+          ],
+          "MinutesUntilReady": 200
+        }
+      },
+      "MoveEntries": [
+        {
+          "Id": "GOF_Cotton_Candy_Popsicle",
+          "BeforeId": "Wildflour.AtelierGoods_Flavored_Popsicle"
+        }
+      ]
+    },
+    {
+      "LogName": "GOF - Fix Wildflour Atelier Goods Compat (Candy Jar)",
+      "Action": "EditData",
+      "Target": "Data/Machines",
+      "TargetField": [ "(BC)Wildflour.AtelierGoods_CandyJar", "OutputRules" ],
+      "When": {
+        "HasMod|contains=Wildflour.AtelierGoods": true,
+        "HasMod|contains=Atelier.Cauldron": true,
+        "Atelier.Cauldron/ConfigValue:Gumballs": true,
+        "Atelier.Cauldron/ConfigValue:DifficultyToggle": "Advanced"
+      },
+      "Entries": {
+        "GOF_Cotton_Candy_Gumballs": {
+          "Id": "GOF_Cotton_Candy_Gumballs",
+          "Triggers": [
+            {
+              "RequiredTags": [ "grape_item" ],
+              "RequiredCount": 1
+            }
+          ],
+          "OutputItem": [
+            {
+              "Id": "Wildflour.AtelierGoods_Cotton_Candy_Gumballs",
+              "ItemId": "Wildflour.AtelierGoods_Cotton_Candy_Gumballs",
+              "CopyQuality": true,
+              "CopyPrice": true,
+              "CustomData": {
+                "selph.ExtraMachineConfig.RequirementId.1": "(O)245",
+                "selph.ExtraMachineConfig.RequirementInvalidMsg": "{{i18n:Sugar_Needed_Message}}",
+                "selph.ExtraMachineConfig.RequirementAddPriceMultiplier.1": "1.0"
+              },
+              "PriceModifiers": [
+                {
+                  "Modification": "Multiply",
+                  "Amount": 4.25
+                }
+              ]
+            }
+          ],
+          "MinutesUntilReady": 480
+        }
+      },
+      "MoveEntries": [
+        {
+          "Id": "GOF_Cotton_Candy_Gumballs",
+          "BeforeId": "Wildflour.AtelierGoods_Flavored_Gumballs"
+        }
+      ]
+    }
+  ]
+}

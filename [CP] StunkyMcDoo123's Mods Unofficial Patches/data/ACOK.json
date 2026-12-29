@@ -1,0 +1,113 @@
+{
+  "Changes": [
+    {
+      "LogName": "ACOK - Fix Savoury Kombucha Buffs",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "TargetField": [ "ACOK_Savoury_Kombucha" ],
+      "Entries": {
+        "Buffs": [
+          {
+            "Duration": 450,
+            "CustomAttributes": {
+              "FarmingLevel": 0.0,
+              "FishingLevel": 0.0,
+              "MiningLevel": 0.0,
+              "LuckLevel": 0.0,
+              "ForagingLevel": 1.0,
+              "MaxStamina": 50.0,
+              "MagneticRadius": 0.0,
+              "Speed": 0.0,
+              "Defense": 0.0,
+              "Attack": 0.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "LogName": "ACOK - Fix Demetrius and Harvey Gift Tastes",
+      "Action": "EditData",
+      "Target": "Data/NPCGiftTastes",
+      "TextOperations": [
+        {
+          "Operation": "RemoveDelimited",
+          "Target": [ "Fields", "Demetrius", 1 ],
+          "Search": "ACOK_Sour_Kombucha",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "Append",
+          "Target": [ "Fields", "Demetrius", 1 ],
+          "Value": "ACOK_Umami_Kombucha",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "RemoveDelimited",
+          "Target": [ "Fields", "Harvey", 3 ],
+          "Search": "ACOK_Nutty_Kombucha",
+          "Delimiter": " "
+        },
+        {
+          "Operation": "Append",
+          "Target": [ "Fields", "Harvey", 3 ],
+          "Value": "ACOK_Plain_Kombucha",
+          "Delimiter": " "
+        }
+      ]
+    },
+    {
+      "LogName": "ACOK - Fix Scoby Starter PreventTimePass",
+      "Action": "EditData",
+      "Target": "Data/Machines",
+      "TargetField": [ "(BC)ACOK_Scoby_Starter" ],
+      "Entries": {
+        "PreventTimePass": [ "Outdoors" ]
+      }
+    },
+    {
+      "LogName": "ACOK - Fix Kombucha Jar Rule Durations",
+      "Action": "EditData",
+      "Target": "Data/Machines",
+      "TargetField": [ "(BC)ACOK_Kombucha_Jar", "OutputRules" ],
+      "Entries": {
+        "ACOK_Floral_Kombucha": {
+          "MinutesUntilReady": 10
+        },
+        "ACOK_Sweet_Kombucha": {
+          "MinutesUntilReady": 10
+        },
+        "ACOK_Savoury_Kombucha": {
+          "MinutesUntilReady": 10
+        },
+        "ACOK_Nutty_Kombucha": {
+          "MinutesUntilReady": 10
+        },
+        "ACOK_Umami_Kombucha": {
+          "MinutesUntilReady": 10
+        },
+        "ACOK_Salty_Kombucha": {
+          "MinutesUntilReady": 10
+        }
+      },
+      "MoveEntries": [
+        {
+          "Id": "ACOK_Salty_Kombucha",
+          "BeforeId": "ACOK_Savoury_Kombucha"
+        }
+      ]
+    },
+    {
+      "LogName": "ACOK - Fix Scoby Shop MoveEntries",
+      "Action": "EditData",
+      "Target": "Data/Shops",
+      "TargetField": [ "SeedShop", "Items" ],
+      "MoveEntries": [
+        {
+          "Id": "ACOK_Mushroom_Dishes",
+          "BeforeId": "(O)245"
+        }
+      ]
+    }
+  ]
+}

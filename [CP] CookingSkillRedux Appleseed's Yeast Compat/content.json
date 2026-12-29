@@ -1,0 +1,108 @@
+{
+  "Format": "2.4.0",
+  "Changes": [
+    {
+      "LogName": "Disable Cooking Skill Yeast",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "Entries": {
+        "moonslime.Cooking.yeast": null
+      }
+    },
+    {
+      "LogName": "Update Yeast Incubator Description",
+      "Action": "EditData",
+      "Target": "Data/BigCraftables",
+      "Fields": {
+        "moonslime.Cooking.oven": {
+          "Description": "{{i18n:moonslime.Cooking.oven.description}}"
+        }
+      }
+    },
+    {
+      "LogName": "Replace and Balance Yeast Incubator Outputs",
+      "Action": "EditData",
+      "Target": "Data/Machines",
+      "TargetField": [ "(BC)moonslime.Cooking.oven", "OutputRules" ],
+      "Entries": {
+        "EFANDF.YeastStarter": {
+          "Id": "EFANDF.YeastStarter",
+          "Triggers": [
+            {
+              "Id": "ItemPlacedInMachine_Yeast",
+              "Trigger": "ItemPlacedInMachine",
+              "RequiredItemId": "(O)EFANDF.YeastGrains",
+              "RequiredCount": 1
+            }
+          ],
+          "UseFirstValidOutput": true,
+          "OutputItem": [
+            {
+              "Id": "EFANDF.YeastStarter",
+              "ItemId": "(O)EFANDF.YeastGrains",
+              "MinStack": 4,
+              "MaxStack": 6,
+              "CopyQuality": true,
+              "CustomData": {
+                "selph.ExtraMachineConfig.RequirementId.1": "(O)246",
+                "selph.ExtraMachineConfig.RequirementCount.1": 2
+              }
+            }
+          ],
+          "MinutesUntilReady": 600
+        },
+        "Default": {
+          "Id": "Default",
+          "Triggers": [
+            {
+              "Id": "ItemPlacedInMachine",
+              "Trigger": "ItemPlacedInMachine",
+              "RequiredItemId": "(O)246",
+              "RequiredCount": 2
+            }
+          ],
+          "UseFirstValidOutput": true,
+          "OutputItem": [
+            {
+              "CustomData": null,
+              "OutputMethod": null,
+              "CopyColor": false,
+              "CopyPrice": false,
+              "CopyQuality": true,
+              "PreserveType": null,
+              "PreserveId": null,
+              "IncrementMachineParentSheetIndex": 0,
+              "PriceModifiers": null,
+              "PriceModifierMode": "Stack",
+              "Condition": null,
+              "Id": "Default",
+              "ItemId": "(O)EFANDF.YeastGrains",
+              "RandomItemId": null,
+              "MaxItems": null,
+              "MinStack": 3,
+              "MaxStack": 5,
+              "Quality": -1,
+              "ObjectInternalName": null,
+              "ObjectDisplayName": null,
+              "ToolUpgradeLevel": -1,
+              "IsRecipe": false,
+              "StackModifiers": null,
+              "StackModifierMode": "Stack",
+              "QualityModifiers": null,
+              "QualityModifierMode": "Stack",
+              "ModData": null,
+              "PerItemCondition": null
+            }
+          ],
+          "MinutesUntilReady": 1200
+        }
+      },
+      "MoveEntries": [
+        {
+          "Id": "EFANDF.YeastStarter",
+          "BeforeId": "Default"
+        }
+      ]
+    }
+  ]
+}

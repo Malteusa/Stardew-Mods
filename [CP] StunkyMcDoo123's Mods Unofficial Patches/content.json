@@ -1,0 +1,33 @@
+{
+  "Format": "2.0.0",
+  "Changes": [
+    {
+      "Action": "Include",
+      "FromFile": "data/ACOK.json",
+      "When": {
+        "HasMod|contains=StunkyMcDoo.ACOK.CP": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "data/FSTS.json",
+      "When": {
+        "HasMod|contains=StunkyMcDoo.FromSourceToSea.cp": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "data/GOF.json",
+      "When": {
+        "HasMod|contains=StunkyMcDoo.GrapesofFerngill.CP": true
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "data/MAAM.json",
+      "When": {
+        "HasMod|contains=StunkyMcDoo.MuchAdoAboutMushrooms.cp": true
+      }
+    }
+  ]
+}

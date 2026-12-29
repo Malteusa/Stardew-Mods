@@ -1,0 +1,24 @@
+{
+  "Name": "[CP] CookingSkillRedux Appleseed's Yeast Compat",
+  "Author": "malts",
+  "Version": "1.0.0",
+  "Description": "Disables Cooking Skill's yeast and replaces it with Appleseed's Extra Forage and Fermentation Yeast Grains, balancing the Yeast Incubator.",
+  "UniqueID": "malts.YACS.EFANDF.YeastCompat",
+  "ContentPackFor": {
+    "UniqueID": "Pathoschild.ContentPatcher"
+  },
+  "Dependencies": [
+    {
+      "UniqueID": "moonslime.CookingSkill.CP",
+      "IsRequired": true
+    },
+    {
+      "UniqueID": "appleseed.EFANDF",
+      "IsRequired": true
+    },
+    {
+      "UniqueID": "selph.ExtraMachineConfig",
+      "IsRequired": true
+    }
+  ]
+}
