@@ -1,0 +1,24 @@
+{
+	"Name": "[CP] Walk to the Desert Redux - Unofficial Patch",
+	"Author": "malts",
+	"Version": "1.0.0",
+	"Description": "Fixes 1.6 porting bugs in Walk to the Desert Redux, including Pickled Pete's store/schedule, broken event preconditions, dangling gift tastes, and leftover quests.",
+	"UniqueID": "malts.CP.WalkToDesertPatch",
+	"MinimumApiVersion": "4.0.7",
+	"MinimumGameVersion": "1.6.4",
+	"ContentPackFor": {
+		"UniqueID": "Pathoschild.ContentPatcher"
+	},
+	"Dependencies": [
+		{
+			"UniqueID": "Pathoschild.ContentPatcher",
+			"MinimumVersion": "2.0.4",
+			"IsRequired": true
+		},
+		{
+			"UniqueID": "Tarniyar.CP.WalkToDesert",
+			"MinimumVersion": "1.3.3",
+			"IsRequired": true
+		}
+	]
+}

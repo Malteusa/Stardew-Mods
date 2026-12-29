@@ -1,0 +1,159 @@
+{
+	"Format": "2.0.0",
+	"Changes": [
+		{
+			"LogName": "Fix Pickled Pete's schedule target and explicitly define all seasons (arrives before 20:00 open).",
+			"Action": "EditData",
+			"Target": "Characters/schedules/PickledPete",
+			"Entries": {
+				"spring": "610 Tarniyar.CP.WalkToDesert_Pete_Hidden 7 5 2/1950 Tarniyar.CP.WalkToDesert_Ghost_Shop 2 4 2/2430 Tarniyar.CP.WalkToDesert_Ghost_Town 42 11 0",
+				"summer": "610 Tarniyar.CP.WalkToDesert_Pete_Hidden 7 5 2/1950 Tarniyar.CP.WalkToDesert_Ghost_Shop 2 4 2/2430 Tarniyar.CP.WalkToDesert_Ghost_Town 42 11 0",
+				"fall": "610 Tarniyar.CP.WalkToDesert_Pete_Hidden 7 5 2/1950 Tarniyar.CP.WalkToDesert_Ghost_Shop 2 4 2/2430 Tarniyar.CP.WalkToDesert_Ghost_Town 42 11 0",
+				"winter": "610 Tarniyar.CP.WalkToDesert_Pete_Hidden 7 5 2/1950 Tarniyar.CP.WalkToDesert_Ghost_Shop 2 4 2/2430 Tarniyar.CP.WalkToDesert_Ghost_Town 42 11 0"
+			}
+		},
+		{
+			"LogName": "Fix Ghost Shop counter OpenShop action so Data/Shops controls hours and closed messages cleanly.",
+			"Action": "EditMap",
+			"Target": "Maps/Tarniyar.CP.WalkToDesert_Ghost_Shop",
+			"MapTiles": [
+				{
+					"Position": { "X": 2, "Y": 5 },
+					"Layer": "Buildings",
+					"SetProperties": {
+						"Action": "OpenShop Tarniyar.CP.WalkToDesert_WTDRGhostShop"
+					}
+				}
+			]
+		},
+		{
+			"LogName": "Fix Ghost Shop owner hours (20:00-24:20) and qualify TradeItemId.",
+			"Action": "EditData",
+			"Target": "Data/Shops",
+			"Entries": {
+				"Tarniyar.CP.WalkToDesert_WTDRGhostShop": {
+					"Owners": [
+						{
+							"Condition": "!TIME 2000 2420",
+							"Portrait": null,
+							"Dialogues": null,
+							"ClosedMessage": "{{i18n:Shops.WTDRShop.Closed}}",
+							"Id": "Tarniyar.CP.WalkToDesert_WTDRShop_Closed",
+							"Name": "None"
+						},
+						{
+							"Condition": "TIME 2000 2420",
+							"Dialogues": [
+								{
+									"Id": "Tarniyar.CP.WalkToDesert_Rainy",
+									"Condition": "WEATHER Tarniyar.CP.WalkToDesert_Ghost_Town Rain",
+									"Dialogue": "{{i18n:Shops.WTDRShop.Dialogue.Rainy}}"
+								},
+								{
+									"Id": "Tarniyar.CP.WalkToDesert_Default",
+									"Dialogue": "{{i18n:Shops.WTDRShop.Dialogue}}"
+								}
+							],
+							"ClosedMessage": null,
+							"Id": "Tarniyar.CP.WalkToDesert_WTDRShop_Open",
+							"Name": "PickledPete"
+						}
+					],
+					"Items": [
+						{
+							"Id": "Tarniyar.CP.WalkToDesert_Eerie_Plant_Seeds",
+							"ItemId": "(O)Tarniyar.CP.WalkToDesert_Eerie_Plant_Seeds",
+							"Price": 0,
+							"TradeItemId": "(O)Tarniyar.CP.WalkToDesert_Old_Coin",
+							"TradeItemAmount": 1,
+							"AvailableStock": 10
+						},
+						{
+							"Id": "Tarniyar.CP.WalkToDesert_Old_Coin",
+							"ItemId": "(O)Tarniyar.CP.WalkToDesert_Old_Coin",
+							"Price": 120,
+							"AvailableStock": 1
+						}
+					],
+					"SalableItemTags": [
+						"category_seeds",
+						"category_flowers",
+						"category_greens"
+					]
+				}
+			}
+		},
+		{
+			"LogName": "Replace invalid 'XOR' music cue in Pickled Pete's intro event.",
+			"Action": "EditData",
+			"Target": "Data/Events/Tarniyar.CP.WalkToDesert_Ghost_Shop",
+			"Fields": {
+				"13730004/t 2000 2600": {
+					"0": "echos"
+				}
+			}
+		},
+		{
+			"LogName": "Fix SandyHouse event 67 override, malformed /l precondition on 13730001, and deprecated [184] item ID.",
+			"Action": "EditData",
+			"Target": "Data/Events/SandyHouse",
+			"Entries": {
+				"67": null,
+				"13730001/l ccVault l jojaVault/k 67": null,
+				"13730001/l ccVault jojaVault/k 67": "none/4 5/farmer 4 9 0 Sandy 2 5 2/skippable/move farmer 0 -2 0/emote Sandy 8/speak Sandy \"{{i18n:Events.13730001.1}}\"/speed Sandy 4/move Sandy 2 0 2/speed Sandy 4/move Sandy 0 1 2/emote Sandy 16/speak Sandy \"{{i18n:Events.13730001.2}}\"/emote Sandy 16/speed Sandy 4/move Sandy 0 -1 0/speed Sandy 4/move Sandy -2 0 2/speed Sandy 4/move Sandy 2 0 1/speed Sandy 4/move Sandy 0 1 2/speak Sandy \"{{i18n:Events.13730001.3}}\"/emote Sandy 32/end dialogue Sandy \"{{i18n:Events.13730001.4}}\""
+			}
+		},
+		{
+			"LogName": "Fix artifact category on Old Coin and Giant Old Coin.",
+			"Action": "EditData",
+			"Target": "Data/Objects",
+			"Fields": {
+				"Tarniyar.CP.WalkToDesert_Giant_Old_Coin": {
+					"Category": 0
+				},
+				"Tarniyar.CP.WalkToDesert_Old_Coin": {
+					"Category": 0
+				}
+			}
+		},
+		{
+			"LogName": "Qualify HarvestItemId and normalize Texture path on Eerie Plant crop.",
+			"Action": "EditData",
+			"Target": "Data/Crops",
+			"Fields": {
+				"Tarniyar.CP.WalkToDesert_Eerie_Plant_Seeds": {
+					"HarvestItemId": "(O)Tarniyar.CP.WalkToDesert_Ghost_Berry",
+					"Texture": "Mods/Tarniyar.CP.WalkToDesert/Crops"
+				}
+			}
+		},
+		{
+			"LogName": "Remove non-existent Ghostly_Wine item from Leah's loved gifts.",
+			"Action": "EditData",
+			"Target": "Data/NPCGiftTastes",
+			"TextOperations": [
+				{
+					"Operation": "RemoveDelimited",
+					"Target": [ "Fields", "Leah", 1 ],
+					"Search": "Tarniyar.CP.WalkToDesert_Ghostly_Wine",
+					"Delimiter": " "
+				}
+			]
+		},
+		{
+			"LogName": "Qualify Ghost Berry ID in quest 1373001 and remove broken Hephaestus leftover quests.",
+			"Action": "EditData",
+			"Target": "Data/Quests",
+			"Fields": {
+				"1373001": {
+					"4": "Wizard (O)Tarniyar.CP.WalkToDesert_Ghost_Berry"
+				}
+			},
+			"Entries": {
+				"1373002": null,
+				"1373003": null,
+				"1373004": null
+			}
+		}
+	]
+}
