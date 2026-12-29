@@ -1,0 +1,54 @@
+{
+    "Changes": [
+        {
+            "LogName": "Update Grains Overhull cooking recipes to use Cornucopia items",
+            "Action": "EditData",
+            "Target": "Data/CookingRecipes",
+            "Entries": {
+                "slimerrain.grainsoverhullcp_Blueberry_Oatmeal": "slimerrain.grainsoverhullcp_Rolled_Oats 2 258 1 724 1 -6 1/6 9/slimerrain.grainsoverhullcp_Blueberry_Oatmeal 1/null/{{i18n:BlueberryOatmeal.displayname}}",
+                "slimerrain.grainsoverhullcp_Trail_Mix": "262 1 Cornucopia_Oats 1 slimerrain.grainsoverhullcp_Pearl_Barley 1 DriedFruit 1/6 9/slimerrain.grainsoverhullcp_Trail_Mix 1/null/{{i18n:TrailMix.displayname}}",
+                "slimerrain.grainsoverhullcp_Galette": "Cornucopia_BuckwheatFlour 1 -5 1 247 1 424 1/6 9/slimerrain.grainsoverhullcp_Galette 1/null/{{i18n:Galette.displayname}}",
+                "slimerrain.grainsoverhullcp_Buckwheat_Waffles": "Cornucopia_BuckwheatFlour 1 -5 1 -6 1 724 1/6 9/slimerrain.grainsoverhullcp_Buckwheat_Waffles 1/null/{{i18n:BuckwheatWaffles.displayname}}"
+            }
+        },
+        {
+            "LogName": "Ensure Saloon sells Cornucopia-updated recipes and fix Blueberry Oatmeal condition",
+            "Action": "EditData",
+            "Target": "Data/Shops",
+            "TargetField": [
+                "Saloon",
+                "Items"
+            ],
+            "Entries": {
+                "slimerrain.grainsoverhullcp_Trail_Mix": {
+                    "Condition": "DAY_OF_WEEK Tuesday, !PLAYER_HAS_COOKING_RECIPE Current slimerrain.grainsoverhullcp_Trail_Mix",
+                    "Id": "slimerrain.grainsoverhullcp_Trail_Mix",
+                    "ItemId": "slimerrain.grainsoverhullcp_Trail_Mix",
+                    "Price": 1700,
+                    "IsRecipe": true
+                },
+                "slimerrain.grainsoverhullcp_Galette": {
+                    "Condition": "DAY_OF_WEEK Wednesday, !PLAYER_HAS_COOKING_RECIPE Current slimerrain.grainsoverhullcp_Galette",
+                    "Id": "slimerrain.grainsoverhullcp_Galette",
+                    "ItemId": "slimerrain.grainsoverhullcp_Galette",
+                    "Price": 1700,
+                    "IsRecipe": true
+                },
+                "slimerrain.grainsoverhullcp_Buckwheat_Waffles": {
+                    "Condition": "DAY_OF_WEEK Wednesday, !PLAYER_HAS_COOKING_RECIPE Current slimerrain.grainsoverhullcp_Buckwheat_Waffles",
+                    "Id": "slimerrain.grainsoverhullcp_Buckwheat_Waffles",
+                    "ItemId": "slimerrain.grainsoverhullcp_Buckwheat_Waffles",
+                    "Price": 1325,
+                    "IsRecipe": true
+                },
+                "slimerrain.grainsoverhullcp_Blueberry_Oatmeal": {
+                    "Condition": "DAY_OF_WEEK Friday, !PLAYER_HAS_COOKING_RECIPE Current slimerrain.grainsoverhullcp_Blueberry_Oatmeal",
+                    "Id": "slimerrain.grainsoverhullcp_Blueberry_Oatmeal",
+                    "ItemId": "slimerrain.grainsoverhullcp_Blueberry_Oatmeal",
+                    "Price": 1500,
+                    "IsRecipe": true
+                }
+            }
+        }
+    ]
+}

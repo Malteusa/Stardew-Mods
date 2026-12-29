@@ -1,0 +1,25 @@
+{
+    "Name": "[CP] Grains Overhull - Cornucopia Patch",
+    "Author": "malts",
+    "Description": "Completely removes Grains Overhull crops and items that conflict with Cornucopia, updates recipes/machines to use Cornucopia equivalents, and fixes minor bugs.",
+    "Version": "1.0.0",
+    "MinimumApiVersion": "4.0.0",
+    "UniqueID": "malts.grainsoverhullcornucopiapatch",
+    "ContentPackFor": {
+        "UniqueID": "Pathoschild.ContentPatcher"
+    },
+    "Dependencies": [
+        {
+            "UniqueID": "slimerrain.grainsoverhullcp",
+            "IsRequired": true
+        },
+        {
+            "UniqueID": "Cornucopia.MoreCrops",
+            "IsRequired": true
+        },
+        {
+            "UniqueID": "spacechase0.SpaceCore",
+            "IsRequired": false
+        }
+    ]
+}

@@ -1,0 +1,53 @@
+{
+    "Changes": [
+        {
+            "LogName": "Remove conflicting Grains Overhull objects",
+            "Action": "EditData",
+            "Target": "Data/Objects",
+            "Entries": {
+                "slimerrain.grainsoverhullcp_Barley": null,
+                "slimerrain.grainsoverhullcp_Barley_Seeds": null,
+                "slimerrain.grainsoverhullcp_Buckwheat": null,
+                "slimerrain.grainsoverhullcp_Buckwheat_Seeds": null,
+                "slimerrain.grainsoverhullcp_Buckwheat_Flour": null,
+                "slimerrain.grainsoverhullcp_Oat": null,
+                "slimerrain.grainsoverhullcp_Oat_Seeds": null
+            }
+        },
+        {
+            "LogName": "Remove conflicting Grains Overhull crops",
+            "Action": "EditData",
+            "Target": "Data/Crops",
+            "Entries": {
+                "slimerrain.grainsoverhullcp_Barley_Seeds": null,
+                "slimerrain.grainsoverhullcp_Buckwheat_Seeds": null,
+                "slimerrain.grainsoverhullcp_Oat_Seeds": null
+            }
+        },
+        {
+            "LogName": "Remove conflicting SpaceCore crop extension data",
+            "Action": "EditData",
+            "Target": "spacechase0.SpaceCore/CropExtensionData",
+            "When": {
+                "HasMod |contains=spacechase0.SpaceCore": true
+            },
+            "Entries": {
+                "slimerrain.grainsoverhullcp_Buckwheat_Seeds": null
+            }
+        },
+        {
+            "LogName": "Remove conflicting Grains Overhull seeds from Pierre's SeedShop",
+            "Action": "EditData",
+            "Target": "Data/Shops",
+            "TargetField": [
+                "SeedShop",
+                "Items"
+            ],
+            "Entries": {
+                "slimerrain.grainsoverhullcp_Barley_Seeds": null,
+                "slimerrain.grainsoverhullcp_Buckwheat_Seeds": null,
+                "slimerrain.grainsoverhullcp_Oat_Seeds_Spring": null
+            }
+        }
+    ]
+}

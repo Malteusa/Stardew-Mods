@@ -1,0 +1,123 @@
+{
+    "Changes": [
+        {
+            "LogName": "Update Mill conversions for Cornucopia Barley/Oats and remove duplicate Buckwheat Flour",
+            "Action": "EditData",
+            "Target": "Data/Buildings",
+            "TargetField": [
+                "Mill",
+                "ItemConversions"
+            ],
+            "Entries": {
+                "slimerrain.grainsoverhullcp_Buckwheat_Flour": null,
+                "slimerrain.grainsoverhullcp_Pearl_Barley": {
+                    "Id": "slimerrain.grainsoverhullcp_Pearl_Barley",
+                    "SourceChest": "Input",
+                    "DestinationChest": "Output",
+                    "RequiredTags": [
+                        "barley_item"
+                    ],
+                    "ProducedItems": [
+                        {
+                            "ItemId": "(O)slimerrain.grainsoverhullcp_Pearl_Barley"
+                        }
+                    ],
+                    "MaxDailyConversions": -1
+                },
+                "slimerrain.grainsoverhullcp_Rolled_Oats": {
+                    "Id": "slimerrain.grainsoverhullcp_Rolled_Oats",
+                    "SourceChest": "Input",
+                    "DestinationChest": "Output",
+                    "RequiredTags": [
+                        "oat_item"
+                    ],
+                    "ProducedItems": [
+                        {
+                            "ItemId": "(O)slimerrain.grainsoverhullcp_Rolled_Oats"
+                        }
+                    ],
+                    "MaxDailyConversions": -1
+                }
+            },
+            "MoveEntries": [
+                {
+                    "ID": "slimerrain.grainsoverhullcp_Pearl_Barley",
+                    "ToPosition": "Top"
+                },
+                {
+                    "ID": "slimerrain.grainsoverhullcp_Rolled_Oats",
+                    "ToPosition": "Top"
+                }
+            ]
+        },
+        {
+            "LogName": "Remove Grains Overhull Barley rule from Keg",
+            "Action": "EditData",
+            "Target": "Data/Machines",
+            "TargetField": [
+                "(BC)12",
+                "OutputRules"
+            ],
+            "Entries": {
+                "slimerrain.grainsoverhullcp_Barley": null
+            }
+        },
+        {
+            "LogName": "Use Cornucopia Oats rule for Overnight Oats in Preserves Jar",
+            "Action": "EditData",
+            "Target": "Data/Machines",
+            "TargetField": [
+                "(BC)15",
+                "OutputRules"
+            ],
+            "Entries": {
+                "slimerrain.grainsoverhullcp_Overnight_Oats": null,
+                "slimerrain.grainsoverhullcp_Cornucopia_Overnight_Oats": {
+                    "Id": "slimerrain.grainsoverhullcp_Cornucopia_Overnight_Oats",
+                    "Triggers": [
+                        {
+                            "Id": "ItemPlacedInMachine_CornucopiaOats",
+                            "Trigger": "ItemPlacedInMachine",
+                            "RequiredItemId": "(O)Cornucopia_Oats",
+                            "RequiredTags": null,
+                            "RequiredCount": 1,
+                            "Condition": null
+                        },
+                        {
+                            "Id": "ItemPlacedInMachine_OatTag",
+                            "Trigger": "ItemPlacedInMachine",
+                            "RequiredItemId": null,
+                            "RequiredTags": [
+                                "oat_item"
+                            ],
+                            "RequiredCount": 1,
+                            "Condition": null
+                        }
+                    ],
+                    "OutputItem": [
+                        {
+                            "Id": "slimerrain.grainsoverhullcp_Cornucopia_Overnight_Oats",
+                            "ItemId": "(O)slimerrain.grainsoverhullcp_Overnight_Oats",
+                            "MinStack": 1,
+                            "CopyQuality": true,
+                            "CopyPrice": true,
+                            "PriceModifiers": [
+                                {
+                                    "Modification": "Multiply",
+                                    "Amount": 1.25
+                                }
+                            ]
+                        }
+                    ],
+                    "MinutesUntilReady": 1600
+                }
+            },
+            "MoveEntries": [
+                {
+                    "ID": "slimerrain.grainsoverhullcp_Cornucopia_Overnight_Oats",
+                    "ToPosition": "Top"
+                }
+            ]
+        }
+    ]
+}

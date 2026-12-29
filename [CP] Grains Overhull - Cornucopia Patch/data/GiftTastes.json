@@ -1,0 +1,122 @@
+{
+    "Changes": [
+        {
+            "LogName": "Remove deleted Grains Overhull items from NPC Gift Tastes and fix Jodi typo",
+            "Action": "EditData",
+            "Target": "Data/NPCGiftTastes",
+            "TextOperations": [
+                { "Operation": "RemoveDelimited", "Target": ["Entries", "Universal_Neutral"], "Search": "slimerrain.grainsoverhullcp_Oat", "Delimiter": " " },
+                { "Operation": "RemoveDelimited", "Target": ["Entries", "Universal_Neutral"], "Search": "slimerrain.grainsoverhullcp_Barley", "Delimiter": " " },
+                { "Operation": "RemoveDelimited", "Target": ["Entries", "Universal_Neutral"], "Search": "slimerrain.grainsoverhullcp_Buckwheat", "Delimiter": " " },
+                { "Operation": "RemoveDelimited", "Target": ["Entries", "Universal_Neutral"], "Search": "slimerrain.grainsoverhullcp_Buckwheat_Flour", "Delimiter": " " },
+
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Abigail", "5"], "Search": "slimerrain.grainsoverhullcp_Barley", "Delimiter": " " },
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Abigail", "5"], "Search": "slimerrain.grainsoverhullcp_Buckwheat", "Delimiter": " " },
+
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Emily", "3"], "Search": "slimerrain.grainsoverhullcp_Barley", "Delimiter": " " },
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Emily", "3"], "Search": "slimerrain.grainsoverhullcp_Buckwheat", "Delimiter": " " },
+
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Haley", "3"], "Search": "slimerrain.grainsoverhullcp_Buckwheat", "Delimiter": " " },
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Haley", "7"], "Search": "slimerrain.grainsoverhullcp_Barley", "Delimiter": " " },
+
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Leah", "3"], "Search": "slimerrain.grainsoverhullcp_Barley", "Delimiter": " " },
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Leah", "3"], "Search": "slimerrain.grainsoverhullcp_Buckwheat", "Delimiter": " " },
+
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Maru", "5"], "Search": "slimerrain.grainsoverhullcp_Barley", "Delimiter": " " },
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Maru", "5"], "Search": "slimerrain.grainsoverhullcp_Buckwheat", "Delimiter": " " },
+
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Penny", "3"], "Search": "slimerrain.grainsoverhullcp_Buckwheat", "Delimiter": " " },
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Penny", "5"], "Search": "slimerrain.grainsoverhullcp_Barley", "Delimiter": " " },
+
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Alex", "3"], "Search": "slimerrain.grainsoverhullcp_Barley", "Delimiter": " " },
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Alex", "3"], "Search": "slimerrain.grainsoverhullcp_Buckwheat", "Delimiter": " " },
+
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Elliott", "1"], "Search": "slimerrain.grainsoverhullcp_Buckwheat", "Delimiter": " " },
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Elliott", "3"], "Search": "slimerrain.grainsoverhullcp_Barley", "Delimiter": " " },
+
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Harvey", "1"], "Search": "slimerrain.grainsoverhullcp_Barley", "Delimiter": " " },
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Harvey", "3"], "Search": "slimerrain.grainsoverhullcp_Buckwheat", "Delimiter": " " },
+
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Sam", "5"], "Search": "slimerrain.grainsoverhullcp_Barley", "Delimiter": " " },
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Sam", "5"], "Search": "slimerrain.grainsoverhullcp_Buckwheat", "Delimiter": " " },
+
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Sebastian", "7"], "Search": "slimerrain.grainsoverhullcp_Barley", "Delimiter": " " },
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Sebastian", "7"], "Search": "slimerrain.grainsoverhullcp_Buckwheat", "Delimiter": " " },
+
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Shane", "3"], "Search": "slimerrain.grainsoverhullcp_Barley", "Delimiter": " " },
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Shane", "3"], "Search": "slimerrain.grainsoverhullcp_Buckwheat", "Delimiter": " " },
+
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Caroline", "5"], "Search": "slimerrain.grainsoverhullcp_Barley", "Delimiter": " " },
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Caroline", "5"], "Search": "slimerrain.grainsoverhullcp_Buckwheat", "Delimiter": " " },
+
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Clint", "5"], "Search": "slimerrain.grainsoverhullcp_Barley", "Delimiter": " " },
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Clint", "5"], "Search": "slimerrain.grainsoverhullcp_Buckwheat", "Delimiter": " " },
+
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Demetrius", "1"], "Search": "slimerrain.grainsoverhullcp_Barley", "Delimiter": " " },
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Demetrius", "1"], "Search": "slimerrain.grainsoverhullcp_Buckwheat", "Delimiter": " " },
+
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Dwarf", "5"], "Search": "slimerrain.grainsoverhullcp_Barley", "Delimiter": " " },
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Dwarf", "5"], "Search": "slimerrain.grainsoverhullcp_Buckwheat", "Delimiter": " " },
+
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Evelyn", "5"], "Search": "slimerrain.grainsoverhullcp_Barley", "Delimiter": " " },
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Evelyn", "5"], "Search": "slimerrain.grainsoverhullcp_Buckwheat", "Delimiter": " " },
+
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "George", "3"], "Search": "slimerrain.grainsoverhullcp_Oat", "Delimiter": " " },
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "George", "5"], "Search": "slimerrain.grainsoverhullcp_Barley", "Delimiter": " " },
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "George", "5"], "Search": "slimerrain.grainsoverhullcp_Buckwheat", "Delimiter": " " },
+
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Gus", "5"], "Search": "slimerrain.grainsoverhullcp_Barley", "Delimiter": " " },
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Gus", "5"], "Search": "slimerrain.grainsoverhullcp_Buckwheat", "Delimiter": " " },
+
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Jas", "7"], "Search": "slimerrain.grainsoverhullcp_Barley", "Delimiter": " " },
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Jas", "7"], "Search": "slimerrain.grainsoverhullcp_Buckwheat", "Delimiter": " " },
+
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Jodi", "5"], "Search": "slimerrain.grainsoverhullcp_Barley", "Delimiter": " " },
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Jodi", "5"], "Search": "slimerrain.grainsoverhullcp_Buckwheat", "Delimiter": " " },
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Jodi", "5"], "Search": "slimerrain.grainsoverhullcp_Oat", "Delimiter": " " },
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Jodi", "5"], "Search": "slimerrain.grainsoverhullcp_Sorghum,", "Delimiter": " " },
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Jodi", "5"], "Search": "slimerrain.grainsoverhullcp_Buckwheat_Waffles,", "Delimiter": " " },
+                { "Operation": "Append", "Target": ["Fields", "Jodi", "5"], "Value": "slimerrain.grainsoverhullcp_Sorghum slimerrain.grainsoverhullcp_Buckwheat_Waffles", "Delimiter": " " },
+
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Kent", "5"], "Search": "slimerrain.grainsoverhullcp_Barley", "Delimiter": " " },
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Kent", "5"], "Search": "slimerrain.grainsoverhullcp_Buckwheat", "Delimiter": " " },
+
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Krobus", "5"], "Search": "slimerrain.grainsoverhullcp_Barley", "Delimiter": " " },
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Krobus", "5"], "Search": "slimerrain.grainsoverhullcp_Buckwheat", "Delimiter": " " },
+
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Leo", "3"], "Search": "slimerrain.grainsoverhullcp_Barley", "Delimiter": " " },
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Leo", "3"], "Search": "slimerrain.grainsoverhullcp_Buckwheat", "Delimiter": " " },
+
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Lewis", "5"], "Search": "slimerrain.grainsoverhullcp_Barley", "Delimiter": " " },
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Lewis", "5"], "Search": "slimerrain.grainsoverhullcp_Buckwheat", "Delimiter": " " },
+
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Linus", "3"], "Search": "slimerrain.grainsoverhullcp_Barley", "Delimiter": " " },
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Linus", "3"], "Search": "slimerrain.grainsoverhullcp_Buckwheat", "Delimiter": " " },
+
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Marnie", "3"], "Search": "slimerrain.grainsoverhullcp_Barley", "Delimiter": " " },
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Marnie", "3"], "Search": "slimerrain.grainsoverhullcp_Buckwheat", "Delimiter": " " },
+
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Pam", "7"], "Search": "slimerrain.grainsoverhullcp_Barley", "Delimiter": " " },
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Pam", "7"], "Search": "slimerrain.grainsoverhullcp_Buckwheat", "Delimiter": " " },
+
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Pierre", "7"], "Search": "slimerrain.grainsoverhullcp_Barley", "Delimiter": " " },
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Pierre", "7"], "Search": "slimerrain.grainsoverhullcp_Buckwheat", "Delimiter": " " },
+
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Robin", "5"], "Search": "slimerrain.grainsoverhullcp_Barley", "Delimiter": " " },
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Robin", "5"], "Search": "slimerrain.grainsoverhullcp_Buckwheat", "Delimiter": " " },
+
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Sandy", "3"], "Search": "slimerrain.grainsoverhullcp_Barley", "Delimiter": " " },
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Sandy", "3"], "Search": "slimerrain.grainsoverhullcp_Buckwheat", "Delimiter": " " },
+
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Vincent", "7"], "Search": "slimerrain.grainsoverhullcp_Barley", "Delimiter": " " },
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Vincent", "7"], "Search": "slimerrain.grainsoverhullcp_Buckwheat", "Delimiter": " " },
+
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Willy", "3"], "Search": "slimerrain.grainsoverhullcp_Barley", "Delimiter": " " },
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Willy", "5"], "Search": "slimerrain.grainsoverhullcp_Buckwheat", "Delimiter": " " },
+
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Wizard", "5"], "Search": "slimerrain.grainsoverhullcp_Buckwheat", "Delimiter": " " },
+                { "Operation": "RemoveDelimited", "Target": ["Fields", "Wizard", "7"], "Search": "slimerrain.grainsoverhullcp_Barley", "Delimiter": " " }
+            ]
+        }
+    ]
+}

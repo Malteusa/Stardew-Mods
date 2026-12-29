@@ -1,0 +1,25 @@
+{
+    "Format": "2.0.0",
+    "Changes": [
+        {
+            "LogName": "Remove conflicting Grains Overhull objects, crops, and shop entries",
+            "Action": "Include",
+            "FromFile": "data/Removals.json"
+        },
+        {
+            "LogName": "Update Mill and Machine rules for Cornucopia grains",
+            "Action": "Include",
+            "FromFile": "data/MachinesAndMill.json"
+        },
+        {
+            "LogName": "Update Cooking Recipes and Saloon shop entries",
+            "Action": "Include",
+            "FromFile": "data/RecipesAndSaloon.json"
+        },
+        {
+            "LogName": "Clean up and fix NPC Gift Tastes",
+            "Action": "Include",
+            "FromFile": "data/GiftTastes.json"
+        }
+    ]
+}
