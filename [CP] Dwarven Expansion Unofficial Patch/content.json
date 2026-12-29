@@ -1,0 +1,104 @@
+{
+    "Format": "2.4.0",
+    "ConfigSchema": {
+        "EnableRadioactiveTransmutationRecipes": {
+            "AllowValues": "true, false",
+            "Default": "true"
+        }
+    },
+    "Changes": [
+        {
+            "LogName": "Fix Marlon's shop SalableItemTags for Crab Eggs",
+            "Action": "EditData",
+            "Target": "Data/Shops",
+            "TargetField": [
+                "AdventureShop",
+                "SalableItemTags"
+            ],
+            "Entries": {
+                "#-1": "mytigio.dwarven_expansion_CrabEgg"
+            }
+        },
+        {
+            "LogName": "Fix Dwarf's shop PerItemCondition for Basic Cooking Recipes",
+            "Action": "EditData",
+            "Target": "Data/Shops",
+            "TargetField": [
+                "Dwarf",
+                "Items"
+            ],
+            "Fields": {
+                "mytigio.dwarven_expansion_BasicCookingRecipes": {
+                    "PerItemCondition": "ITEM_CONTEXT_TAG Target mytigio.dwarven_expansion_basic_dwarven_cuisine_purchasable_recipe, ANY \"ITEM_ID Target (O)mytigio.dwarven_expansion_Food_RockCrabSalad, !PLAYER_HAS_COOKING_RECIPE Current Rock Crab Salad\" \"ITEM_ID Target (O)mytigio.dwarven_expansion_Food_RoastedCaveFish, !PLAYER_HAS_COOKING_RECIPE Current Roasted Cave Fish\" \"ITEM_ID Target (O)mytigio.dwarven_expansion_Food_CaveSoup, !PLAYER_HAS_COOKING_RECIPE Current Cave Soup\" \"ITEM_ID Target (O)mytigio.dwarven_expansion_Food_MeatyStew, !PLAYER_HAS_COOKING_RECIPE Current Meaty Stew\" \"ITEM_ID Target (O)mytigio.dwarven_expansion_Food_BugMeatStew, !PLAYER_HAS_COOKING_RECIPE Current Bug Meat Stew\" \"ITEM_ID Target (O)mytigio.dwarven_expansion_Food_MidnightSoup, !PLAYER_HAS_COOKING_RECIPE Current Midnight Soup\" \"ITEM_ID Target (O)mytigio.dwarven_expansion_Food_VoidBerrySalad, !PLAYER_HAS_COOKING_RECIPE Current Void Berry Salad\""
+                }
+            }
+        },
+        {
+            "LogName": "Fix Dwarf's shop PerItemCondition for Fine Cooking Recipes",
+            "Action": "EditData",
+            "Target": "Data/Shops",
+            "TargetField": [
+                "Dwarf",
+                "Items"
+            ],
+            "Fields": {
+                "mytigio.dwarven_expansion_FineCookingRecipes": {
+                    "PerItemCondition": "ITEM_CONTEXT_TAG Target mytigio.dwarven_expansion_fine_dwarven_cuisine_purchasable_recipe, ANY \"ITEM_ID Target (O)mytigio.dwarven_expansion_Food_SunshineStew, !PLAYER_HAS_COOKING_RECIPE Current Sunshine Stew\" \"ITEM_ID Target (O)mytigio.dwarven_expansion_Food_StonefishSuprise, !PLAYER_HAS_COOKING_RECIPE Current Stonefish Suprise\" \"ITEM_ID Target (O)mytigio.dwarven_expansion_Food_ShadowedStew, !PLAYER_HAS_COOKING_RECIPE Current Shadowed Stew\" \"ITEM_ID Target (O)mytigio.dwarven_expansion_Food_LavaEelPie, !PLAYER_HAS_COOKING_RECIPE Current Lava Eel Pie\" \"ITEM_ID Target (O)mytigio.dwarven_expansion_Food_IcePipSoup, !PLAYER_HAS_COOKING_RECIPE Current Ice Pip Soup\" \"ITEM_ID Target (O)mytigio.dwarven_expansion_Food_CaveChowder, !PLAYER_HAS_COOKING_RECIPE Current Cave Chowder\" \"ITEM_ID Target (O)mytigio.dwarven_expansion_Food_Cavatouille, !PLAYER_HAS_COOKING_RECIPE Current Cavatouille\""
+                }
+            }
+        },
+        {
+            "LogName": "Fix Dwarven Pickaxe event missing setSkipActions",
+            "Action": "EditData",
+            "Target": "Data/Events/Mine",
+            "Entries": {
+                "22021001/ReachedMineBottom 5/Friendship Dwarf 2000/Time 2000 2600/FreeInventorySlots 1/": "Upper_Ambient/43 9/farmer 34 8 1 Dwarf 44 7 0/setSkipActions addItem (T)mytigio.dwarven_expansion_DwarvenPickaxe 1 0/skippable/move farmer 6 0 1/playSound openChest/pause 1500/move Dwarf 0 1 2/move Dwarf -3 0 3/pause 1000/speak Dwarf \"{{i18n:Dialog.Dwarf.Event.22021001.01}}\"/pause 500/speak Dwarf \"{{i18n:Dialog.Dwarf.Event.22021001.02}}\"/pause 500/speak Dwarf \"{{i18n:Dialog.Dwarf.Event.22021001.03}}\"/pause 500/speak Dwarf \"$q 34 null#{{i18n:Dialog.Dwarf.Event.22021001.04}}#$r 34 20 mytigio.dwarven_expansion_PickAxe_Event_1#{{i18n:Dialog.Player.Event.22021001.01}}#$r 34 0 mytigio.dwarven_expansion_PickAxe_Event_2#{{i18n:Dialog.Player.Event.22021001.02}}#$r 34 -20 mytigio.dwarven_expansion_PickAxe_Event_3#{{i18n:Dialog.Player.Event.22021001.03}}\"/pause 200/addItem (T)mytigio.dwarven_expansion_DwarvenPickaxe 1 0/itemAboveHead (T)mytigio.dwarven_expansion_DwarvenPickaxe/playSound getNewSpecialItem/pause 2500/globalFade/viewport -1000 -1000/end"
+            }
+        },
+        {
+            "LogName": "Fix EnableRadioactiveTransmutationRecipes toggle",
+            "Action": "EditData",
+            "Target": "Data/CraftingRecipes",
+            "Entries": {
+                "Transmute (Ra -> Ir)": null,
+                "Transmute (Ra)": null
+            },
+            "When": {
+                "EnableRadioactiveTransmutationRecipes": "false"
+            }
+        },
+        {
+            "LogName": "Fix BigCaveCoop and DeluxeCaveCoop IndoorItemMoves wall destination",
+            "Action": "EditData",
+            "Target": "Data/Buildings",
+            "TargetField": [
+                "mytigio.dwarven_expansion_BigCaveCoop",
+                "IndoorItemMoves"
+            ],
+            "Fields": {
+                "Default_ClearSpot_EggIncubator": {
+                    "Destination": {
+                        "X": 13,
+                        "Y": 8
+                    }
+                }
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "Data/Buildings",
+            "TargetField": [
+                "mytigio.dwarven_expansion_DeluxeCaveCoop",
+                "IndoorItemMoves"
+            ],
+            "Fields": {
+                "Default_ClearSpot_EggIncubator": {
+                    "Destination": {
+                        "X": 13,
+                        "Y": 8
+                    }
+                }
+            }
+        }
+    ]
+}
