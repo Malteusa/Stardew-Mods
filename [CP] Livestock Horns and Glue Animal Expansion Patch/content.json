@@ -1,0 +1,77 @@
+{
+  "Format": "2.9.0",
+  "ConfigSchema": {
+    "BullHornDays": {
+      "Default": "2",
+      "Description": "Number of days between Cow Horn drops from Bulls."
+    },
+    "RamHornDays": {
+      "Default": "4",
+      "Description": "Number of days between Sheep Horn drops from Rams."
+    }
+  },
+  "Changes": [
+    {
+      "LogName": "Add Sheep Horn drop to Rams",
+      "Action": "EditData",
+      "Target": "selph.ExtraAnimalConfig/AnimalExtensionData",
+      "TargetField": [ "Syanide.Ram", "ExtraProduceSpawnList" ],
+      "Entries": {
+        "malts.RamSheepHorn": {
+          "Id": "malts.RamSheepHorn",
+          "DaysToProduce": "{{RamHornDays}}",
+          "SyncWithMainProduce": false,
+          "ProduceItemIds": [
+            {
+              "Id": "LHG.SheepHorn",
+              "ItemId": "LHG.SheepHorn",
+              "MinimumFriendship": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "LogName": "Set Ram Sheep Horn to drop overnight",
+      "Action": "EditData",
+      "Target": "selph.ExtraAnimalConfig/AnimalExtensionData",
+      "TargetField": [ "Syanide.Ram", "AnimalProduceExtensionData" ],
+      "Entries": {
+        "(O)LHG.SheepHorn": {
+          "HarvestTool": "DropOvernight"
+        }
+      }
+    },
+    {
+      "LogName": "Add Cow Horn drop to Bulls",
+      "Action": "EditData",
+      "Target": "selph.ExtraAnimalConfig/AnimalExtensionData",
+      "TargetField": [ "Syanide.Bull", "ExtraProduceSpawnList" ],
+      "Entries": {
+        "malts.BullCowHorn": {
+          "Id": "malts.BullCowHorn",
+          "DaysToProduce": "{{BullHornDays}}",
+          "SyncWithMainProduce": false,
+          "ProduceItemIds": [
+            {
+              "Id": "LHG.CowHorn",
+              "ItemId": "LHG.CowHorn",
+              "MinimumFriendship": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "LogName": "Set Bull Cow Horn to drop overnight",
+      "Action": "EditData",
+      "Target": "selph.ExtraAnimalConfig/AnimalExtensionData",
+      "TargetField": [ "Syanide.Bull", "AnimalProduceExtensionData" ],
+      "Entries": {
+        "(O)LHG.CowHorn": {
+          "HarvestTool": "DropOvernight"
+        }
+      }
+    }
+  ]
+}

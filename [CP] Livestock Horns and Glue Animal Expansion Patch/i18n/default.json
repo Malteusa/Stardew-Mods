@@ -1,0 +1,6 @@
+{
+  "config.BullHornDays.name": "Bull Horn Drop Days",
+  "config.BullHornDays.description": "How many days does it take for a horn to drop ? Default: Every 2 days.",
+  "config.RamHornDays.name": "Ram Horn Drop Days",
+  "config.RamHornDays.description": "How many days does it take for a horn to drop ? Default: Every 4 days."
+}

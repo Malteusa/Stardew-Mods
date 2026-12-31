@@ -1,0 +1,24 @@
+{
+  "Name": "Livestock Horns and Glue - Animal Expansion Patch",
+  "Author": "malts",
+  "Version": "1.0.0",
+  "Description": "Makes Rams and Bulls from Animal Expansion drop Sheep Horns and Cow Horns. Configurable",
+  "UniqueID": "malts.LHGAnimalExpansionPatch",
+  "ContentPackFor": {
+    "UniqueID": "Pathoschild.ContentPatcher"
+  },
+  "Dependencies": [
+    {
+      "UniqueID": "selph.ExtraAnimalConfig",
+      "IsRequired": true
+    },
+    {
+      "UniqueID": "appleseed.LHG",
+      "IsRequired": true
+    },
+    {
+      "UniqueID": "Syanide.AnimalExpansion",
+      "IsRequired": true
+    }
+  ]
+}
